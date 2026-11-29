@@ -970,7 +970,7 @@
    "assets/shots/rootline-3.jpg"
   ],
   "changed": 1794552875000,
-  "whatsnew": "Fixed a crash on vívoactive 5 and other watches without a barometer. Sensors the watch does not have now show \"--\".",
+  "whatsnew": "New Night theme setting: pick a second theme and Rootline switches to it automatically between sunset and sunrise.",
   "devices": 119,
   "updates": 5
  },
@@ -4719,7 +4719,7 @@
   "rating": 4.8,
   "reviews": 9,
   "downloads": 100,
-  "version": "3.1.0",
+  "version": "3.2.0",
   "category": "219",
   "icon": "assets/icons/caffi.png",
   "shots": [
@@ -4729,10 +4729,10 @@
    "assets/shots/caffi-4.jpg",
    "assets/shots/caffi-5.jpg"
   ],
-  "changed": 1795268516000,
+  "changed": 1795951504000,
   "whatsnew": "New drinks in the list: Java Monster and Java Monster 300, more Dunkin' drinks (cold brew, americano, iced macchiato, frozen coffee, corrected iced coffee) and Tim Hortons (Original Blend, Iced Capp, latte, americano, cold brew).",
   "devices": 178,
-  "updates": 29
+  "updates": 30
  },
  {
   "id": "173e9d71-48e0-4ded-8515-27c3011032da",
