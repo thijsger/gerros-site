@@ -9,7 +9,7 @@
   "rating": 1.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/loyly.png",
   "shots": [
@@ -17,10 +17,10 @@
    "assets/shots/loyly-2.jpg",
    "assets/shots/loyly-3.jpg"
   ],
-  "changed": 1795619592000,
+  "changed": 1795960648000,
   "whatsnew": "Fixed: the Plan page now scrolls with the buttons and by touch, so you can set rounds, sauna, cold and rest times and save them with OK on every watch.",
   "devices": 161,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d553ee86-1c94-4398-9bf9-2e02b53794d1",
@@ -3880,7 +3880,7 @@
   "rating": 4.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "category": "206",
   "icon": "assets/icons/verdix.png",
   "shots": [
@@ -3890,10 +3890,10 @@
    "assets/shots/verdix-4.jpg",
    "assets/shots/verdix-5.jpg"
   ],
-  "changed": 1794177829000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1795963411000,
+  "whatsnew": "Every case can now be solved from the clues alone: the heavier-weapon clue, which relied on a weight order the game never showed, has been removed.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "12a9c39d-9abb-427d-9b9d-c548d880811b",
