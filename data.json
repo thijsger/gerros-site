@@ -353,29 +353,6 @@
   "updates": 2
  },
  {
-  "id": "0a3fdd39-020a-4129-80ce-e442e7a19aef",
-  "slug": "prebeat",
-  "name": "Prebeat - Heart rate ceiling alert",
-  "desc": "Prebeat keeps you under a heart rate ceiling by vibrating before you reach it, not 20 to 30 seconds after you have already gone over. It learns how fast your own heart rate responds to effort, predicts where it will be 20 seconds from now, and taps your wrist while there is still time to ease off. Built for zone 2, MAF and 80/20 training, easy runs, run/walk and steady rides.\n\nDuring the activity you see your heart rate on a gauge with the ceiling and the prediction marked, a time-above budget that counts down, and the pace you can hold at the ceiling right now. After a few sessions Prebeat shows your response time and your pace at the ceiling over time, so you can see your aerobic base move. Prebeat is a training aid, not a medical device; it suggests when to ease off and never replaces advice from your doctor.\n\nWHAT IT DOES\n- Ceiling from MAF 180 (with the official adjustments), % of heart rate reserve, the top of your zone 2, or a fixed number\n- Predicts your heart rate 10, 15, 20 or 30 seconds ahead with a first-order model and warns early\n- Learns your personal heart rate response time from every step-up in effort\n- Spike filter and hysteresis against false alarms; separate vibration for early, over and budget\n- Time-above budget (1 to 10 minutes) with a countdown and a warning 30 seconds before it runs out\n- Pace or speed you can hold at the ceiling, how it fades with cardiac drift, and where it will be in 30 minutes\n- Optional run/walk cues: walk when you are about to cross, run again when you have dropped back\n- Records the activity with the ceiling, the predicted heart rate, time above and response time in the FIT file\n- History, response-time trend, pace-at-ceiling trend and a glance with your last session\n\nWHAT IT NEEDS\nA watch with wrist heart rate or a paired chest strap. GPS for pace outdoors; indoors Prebeat uses the speed the watch measures. Your age and resting heart rate from Garmin Connect for MAF and heart rate reserve. Start the app, press START and run.",
-  "nl": "Prebeat houdt je onder een hartslagplafond door te trillen vóórdat je het bereikt, niet 20 tot 30 seconden nadat je er al overheen bent. De app leert hoe snel jouw hartslag op inspanning reageert, voorspelt waar hij over 20 seconden zit en tikt op je pols terwijl er nog tijd is om rustiger te gaan. Gemaakt voor zone 2, MAF en 80/20, rustige duurlopen, run/walk en vlakke ritten.\n\nTijdens de activiteit zie je je hartslag op een meter met het plafond en de voorspelling erop, een tijdbudget boven het plafond dat aftelt, en het tempo dat je nu op het plafond kunt volhouden. Na een paar sessies toont Prebeat je reactietijd en je tempo bij het plafond door de tijd, zodat je je aerobe basis ziet groeien. Prebeat is een trainingshulpmiddel, geen medisch hulpmiddel; het stelt voor wanneer je rustiger gaat en vervangt nooit het advies van je arts.\n\nWHAT IT DOES\n- Plafond uit MAF 180 (met de officiële correcties), % hartslagreserve, de bovengrens van je zone 2 of een vast getal\n- Voorspelt je hartslag 10, 15, 20 of 30 seconden vooruit met een eerste-ordemodel en waarschuwt vroeg\n- Leert je persoonlijke reactietijd uit elke opstap in inspanning\n- Spikefilter en hysterese tegen vals alarm; aparte trilling voor vroeg, erboven en budget\n- Tijdbudget boven het plafond (1 tot 10 minuten) met aftellen en een seintje 30 seconden voor het op is\n- Tempo of snelheid die je op het plafond aankunt, hoe die met cardiale drift wegzakt en waar die over 30 minuten zit\n- Optioneel loop/wandel-signaal: wandelen als je er bijna overheen gaat, weer lopen als je genoeg gezakt bent\n- Slaat de activiteit op met plafond, voorspelde hartslag, tijd erboven en reactietijd in het FIT-bestand\n- Geschiedenis, trend van reactietijd en van tempo bij plafond, en een glance met je laatste sessie\n\nWHAT IT NEEDS\nEen horloge met polshartslag of een gekoppelde borstband. GPS voor tempo buiten; binnen gebruikt Prebeat de snelheid die het horloge meet. Je leeftijd en rusthartslag uit Garmin Connect voor MAF en hartslagreserve. Open de app, druk op START en ga.",
-  "type": "2",
-  "rating": 0,
-  "reviews": 0,
-  "downloads": 100,
-  "version": "1.0.1",
-  "category": "220",
-  "icon": "assets/icons/prebeat.png",
-  "shots": [
-   "assets/shots/prebeat-1.jpg",
-   "assets/shots/prebeat-2.jpg",
-   "assets/shots/prebeat-3.jpg"
-  ],
-  "changed": 1794172089000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
-  "devices": 185,
-  "updates": 2
- },
- {
   "id": "130f7557-c873-4bea-916f-1ee2e4671332",
   "slug": "bagup",
   "name": "Bagup - Tree planting piece-rate coach",
@@ -720,6 +697,29 @@
   "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
   "devices": 185,
   "updates": 3
+ },
+ {
+  "id": "0a3fdd39-020a-4129-80ce-e442e7a19aef",
+  "slug": "prebeat",
+  "name": "Prebeat - Heart rate ceiling alert",
+  "desc": "Prebeat keeps you under a heart rate ceiling by vibrating before you reach it, not 20 to 30 seconds after you have already gone over. It learns how fast your own heart rate responds to effort, predicts where it will be 20 seconds from now, and taps your wrist while there is still time to ease off. Built for zone 2, MAF and 80/20 training, easy runs, run/walk and steady rides.\n\nDuring the activity you see your heart rate on a gauge with the ceiling and the prediction marked, a time-above budget that counts down, and the pace you can hold at the ceiling right now. After a few sessions Prebeat shows your response time and your pace at the ceiling over time, so you can see your aerobic base move. Prebeat is a training aid, not a medical device; it suggests when to ease off and never replaces advice from your doctor.\n\nWHAT IT DOES\n- Ceiling from MAF 180 (with the official adjustments), % of heart rate reserve, the top of your zone 2, or a fixed number\n- Predicts your heart rate 10, 15, 20 or 30 seconds ahead with a first-order model and warns early\n- Learns your personal heart rate response time from every step-up in effort\n- Spike filter and hysteresis against false alarms; separate vibration for early, over and budget\n- Time-above budget (1 to 10 minutes) with a countdown and a warning 30 seconds before it runs out\n- Pace or speed you can hold at the ceiling, how it fades with cardiac drift, and where it will be in 30 minutes\n- Optional run/walk cues: walk when you are about to cross, run again when you have dropped back\n- Records the activity with the ceiling, the predicted heart rate, time above and response time in the FIT file\n- History, response-time trend, pace-at-ceiling trend and a glance with your last session\n\nWHAT IT NEEDS\nA watch with wrist heart rate or a paired chest strap. GPS for pace outdoors; indoors Prebeat uses the speed the watch measures. Your age and resting heart rate from Garmin Connect for MAF and heart rate reserve. Start the app, press START and run.",
+  "nl": "Prebeat houdt je onder een hartslagplafond door te trillen vóórdat je het bereikt, niet 20 tot 30 seconden nadat je er al overheen bent. De app leert hoe snel jouw hartslag op inspanning reageert, voorspelt waar hij over 20 seconden zit en tikt op je pols terwijl er nog tijd is om rustiger te gaan. Gemaakt voor zone 2, MAF en 80/20, rustige duurlopen, run/walk en vlakke ritten.\n\nTijdens de activiteit zie je je hartslag op een meter met het plafond en de voorspelling erop, een tijdbudget boven het plafond dat aftelt, en het tempo dat je nu op het plafond kunt volhouden. Na een paar sessies toont Prebeat je reactietijd en je tempo bij het plafond door de tijd, zodat je je aerobe basis ziet groeien. Prebeat is een trainingshulpmiddel, geen medisch hulpmiddel; het stelt voor wanneer je rustiger gaat en vervangt nooit het advies van je arts.\n\nWHAT IT DOES\n- Plafond uit MAF 180 (met de officiële correcties), % hartslagreserve, de bovengrens van je zone 2 of een vast getal\n- Voorspelt je hartslag 10, 15, 20 of 30 seconden vooruit met een eerste-ordemodel en waarschuwt vroeg\n- Leert je persoonlijke reactietijd uit elke opstap in inspanning\n- Spikefilter en hysterese tegen vals alarm; aparte trilling voor vroeg, erboven en budget\n- Tijdbudget boven het plafond (1 tot 10 minuten) met aftellen en een seintje 30 seconden voor het op is\n- Tempo of snelheid die je op het plafond aankunt, hoe die met cardiale drift wegzakt en waar die over 30 minuten zit\n- Optioneel loop/wandel-signaal: wandelen als je er bijna overheen gaat, weer lopen als je genoeg gezakt bent\n- Slaat de activiteit op met plafond, voorspelde hartslag, tijd erboven en reactietijd in het FIT-bestand\n- Geschiedenis, trend van reactietijd en van tempo bij plafond, en een glance met je laatste sessie\n\nWHAT IT NEEDS\nEen horloge met polshartslag of een gekoppelde borstband. GPS voor tempo buiten; binnen gebruikt Prebeat de snelheid die het horloge meet. Je leeftijd en rusthartslag uit Garmin Connect voor MAF en hartslagreserve. Open de app, druk op START en ga.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 100,
+  "version": "1.0.1",
+  "category": "220",
+  "icon": "assets/icons/prebeat.png",
+  "shots": [
+   "assets/shots/prebeat-1.jpg",
+   "assets/shots/prebeat-2.jpg",
+   "assets/shots/prebeat-3.jpg"
+  ],
+  "changed": 1794172089000,
+  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "devices": 185,
+  "updates": 2
  },
  {
   "id": "bc9f7467-d2b9-47da-ae3c-8a9228c23eeb",
@@ -4705,7 +4705,7 @@
    "assets/shots/sobr-5.jpg"
   ],
   "changed": 1795693702000,
-  "whatsnew": "Previous days: drinks are now kept for 7 days, and under Stats › Previous days (or by tapping a day bar) you see each day's protocol with time, drink and amount plus peak BAC and sober time, and you can still correct or delete a drink; new: optional body water % (for example from a Garmin Index scale) for a personal Widmark factor.",
+  "whatsnew": "Curve: a dotted line now marks the predicted peak BAC with its value while your BAC is still rising; and after picking a shortcut you can set the time back in 10-minute steps (forgot to log a drink) before tapping Add.",
   "devices": 178,
   "updates": 32
  },
