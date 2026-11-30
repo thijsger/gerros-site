@@ -8,7 +8,7 @@
   "type": "2",
   "rating": 1.0,
   "reviews": 1,
-  "downloads": 10,
+  "downloads": 100,
   "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/loyly.png",
@@ -118,11 +118,11 @@
   "id": "cf6073c6-3ebc-4a26-ba8a-93e2811fb3cb",
   "slug": "pillyr",
   "name": "Pillyr - Medication Reminder and Pill Tracker",
-  "desc": "Pillyr keeps every medicine, vitamin and supplement in one calm list on your watch. It reminds you at the right time, keeps reminding until you mark the dose as taken, counts down your stock and tells you when it is time to refill.\n\nEverything can be corrected afterwards: change the time a dose was taken or the amount, undo a dose, or add one you forgot to log, also on earlier days. Your stock follows every correction.\n\nWHAT IT DOES\n- Up to 16 medicines, each with its own dose (halves allowed), unit (pill, capsule, tablet, ml, drop, puff, injection), colour, stock, pack size and refill level.\n- Schedules: daily, every other day, every N days, weekly, Mon/Wed/Fri, Tue/Thu/Sat, Mon to Fri, weekends, your own days, or as needed. Up to six times a day, with a start date.\n- Reminders at the planned time, repeated until taken: every 5, 10, 15 or 30 minutes, every 1, 2 or 4 hours, or daily, up to a maximum you choose. Medicines due at the same moment arrive in one reminder.\n- Today screen: what is due now with one big Take button. Take everything at once, pick a few, take later (snooze) or skip.\n- Stock counts down as you take doses. From your schedule Pillyr works out how many days are left and on which day you reach your refill level, and reminds you to refill at a time you choose. Refilling adds a full pack, or any amount you set.\n- History: taken per medicine and in total over 7 and 30 days as bars, on time versus late, skipped and missed doses, and your streak.\n- Glance with the next dose or all taken, plus a refill warning.\n- Medicine names can also be typed in the Garmin Connect app settings.\n- A warning on screen when Do not disturb or vibration is off.\n\nWHAT IT NEEDS\n- Watches with Connect IQ notifications show a real notification. On older watches Pillyr asks to open and vibrates when it opens.\n- Open Pillyr now and then, so reminders stay planned for the week ahead.\n\nPillyr helps you remember; it does not replace advice from your doctor or pharmacist.",
-  "nl": "Pillyr zet al je medicijnen, vitamines en supplementen in één rustige lijst op je horloge. Het herinnert je op het juiste moment, blijft herinneren tot je de inname afvinkt, telt je voorraad af en zegt wanneer het tijd is om bij te vullen.\n\nAlles is achteraf aan te passen: de tijd of hoeveelheid van een inname wijzigen, een inname ongedaan maken of er een toevoegen die je vergat, ook op eerdere dagen. Je voorraad loopt mee met elke correctie.\n\nWAT HET DOET\n- Tot 16 medicijnen, elk met eigen dosis (ook halven), eenheid (pil, capsule, tablet, ml, druppel, pufje, injectie), kleur, voorraad, verpakking en bijvulniveau.\n- Schema's: dagelijks, om de dag, elke N dagen, wekelijks, ma/wo/vr, di/do/za, ma t/m vr, weekend, eigen dagen of zo nodig. Tot zes tijden per dag, met een startdatum.\n- Herinnering op het geplande moment, herhaald tot ingenomen: elke 5, 10, 15 of 30 minuten, elk 1, 2 of 4 uur of dagelijks, tot een maximum dat je kiest. Medicijnen op hetzelfde moment komen in één herinnering.\n- Vandaag-scherm: wat nu moet, met één grote knop Innemen. Alles tegelijk, een paar kiezen, later (uitstellen) of overslaan.\n- De voorraad telt af bij elke inname. Uit je schema rekent Pillyr uit hoeveel dagen je nog hebt en op welke dag je het bijvulniveau bereikt, en herinnert je op een tijd die je kiest. Bijvullen telt een hele verpakking erbij, of een eigen aantal.\n- Historie: ingenomen per medicijn en in totaal over 7 en 30 dagen als balkjes, op tijd tegenover te laat, overgeslagen en gemist, en je reeks.\n- Glance met de volgende inname of alles ingenomen, plus een bijvulwaarschuwing.\n- Namen kun je ook typen in de instellingen in de Garmin Connect-app.\n- Een waarschuwing op het scherm als Niet storen of trillen uit staat.\n\nWAT HET NODIG HEEFT\n- Horloges met Connect IQ-meldingen tonen een echte melding. Op oudere horloges vraagt Pillyr om te openen en trilt bij het openen.\n- Open Pillyr af en toe, zodat de herinneringen voor de komende week gepland blijven.\n\nPillyr helpt je onthouden; het vervangt geen advies van je arts of apotheker.",
+  "desc": "Pillyr keeps every medicine, vitamin and supplement in one calm list on your watch. It reminds you at the right time, keeps reminding until you mark the dose as taken, counts down your stock and tells you when it is time to refill.\n\nEverything can be corrected afterwards: change the time a dose was taken or the amount, undo a dose, or add one you forgot to log, also on earlier days. Your stock follows every correction.\n\nWHAT IT DOES\n- Up to 16 medicines, each with its own dose (halves allowed), unit (pill, capsule, tablet, ml, drop, puff, injection), colour, stock, pack size and refill level.\n- Schedules: daily, every other day, every N days, weekly, Mon/Wed/Fri, Tue/Thu/Sat, Mon to Fri, weekends, your own days, or as needed. Up to six times a day, with a start date.\n- Reminders at the planned time, repeated until taken: every 5, 10, 15 or 30 minutes, every 1, 2 or 4 hours, or daily, up to a maximum you choose. Medicines due at the same moment arrive in one reminder.\n- Today screen: what is due now with one big Take button. Take everything at once, pick a few, take later (snooze) or skip.\n- Stock counts down as you take doses. From your schedule Pillyr works out how many days are left and on which day you reach your refill level, and reminds you to refill at a time you choose. Refilling adds a full pack, or any amount you set.\n- History: taken per medicine and in total over 7 and 30 days as bars, on time versus late, skipped and missed doses, and your streak.\n- Glance with the next dose or all taken, plus a refill warning.\n- Medicine names can also be typed in the Garmin Connect app settings: names only, separated by commas (e.g. Aspirin, Vitamin D). Doses, times and schedules are set on the watch.\n- A warning on screen when Do not disturb or vibration is off.\n\nWHAT IT NEEDS\n- Watches with Connect IQ notifications show a real notification. On older watches Pillyr asks to open and vibrates when it opens.\n- Open Pillyr now and then, so reminders stay planned for the week ahead.\n\nPillyr helps you remember; it does not replace advice from your doctor or pharmacist.",
+  "nl": "Pillyr zet al je medicijnen, vitamines en supplementen in één rustige lijst op je horloge. Het herinnert je op het juiste moment, blijft herinneren tot je de inname afvinkt, telt je voorraad af en zegt wanneer het tijd is om bij te vullen.\n\nAlles is achteraf aan te passen: de tijd of hoeveelheid van een inname wijzigen, een inname ongedaan maken of er een toevoegen die je vergat, ook op eerdere dagen. Je voorraad loopt mee met elke correctie.\n\nWAT HET DOET\n- Tot 16 medicijnen, elk met eigen dosis (ook halven), eenheid (pil, capsule, tablet, ml, druppel, pufje, injectie), kleur, voorraad, verpakking en bijvulniveau.\n- Schema's: dagelijks, om de dag, elke N dagen, wekelijks, ma/wo/vr, di/do/za, ma t/m vr, weekend, eigen dagen of zo nodig. Tot zes tijden per dag, met een startdatum.\n- Herinnering op het geplande moment, herhaald tot ingenomen: elke 5, 10, 15 of 30 minuten, elk 1, 2 of 4 uur of dagelijks, tot een maximum dat je kiest. Medicijnen op hetzelfde moment komen in één herinnering.\n- Vandaag-scherm: wat nu moet, met één grote knop Innemen. Alles tegelijk, een paar kiezen, later (uitstellen) of overslaan.\n- De voorraad telt af bij elke inname. Uit je schema rekent Pillyr uit hoeveel dagen je nog hebt en op welke dag je het bijvulniveau bereikt, en herinnert je op een tijd die je kiest. Bijvullen telt een hele verpakking erbij, of een eigen aantal.\n- Historie: ingenomen per medicijn en in totaal over 7 en 30 dagen als balkjes, op tijd tegenover te laat, overgeslagen en gemist, en je reeks.\n- Glance met de volgende inname of alles ingenomen, plus een bijvulwaarschuwing.\n- Namen kun je ook typen in de instellingen in de Garmin Connect-app: alleen namen, met komma's (bijv. Aspirine, Vitamine D). Dosis, tijden en schema stel je in op het horloge.\n- Een waarschuwing op het scherm als Niet storen of trillen uit staat.\n\nWAT HET NODIG HEEFT\n- Horloges met Connect IQ-meldingen tonen een echte melding. Op oudere horloges vraagt Pillyr om te openen en trilt bij het openen.\n- Open Pillyr af en toe, zodat de herinneringen voor de komende week gepland blijven.\n\nPillyr helpt je onthouden; het vervangt geen advies van je arts of apotheker.",
   "type": "2",
-  "rating": 0,
-  "reviews": 0,
+  "rating": 4.0,
+  "reviews": 1,
   "downloads": 10,
   "version": "1.0.0",
   "category": "219",
@@ -133,7 +133,7 @@
    "assets/shots/pillyr-3.jpg"
   ],
   "changed": 1795464948000,
-  "whatsnew": "",
+  "whatsnew": "The Garmin Connect setting now says clearly to enter only medicine names separated by commas (doses and times are set on the watch), and times or doses typed there no longer become extra medicines.",
   "devices": 164,
   "updates": 1
  },
@@ -1168,7 +1168,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "category": "210",
   "icon": "assets/icons/fixpoint.png",
   "shots": [
@@ -1178,10 +1178,10 @@
    "assets/shots/fixpoint-4.jpg",
    "assets/shots/fixpoint-5.jpg"
   ],
-  "changed": 1795383532000,
+  "changed": 1795970188000,
   "whatsnew": "Now also on Garmin outdoor handhelds such as the GPSMAP H1 / H1i Plus, with screens laid out for their tall display.",
   "devices": 182,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "2edddb99-2ff5-4837-b57f-fcf21e3271b8",
@@ -1492,7 +1492,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.1.1",
   "category": "212",
   "icon": "assets/icons/homing.png",
