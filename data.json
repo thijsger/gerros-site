@@ -3905,7 +3905,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.0.8",
+  "version": "1.1.0",
   "category": "206",
   "icon": "assets/icons/pixara.png",
   "shots": [
@@ -3915,10 +3915,10 @@
    "assets/shots/pixara-4.jpg",
    "assets/shots/pixara-5.jpg"
   ],
-  "changed": 1793963795000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796054638000,
+  "whatsnew": "Pixara 1.1 adds a Hard level for every size and a hard Daily challenge: denser pictures that need deeper logic, with no instant mistake check and hints that cost 30 seconds, still always solvable without guessing.",
   "devices": 178,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "a163fbe8-c744-4840-81b6-f303c0a2830d",
