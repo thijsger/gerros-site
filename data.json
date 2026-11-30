@@ -3080,7 +3080,7 @@
    "assets/shots/flume-3.jpg"
   ],
   "changed": 1795950612000,
-  "whatsnew": "The screen no longer goes dark when you open the stop menu, stays on while paused, and on AMOLED watches turns back on with any button press.",
+  "whatsnew": "New: programs with a pump intensity per block, typed in the Flume settings in Garmin Connect, with a peak you choose at the start. You can now also change the speed mid-swim from the stop menu.",
   "devices": 185,
   "updates": 19
  },
