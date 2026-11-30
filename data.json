@@ -124,7 +124,7 @@
   "rating": 4.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/pillyr.png",
   "shots": [
@@ -132,10 +132,10 @@
    "assets/shots/pillyr-2.jpg",
    "assets/shots/pillyr-3.jpg"
   ],
-  "changed": 1795464948000,
+  "changed": 1796013743000,
   "whatsnew": "The Garmin Connect setting now says clearly to enter only medicine names separated by commas (doses and times are set on the watch), and times or doses typed there no longer become extra medicines.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "9b1574d2-b81e-49e1-ac91-42d8aa3321ab",
@@ -4526,7 +4526,7 @@
   "rating": 4.0,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "category": "202",
   "icon": "assets/icons/morsetap.png",
   "shots": [
@@ -4535,10 +4535,10 @@
    "assets/shots/morsetap-3.jpg",
    "assets/shots/morsetap-4.jpg"
   ],
-  "changed": 1795269457000,
-  "whatsnew": "MorseTap 2.0 has a whole new look: a home screen with your course ring, day streak and next letters, swipeable progress pages, smoother lists, a redesigned chart and translator, and a new glance.",
+  "changed": 1796015335000,
+  "whatsnew": "MorseTap 2.1 can now be played fully with buttons on every watch with UP and DOWN: START is a dot, DOWN a dash and UP replays or finishes the letter, in all drills, games and the keyboard, while touch keeps working as before.",
   "devices": 38,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "b651a1e9-7f33-41c3-a477-42c5037e5f67",
