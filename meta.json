@@ -1821,6 +1821,28 @@
           "From productive to strained, on a 0 to 96 hour fan"
         ]
       ]
+    },
+    "wheelhouse": {
+      "title": "Wheelhouse",
+      "tag": "Roulette wheel that shows your step goal odds",
+      "cat": "faces",
+      "id": "0848f33d-bf0b-4410-82d9-5a9e51400d3e",
+      "pending": true,
+      "accent": "#C8402F",
+      "screens": [
+        [
+          "Your odds of reaching today’s step goal",
+          "The lit pockets are your chance, the ball lands with exactly those odds"
+        ],
+        [
+          "A European roulette wheel from above",
+          "37 pockets in the real order, with the time in the middle"
+        ],
+        [
+          "Or let it show your Body Battery",
+          "Also steps, intensity minutes, calories, floors or watch battery"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1896,6 +1918,7 @@
     "syzygy",
     "candlewick",
     "barotrend",
-    "jumphour"
+    "jumphour",
+    "wheelhouse"
   ]
 }

@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "0848f33d-bf0b-4410-82d9-5a9e51400d3e",
+  "slug": "wheelhouse",
+  "name": "Wheelhouse - Wheel that shows your step goal odds",
+  "desc": "Wheelhouse is a European roulette wheel seen from above, filling the whole screen: 37 pockets in the real order, red, black and the green zero, thin brass frets, a brass turret in the middle, a lacquered wooden rim and an ivory ball. The time sits large in the centre with a quiet date below it. Turn your wrist and the wheel spins while the ball rolls out and drops into a pocket.\n\nIn the settings you can let part of the pockets light up, while the rest lies in shadow: your chance of reaching today's step goal, step goal progress, Body Battery, watch battery, intensity minutes this week, calories against your goal, floors climbed or the hour of the day. With the chance, the ball lands on a lit pocket with exactly your odds, and one line under the time says for example \"76% · GOAL 6:40p\". There are no bets, no money and no winnings: it is a game with your own odds.\n\nWHAT IT DOES\n\n- A hand-drawn European wheel: numbers 0-32-15-19-4... in the real single-zero order, brass frets, diamonds on the bowl and a polished ivory ball\n- The chance is calculated from your pace today, the time of day (your wake and sleep times) and your own last seven days\n- With fewer than three days of history it shows your progress instead of a chance\n- No step goal on your watch: it uses your weekly intensity minutes instead (also selectable in the settings)\n- No data at all: just the wheel and the time, never empty dashes\n- Always-on display on AMOLED: only the outline of the wheel, the time and the ball, shifted every minute\n- MIP watches: the whole wheel redrawn for 64 colours with dithered wood\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Steps, the step goal and intensity minutes come from the watch itself. Settings are in the Connect IQ app on your phone. The chance is an estimate from your own data, not a promise.",
+  "nl": "Wheelhouse is een Europees roulettewiel van bovenaf dat het hele scherm vult: 37 vakken in de echte volgorde, rood, zwart en de groene nul, dunne messing schotten, een messing torentje in het midden, een gelakte houten rand en een ivoren balletje. De tijd staat groot in het midden, met een rustige datum eronder. Draai je pols en het wiel draait terwijl het balletje uitrolt en in een vak valt.\n\nIn de instellingen laat je een deel van de vakken oplichten terwijl de rest in de schaduw ligt: je kans om vandaag je stapdoel te halen, de voortgang van je stapdoel, Body Battery, de batterij van het horloge, intensiteitsminuten deze week, calorieën tegen je doel, verdiepingen of het uur van de dag. Bij de kans valt het balletje precies met jouw kans op een verlicht vak, en één regel onder de tijd zegt bijvoorbeeld \"76 % · DOEL 18:40\". Er is geen inzet, geen geld en niets te winnen: het is een spel met je eigen kans.\n\nWAT HET DOET\n\n- Een getekend Europees wiel: de nummers 0-32-15-19-4... in de echte volgorde met één nul, messing schotten, ruiten in de kom en een glanzend ivoren balletje\n- De kans wordt berekend uit je tempo van vandaag, het tijdstip (je wek- en slaaptijd) en je eigen laatste zeven dagen\n- Met minder dan drie dagen historie toont het je voortgang in plaats van een kans\n- Geen stapdoel op je horloge: dan je intensiteitsminuten van deze week (ook te kiezen in de instellingen)\n- Helemaal geen data: alleen het wiel en de tijd, nooit lege streepjes\n- Always-on op AMOLED: alleen de omtrek van het wiel, de tijd en het balletje, elke minuut verschoven\n- MIP-horloges: het hele wiel opnieuw getekend voor 64 kleuren, met gedithered hout\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Stappen, stapdoel en intensiteitsminuten komen van het horloge zelf. De instellingen staan in de Connect IQ-app op je telefoon. De kans is een schatting uit je eigen data, geen belofte.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "175",
+  "icon": "assets/icons/wheelhouse.png",
+  "shots": [],
+  "changed": 1796141021268,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "77b63ed7-3615-47f5-b683-98e9212fcdd0",
   "slug": "jumphour",
   "name": "Jumphour - Jumping hour with recovery time",
