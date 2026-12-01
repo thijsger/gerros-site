@@ -69,7 +69,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Pillyr](https://gerros.app/apps/pillyr.html): Medication reminders and refills. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/cf6073c6-3ebc-4a26-ba8a-93e2811fb3cb. Rating 4.5/5 from 2 reviews.
 - [Treadset](https://gerros.app/apps/treadset.html): Treadmill runs at belt speed. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/e2e72d9c-12a7-4053-bd79-5fa0fa6ea30c. Rating in the Connect IQ Store.
 - [Sledline](https://gerros.app/apps/sledline.html): HYROX-style race pacing. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/d553ee86-1c94-4398-9bf9-2e02b53794d1. Rating in the Connect IQ Store.
-- [Loyly](https://gerros.app/apps/loyly.html): Sauna and cold plunge rounds. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/2d849dac-5ab4-44e9-a4ab-8ce0ae4ec98b. Rating 3.7/5 from 3 reviews.
+- [Loyly](https://gerros.app/apps/loyly.html): Sauna and cold plunge rounds. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/2d849dac-5ab4-44e9-a4ab-8ce0ae4ec98b. Rating 4.0/5 from 4 reviews.
 - [Stepcrop](https://gerros.app/apps/stepcrop.html): Idle farm powered by your steps. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/efbd6817-848f-42fa-b710-caf2896d3ae4. Status: in review.
 - [Offpeak](https://gerros.app/apps/offpeak.html): Cheapest time to run appliances. Money & work, version 1.0.0, store: https://apps.garmin.com/apps/235ff735-ad5e-44df-ad52-86f01afbd7fe. Status: in review.
 - [Reload](https://gerros.app/apps/reload.html): Tendon load coach. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/9c8d2ec3-744a-4134-8d29-55dd09de5ac0. Status: in review.
