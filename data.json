@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "5b9609c3-3b79-4b2e-a714-236ddaf1352c",
+  "slug": "synapse",
+  "name": "Synapse - Brain Training & Daily Sharpness",
+  "desc": "Three short tasks a day, about three minutes, give you one sharpness score compared with your own normal: 100 is a usual day for you, the ring shows your normal range and today as a dot. Every task adapts to you, so it is never too easy or too hard.\nAfter a few weeks Synapse shows your own pattern: do you score lower after nights that recharged little Body Battery, on stressful days, after short sleep, after quiet days or when you test early? Plus a daily Make 24 puzzle, the same for everyone. Synapse is a game for curiosity and focus, not a medical test, and gives no diagnosis.\nWHAT IT DOES\nFive tasks: colours (Stroop), symbols (digit-symbol), sequence (remember the order), go/stop and mental maths. Two right in a row makes a task harder, one mistake makes it easier, so each task settles at your level. Your score uses your own last four weeks; the first five days calibrate. 30-day trend, level per task, recovery links with the number of days they are based on, extra rounds and practice that do not count, history with editing and deleting, daily Make 24 with hint, solution and streak, optional daily reminder. Works fully with buttons or touch. Glance shows today's score or that today's test is waiting.\nWHAT IT NEEDS\nA Garmin watch from the list. Body Battery and stress links need a watch that records them; without them Synapse uses sleep you enter, steps and test time. Connect IQ does not share sleep tracking, so sleep is what you enter after a test (can be turned off). The reminder uses notifications on watches that support them.",
+  "nl": "Drie korte taken per dag, ongeveer drie minuten, geven één scherptegetal vergeleken met je eigen normaal: 100 is een gewone dag voor jou, de ring toont je normale bereik en vandaag als stip. Elke taak past zich aan, dus nooit te makkelijk of te moeilijk.\nNa een paar weken laat Synapse je eigen patroon zien: scoor je lager na nachten met weinig Body Battery opgeladen, op stressvolle dagen, na kort slapen, na rustige dagen of als je vroeg test? Plus elke dag een maak-24-puzzel, voor iedereen dezelfde. Synapse is een spel voor nieuwsgierigheid en focus, geen medische test, en geeft geen diagnose.\nWAT HET DOET\nVijf taken: kleuren (Stroop), symbolen (cijfer-symbool), reeks (volgorde onthouden), ga/stop en hoofdrekenen. Twee keer goed maakt een taak moeilijker, één fout makkelijker, zodat elke taak op jouw niveau uitkomt. Je score gebruikt je eigen laatste vier weken; de eerste vijf dagen kalibreren. Verloop over 30 dagen, niveau per taak, verbanden met herstel met het aantal dagen waarop ze rusten, extra rondes en oefenen die niet meetellen, historie met wijzigen en verwijderen, dagelijkse maak-24 met hint, oplossing en reeks, dagelijkse herinnering naar keuze. Volledig te bedienen met knoppen of aanraken. De glance toont de score van vandaag of dat de test klaarstaat.\nWAT HET NODIG HEEFT\nEen Garmin-horloge uit de lijst. Verbanden met Body Battery en stress vragen een horloge dat die meet; zonder gebruikt Synapse de slaap die je invult, stappen en het tijdstip. Connect IQ deelt geen slaapregistratie, dus slaap is wat je na een test invult (uit te zetten). De herinnering gebruikt meldingen op horloges die dat kunnen.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/synapse.png",
+  "shots": [],
+  "changed": 1796146679854,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "1bfc459c-123f-4ce0-8c95-ce01a67556f7",
   "slug": "delve",
   "name": "Delve - Dungeon RPG powered by your steps",

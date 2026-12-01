@@ -1997,6 +1997,28 @@
           "A good night heals your hero for the next floor"
         ]
       ]
+    },
+    "synapse": {
+      "title": "Synapse",
+      "tag": "Brain training and daily sharpness",
+      "cat": "games",
+      "id": "5b9609c3-3b79-4b2e-a714-236ddaf1352c",
+      "pending": true,
+      "accent": "#2EC4F0",
+      "screens": [
+        [
+          "Three minutes, one sharpness score",
+          "Compared with your own normal, where 100 is a usual day"
+        ],
+        [
+          "Five quick tasks that adapt to you",
+          "Colours, symbols, sequence, go/stop and mental maths"
+        ],
+        [
+          "See your own pattern",
+          "A 30-day trend, and whether sleep or stress moves your score"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2080,6 +2102,7 @@
     "solargraph",
     "kith",
     "ropeline",
-    "delve"
+    "delve",
+    "synapse"
   ]
 }
