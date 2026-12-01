@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "1bfc459c-123f-4ce0-8c95-ce01a67556f7",
+  "slug": "delve",
+  "name": "Delve - Dungeon RPG powered by your steps",
+  "desc": "Delve is a dungeon crawler that you play by walking. Every 100 steps you take is one move, earned even with the app closed: open it after a walk or a workday and every step your watch counted is waiting, up to seven days back. Your Body Battery is your hero's life. When it charges during a good night, your hero heals the same amount, so a rested morning is the time to take on the guardian.\n\nEvery floor is new, built from a seed as a small map of rooms and corridors that you uncover one move at a time. Enemies show what they are about to do, so each turn is a real choice: attack, block before a heavy blow, spend two moves on a power strike, drink a potion or flee. Every button, map and fight works with the watch buttons alone, and the same screens respond to touch. There is no server and no account.\n\nWHAT IT DOES\nA hand-drawn line map of each floor with your position, enemies, chests, shrines, traps, campfires, merchants and the stairs down. Turn-based fights against nine kinds of enemies, each with its own habit: rats bite twice, slimes guard, skeletons wind up, spiders poison, goblins grab your gold, wraiths strike through armour. Levels, weapons and armour, a merchant on every third floor, and a guardian on every fifth that lights a waystone you return to if you fall. Toughness follows your own 7-day step average, so 4,000 and 20,000 steps a day both make progress. Pages for your hero, today's steps, the week and the expedition, a log of the last 30 events, and a glance that counts your moves live. 16 languages.\n\nWHAT IT NEEDS\nA watch that counts steps. Body Battery is used when your watch has it; without it, your maximum HP comes from yesterday's steps and each new day heals your hero. Delve is a game: it uses your steps and Body Battery as game values and makes no health claims.",
+  "nl": "Delve is een kerkertocht die je speelt door te lopen. Elke 100 stappen zijn één zet, ook als de app dicht is: open hem na een wandeling of een werkdag en alles wat je horloge telde staat klaar, tot zeven dagen terug. Je Body Battery is het leven van je held. Laadt die op in een goede nacht, dan geneest je held evenveel, dus een uitgeruste ochtend is het moment voor de bewaker.\n\nElke verdieping is nieuw, uit een zaad gebouwd als een kleine kaart van kamers en gangen die je zet voor zet ontdekt. Vijanden laten zien wat ze gaan doen, dus elke beurt is een echte keuze: aanvallen, blokkeren voor een zware klap, twee zetten aan een krachtslag, een drankje of vluchten. Elke knop, kaart en elk gevecht werkt alleen met de knoppen van het horloge, en dezelfde schermen reageren op aanraking. Geen server en geen account.\n\nWAT HET DOET\nEen getekende lijnkaart van elke verdieping met waar je bent, vijanden, kisten, altaren, vallen, kampvuren, handelaars en de trap omlaag. Gevechten in beurten tegen negen soorten vijanden, elk met een eigen gewoonte: ratten bijten twee keer, slijm verdedigt, skeletten halen uit, spinnen vergiftigen, kobolds grijpen je goud, geesten slaan door pantser. Niveaus, wapens en pantser, een handelaar op elke derde verdieping en een bewaker op elke vijfde die een wegsteen aansteekt waar je terugkomt als je valt. De taaiheid volgt je eigen 7-daagse stappengemiddelde, dus met 4.000 en met 20.000 stappen per dag kom je allebei vooruit. Pagina's voor je held, de stappen van vandaag, de week en de tocht, een logboek van de laatste 30 gebeurtenissen en een glance die je zetten live telt. 16 talen.\n\nWAT HET NODIG HEEFT\nEen horloge dat stappen telt. Body Battery wordt gebruikt als je horloge het heeft; zonder komt je maximale HP uit je stappen van gisteren en geneest elke nieuwe dag je held. Delve is een spel: het gebruikt je stappen en Body Battery als spelwaarden en doet geen uitspraken over je gezondheid.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/delve.png",
+  "shots": [],
+  "changed": 1796145997938,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "935fb30b-2ef8-4316-92b4-f1d34de58438",
   "slug": "ropeline",
   "name": "Ropeline - Jump Rope Counter and Interval Coach",

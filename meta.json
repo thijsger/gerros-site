@@ -1975,6 +1975,28 @@
           "Jumps per day, compared with last week"
         ]
       ]
+    },
+    "delve": {
+      "title": "Delve",
+      "tag": "Dungeon RPG powered by your steps",
+      "cat": "games",
+      "id": "1bfc459c-123f-4ce0-8c95-ce01a67556f7",
+      "pending": true,
+      "accent": "#8B6CF6",
+      "screens": [
+        [
+          "A dungeon you explore by walking",
+          "Every 100 steps is one move, even with the app closed"
+        ],
+        [
+          "Turn-based fights you can read",
+          "Enemies show their next move: attack, block or flee"
+        ],
+        [
+          "Your Body Battery is your hero’s life",
+          "A good night heals your hero for the next floor"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2057,6 +2079,7 @@
     "dayleaf",
     "solargraph",
     "kith",
-    "ropeline"
+    "ropeline",
+    "delve"
   ]
 }
