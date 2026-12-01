@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "3ddce6e7-0a36-4dfb-8929-819a657961c9",
+  "slug": "slinger",
+  "name": "Slinger - Pendulum clock that slows as you sit",
+  "desc": "Slinger is a regulator wall clock on your wrist, with its pendulum swinging behind glass. The pendulum is your move bar. Right after you move, it swings out fully. With every segment of the move bar the swing gets smaller, and when the bar is full the pendulum hangs still while dust settles on the glass and on the brass bob. The hands keep perfect time either way. Take a short walk and, on the first wrist turn, the pendulum gets a push and shakes the dust off.\n\nGarmin dropped the permanent move bar from many of its own watch faces. Slinger brings it back as a picture instead of a bar, so you see at a glance whether you have been sitting too long without reading a thing. The pendulum is a seconds pendulum: when you turn your wrist it makes one real, gently damped swing with the period of a 0.994 m pendulum, and on MIP watches it ticks to the other side every second.\n\nWHAT IT DOES\n\n- A hand-drawn regulator: brass bezel, enamel dial with Roman numerals (IIII at four), railroad minute track, blued hands with rings, and a brass bob on a rod with a beat scale behind it\n- Two clocks: walnut and brass, or ebony and steel; the automatic setting switches to ebony during your sleep hours\n- The swing follows the move bar from 0 to 5; at a full bar the pendulum stands still, dust drifts down and a short \"Time to move\" appears on the dial (can be turned off)\n- A date window at three o'clock, in place of the III\n- Always-on display on AMOLED: only the hands and the outline of the pendulum, dimmed, shifted every minute\n- MIP watches: a full face designed for 64 colours, with the pendulum ticking every second in low power\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. The move bar comes from the watch itself; if a watch does not report it, the pendulum simply keeps swinging. Settings are in the Connect IQ app on your phone.",
+  "nl": "Slinger is een regulateur-wandklok om je pols, met een slinger die achter glas zwaait. De slinger is je move bar. Vlak nadat je bewogen hebt, slingert hij vol uit. Met elk segment van de move bar wordt de uitslag kleiner, en bij een volle bar hangt de slinger stil terwijl er stof neerdwarrelt op het glas en op de messing lens. De wijzers blijven intussen gewoon de juiste tijd geven. Loop even een rondje en bij de eerste polsdraai krijgt de slinger een duw en valt het stof eraf.\n\nGarmin haalde de blijvende move bar van veel van zijn eigen wijzerplaten. Slinger brengt hem terug als beeld in plaats van als balkje: je ziet in één blik of je te lang stilzit, zonder iets te lezen. Het is een secondeslinger: bij een polsdraai maakt hij één echte, licht gedempte slag met de periode van een slinger van 0,994 m, en op MIP-horloges tikt hij elke seconde naar de andere kant.\n\nWAT HET DOET\n\n- Een getekende regulateur: messing rand, emaille wijzerplaat met Romeinse cijfers (IIII op vier uur), minutenspoor, gebruinde wijzers met ringen en een messing lens aan een stang, met een slagschaal erachter\n- Twee klokken: walnoot en messing, of ebben en staal; de automatische stand wordt ebben tijdens je slaaptijd\n- De uitslag volgt de move bar van 0 tot 5; bij een volle bar staat de slinger stil, dwarrelt er stof en staat er klein \"Tijd om te bewegen\" op de plaat (uit te zetten)\n- Een datumvenster op drie uur, in plaats van de III\n- Always-on op AMOLED: alleen de wijzers en de omtrek van de slinger, gedimd en elke minuut verschoven\n- MIP-horloges: een volledige wijzerplaat, ontworpen voor 64 kleuren, met een slinger die in low power elke seconde tikt\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. De move bar komt van het horloge zelf; geeft een horloge hem niet door, dan blijft de slinger gewoon slingeren. De instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "167",
+  "icon": "assets/icons/slinger.png",
+  "shots": [],
+  "changed": 1796125448173,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "249aab40-788d-40dd-956e-41f4f41e178e",
   "slug": "stitchyear",
   "name": "Stitchyear - Temperature Blanket Watch Face",

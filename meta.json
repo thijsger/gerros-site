@@ -1518,6 +1518,28 @@
           "Temperate, cold-winter or hot-summer sets, in °C or °F"
         ]
       ]
+    },
+    "slinger": {
+      "title": "Slinger",
+      "tag": "Pendulum clock that slows as you sit",
+      "cat": "faces",
+      "id": "3ddce6e7-0a36-4dfb-8929-819a657961c9",
+      "pending": true,
+      "accent": "#C9A15A",
+      "screens": [
+        [
+          "Your move bar as a pendulum",
+          "It swings out fully right after you move"
+        ],
+        [
+          "Sit too long and it stops",
+          "When the move bar is full, dust settles on the glass"
+        ],
+        [
+          "Walnut by day, ebony at night",
+          "Switches to ebony and steel during your sleep hours"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1579,6 +1601,7 @@
     "reload",
     "rollset",
     "afterglow",
-    "stitchyear"
+    "stitchyear",
+    "slinger"
   ]
 }

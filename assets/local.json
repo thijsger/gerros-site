@@ -1583,6 +1583,37 @@
   "main": "1",
   "screens": 3
  },
+ "slinger": {
+  "circles": {
+   "1": [
+    341.3,
+    498.1,
+    220.9,
+    "bezel+lijn"
+   ],
+   "2": [
+    1177.6,
+    492.0,
+    220.3,
+    "bezel+lijn"
+   ],
+   "3": [
+    346.3,
+    499.5,
+    228.2,
+    "bezel+lijn"
+   ],
+   "cover": [
+    247.1,
+    243.3,
+    126.1,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "smokeless": {
   "circles": {
    "1": [
