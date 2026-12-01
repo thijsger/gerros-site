@@ -2085,6 +2085,28 @@
           "Every lap is checked against the real loop, per pace"
         ]
       ]
+    },
+    "dancecard": {
+      "title": "Dancecard",
+      "tag": "Dance counter per song",
+      "cat": "health",
+      "id": "99243a72-5dbf-45fd-89d3-81a3e809ff22",
+      "pending": true,
+      "accent": "#F25CA8",
+      "screens": [
+        [
+          "Your evening as a dance card",
+          "Every song is counted by itself, one mark on the ring"
+        ],
+        [
+          "Ready for the next dance?",
+          "It follows your heart rate in the break"
+        ],
+        [
+          "Every dance on its own",
+          "Tempo, peak heart rate and how fast you recovered"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2172,6 +2194,7 @@
     "synapse",
     "hallload",
     "weekline",
-    "loopwise"
+    "loopwise",
+    "dancecard"
   ]
 }

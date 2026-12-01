@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "99243a72-5dbf-45fd-89d3-81a3e809ff22",
+  "slug": "dancecard",
+  "name": "Dancecard - Dance Counter per Song",
+  "desc": "Dancecard counts the dances of your evening by itself. Every song becomes a mark on the ring, so after a night of salsa, bachata, kizomba, tango, ballroom, swing or line dance your watch shows a real dance card: how many dances, how long, at what tempo and how hard each one was.\n\nTouching the screen never pauses the recording. During an evening a partner's hand on your wrist does nothing; a button opens the evening menu. In the breaks Dancecard follows how fast your heart rate comes down and suggests when you are ready for the next dance, or that it is time to sit one out when your recovery is clearly slower than at the start of the evening.\n\nWHAT IT DOES\n- Counts dances automatically: a dance starts when you move and counts from one minute, a pause between songs starts the next one, and a tempo change without a pause is found too. LAP splits by hand.\n- Tempo of your movement per dance, peak and average heart rate, and how much your heart rate drops in the first 30 seconds of the break.\n- Ready-in estimate in the break with a buzz when you are ready, and a sit-one-out suggestion compared with your own first breaks.\n- Load per dance and per evening from heart rate (Edwards TRIMP), compared with your usual evening and your usual week.\n- Calories for the time you danced, from the MET value of your style; 11 styles, changeable on the watch.\n- Dance by dance chart, last 4 weeks, records and a glance with tonight or this week.\n- Everything can be corrected afterwards: merge two dances, remove one that was not a dance, add a missed one, change the style, add an evening danced without the watch.\n- Saved in Garmin Connect with tempo and movement charts and one lap per dance.\n\nWHAT IT NEEDS\n- A watch with wrist heart rate and motion sensor; works without phone or GPS.\n- The tempo is the rhythm of your wrist, not of the music. Calories and load are estimates and no medical advice.",
+  "nl": "Dancecard telt zelf de dansen van je avond. Elk nummer wordt een streepje op de ring, dus na een avond salsa, bachata, kizomba, tango, stijldansen, swing of linedance laat je horloge een echt dansboekje zien: hoeveel dansen, hoe lang, op welk tempo en hoe zwaar elke dans was.\n\nAanraken pauzeert de opname nooit. Tijdens een avond doet de hand van je partner op je pols niets; een knop opent het avondmenu. In de pauzes volgt Dancecard hoe snel je hartslag zakt en stelt voor wanneer je klaar bent voor de volgende dans, of dat het tijd is er een over te slaan als je herstel duidelijk trager is dan aan het begin van de avond.\n\nWAT HET DOET\n- Telt dansen automatisch: een dans begint als je beweegt en telt vanaf één minuut, een pauze tussen nummers start de volgende, en een tempowissel zonder pauze wordt ook herkend. LAP splitst met de hand.\n- Tempo van je beweging per dans, piek- en gemiddelde hartslag, en hoeveel je hartslag in de eerste 30 seconden van de pauze zakt.\n- Schatting wanneer je klaar bent, met trillen als het zover is, en een voorstel om er een over te slaan, vergeleken met je eigen eerste pauzes.\n- Belasting per dans en per avond uit hartslag (Edwards-TRIMP), tegenover je gewone avond en je gewone week.\n- Calorieën voor de tijd dat je danste, uit de MET-waarde van je stijl; 11 stijlen, op het horloge te wisselen.\n- Grafiek dans voor dans, laatste 4 weken, records en een glance met vanavond of deze week.\n- Alles achteraf te corrigeren: twee dansen samenvoegen, iets wat geen dans was weghalen, een gemiste toevoegen, de stijl wijzigen, een avond zonder horloge toevoegen.\n- Opgeslagen in Garmin Connect met grafieken van tempo en beweging en één ronde per dans.\n\nWAT HET NODIG HEEFT\n- Een horloge met polshartslag en bewegingssensor; werkt zonder telefoon of GPS.\n- Het tempo is het ritme van je pols, niet van de muziek. Calorieën en belasting zijn schattingen en geen medisch advies.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "219",
+  "icon": "assets/icons/dancecard.png",
+  "shots": [],
+  "changed": 1796149397006,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "0cd36f02-3f63-4aed-8ed4-aa3dbb5ded38",
   "slug": "loopwise",
   "name": "Loopwise - Track and Loop Lap Counter",

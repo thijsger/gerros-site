@@ -671,6 +671,37 @@
   "main": "1",
   "screens": 5
  },
+ "dancecard": {
+  "circles": {
+   "1": [
+    360.3,
+    513.8,
+    233.1,
+    "GESCHAT"
+   ],
+   "2": [
+    1132.5,
+    498.8,
+    267.2,
+    "GESCHAT"
+   ],
+   "3": [
+    363.9,
+    508.2,
+    242.9,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.7,
+    245.2,
+    133.7,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "dayleaf": {
   "circles": {
    "1": [
