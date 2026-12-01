@@ -2173,6 +2173,28 @@
           "For guitar, bass and ukulele too"
         ]
       ]
+    },
+    "polestar": {
+      "title": "Polestar",
+      "tag": "Polar scope alignment",
+      "cat": "tools",
+      "id": "187acdcf-1cae-48ac-987a-5c45eb874d68",
+      "pending": true,
+      "accent": "#FF4A3D",
+      "screens": [
+        [
+          "Where Polaris goes in your polar scope",
+          "For your place and time, in night red"
+        ],
+        [
+          "Southern sky too",
+          "The Octans quadrilateral when you are below the equator"
+        ],
+        [
+          "Plan the night ahead",
+          "Where Polaris will be later tonight"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2264,6 +2286,7 @@
     "dancecard",
     "pramline",
     "cragday",
-    "staffwise"
+    "staffwise",
+    "polestar"
   ]
 }

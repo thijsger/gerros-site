@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "187acdcf-1cae-48ac-987a-5c45eb874d68",
+  "slug": "polestar",
+  "name": "Polestar - Polar Scope Alignment",
+  "desc": "Polestar shows where Polaris belongs in the reticle of your polar scope right now, for your exact place and time. The reticle is the whole screen: a red circle with the hour marks of a clock, Polaris as a dot on its clock position, and the number big in the middle, so you can read it while you crouch behind the mount in the dark. Everything is drawn in night red by default, so the watch does not spoil your dark adaptation the way a phone does.\nThe position is calculated on the watch, offline: Hipparcos star places carried to today with proper motion, precession, nutation and aberration, local sidereal time from GPS, and an optional refraction correction so the mount points at the true pole. In the southern hemisphere Polestar uses sigma Octantis and draws the Octans trapezium as it appears in the scope.\nWHAT IT DOES\nPolaris clock position for a straight polar scope (inverted image), a right-angle finder (mirrored) or an upright view by eye or camera. Clock face with 12 or 0 at the top. Distance from the pole, hour angle, local sidereal time, altitude, refraction and next transit. A table for the next two hours and a time shift to prepare before dark. Southern hemisphere with sigma Octantis and the Octans trapezium. Spirit level and pole height meter from the watch's accelerometer, with a two-step zero. GPS fix at every start, eight saved dark sites or coordinates by hand. Night red or day colours. Glance with the live clock position and a small reticle. 16 languages.\nWHAT IT NEEDS\nA watch with GPS; the spirit level and pole height pages need the accelerometer and are hidden without it. No phone, no internet, no account. A hobby and study aid for amateur astronomers and astrophotographers: for long exposures finish with drift alignment or plate solving.",
+  "nl": "Polestar laat zien waar de Poolster nu in het dradenkruis van je poolzoeker hoort, voor jouw plek en tijd. Het dradenkruis is het hele scherm: een rode cirkel met de uurstreepjes van een klok, de Poolster als stip op zijn klokpositie en het getal groot in het midden, zodat je het leest terwijl je in het donker achter de montering zit. Alles staat standaard in nachtrood, zodat het horloge je donkeraanpassing niet bederft zoals een telefoon.\nDe positie wordt op het horloge berekend, zonder internet: Hipparcos-sterposities naar vandaag gerekend met eigenbeweging, precessie, nutatie en aberratie, lokale sterrentijd uit GPS en een optionele refractiecorrectie zodat de montering op de ware pool wijst. Op het zuidelijk halfrond gebruikt Polestar sigma Octantis en tekent hij het trapezium van Octant zoals je het in de zoeker ziet.\nWAT HET DOET\nKlokpositie van de Poolster voor een rechte poolzoeker (omgekeerd beeld), een haakse zoeker (gespiegeld) of rechtop met het oog of de camera. Wijzerplaat met 12 of 0 boven. Afstand tot de pool, uurhoek, lokale sterrentijd, hoogte, refractie en volgende doorgang. Een tabel voor de komende twee uur en tijd vooruit om voor het donker klaar te zetten. Zuidelijk halfrond met sigma Octantis en het trapezium van Octant. Waterpas en poolhoogtemeter uit de versnellingsmeter, met een nulpunt in twee stappen. GPS bij elke start, acht bewaarde donkere plekken of coördinaten met de hand. Nachtrood of dagkleuren. Glance met de actuele klokpositie en een klein dradenkruis. 16 talen.\nWAT HET NODIG HEEFT\nEen horloge met GPS; waterpas en poolhoogte vragen de versnellingsmeter en verdwijnen zonder. Geen telefoon, geen internet, geen account. Een hulpmiddel voor hobby en studie voor amateurastronomen en astrofotografen: voor lange belichtingen rond je af met driftuitlijning of plate solving.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "256",
+  "icon": "assets/icons/polestar.png",
+  "shots": [],
+  "changed": 1796152920857,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "79ccc267-9ba9-4a55-be79-e7f9fdbda38c",
   "slug": "staffwise",
   "name": "Staffwise - Read Notes, Tap Rhythm",

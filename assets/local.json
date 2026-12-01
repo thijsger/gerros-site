@@ -1764,6 +1764,37 @@
   "main": "1",
   "screens": 3
  },
+ "polestar": {
+  "circles": {
+   "1": [
+    380.0,
+    491.3,
+    227.6,
+    "GESCHAT"
+   ],
+   "2": [
+    1134.3,
+    505.7,
+    252.8,
+    "GESCHAT"
+   ],
+   "3": [
+    358.0,
+    501.6,
+    242.3,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.4,
+    244.1,
+    127.1,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "portolan": {
   "circles": {
    "1": [
