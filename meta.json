@@ -1562,6 +1562,28 @@
           "Raspberry, lime, orange, blueberry or mixed"
         ]
       ]
+    },
+    "riso": {
+      "title": "Riso",
+      "tag": "Risograph print, steps fill the plate",
+      "cat": "faces",
+      "id": "eae775f9-d245-4ffb-a4d6-d5ce0252998b",
+      "pending": true,
+      "accent": "#FF4FB4",
+      "screens": [
+        [
+          "Your steps fill the print",
+          "The blue halftone rises toward your daily step goal"
+        ],
+        [
+          "Two inks, a third where they overlap",
+          "Every hour the pink plate lands a little out of register"
+        ],
+        [
+          "Pink and blue, or orange and teal",
+          "Light paper by day, dark paper at night"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1625,6 +1647,7 @@
     "afterglow",
     "stitchyear",
     "slinger",
-    "jellytime"
+    "jellytime",
+    "riso"
   ]
 }

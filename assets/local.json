@@ -1484,6 +1484,37 @@
   "main": "1",
   "screens": 4
  },
+ "riso": {
+  "circles": {
+   "1": [
+    330.1,
+    506.8,
+    214.5,
+    "bezel+lijn"
+   ],
+   "2": [
+    1134.7,
+    510.2,
+    242.2,
+    "bezel+lijn"
+   ],
+   "3": [
+    349.3,
+    492.6,
+    232.3,
+    "bezel+lijn"
+   ],
+   "cover": [
+    248.4,
+    248.5,
+    121.1,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "rollset": {
   "circles": {
    "1": [

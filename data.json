@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "eae775f9-d245-4ffb-a4d6-d5ce0252998b",
+  "slug": "riso",
+  "name": "Riso - Risograph print, steps fill the plate",
+  "desc": "Riso prints the time on your wrist like a two-colour risograph: big fluorescent pink numerals over a blue halftone screen, on light paper with a little grain and the odd ink speck. Where the two inks overlap they print a third colour, purple, just like on a real riso. The pink plate sits a pixel or two out of register, and every hour it lands a little differently, so every hour is a new print. Turn your wrist and the pink plate slides into register.\n\nThe blue plate is your steps. The halftone fills the print from the bottom up to the share of your daily step goal you have walked, measured by area, so half of your goal fills exactly half of the plate. Below that line the dots grow into solid ink at the bottom, above it the paper keeps only a light tint. The exact count and your goal are printed at the bottom, for example 6 512 / 10 000.\n\nWHAT IT DOES\n\n- Large stacked time in a heavy grotesque, 12 or 24 hours as set on your watch\n- Steps against your step goal as a blue halftone that fills the round plate, area-true\n- Purple overprint where the blue dots fall inside the pink numerals; registration marks show this hour's misregister\n- Date at the top; steps and goal at the bottom (paper-coloured on solid ink once the plate is that full)\n- Paper: light by day and dark at night, or always light, or always dark\n- Inks: fluorescent pink and blue, or orange and teal\n- On a wrist turn the pink plate slides into register; a pink seconds dot runs along the edge (can be turned off)\n- Always-on display on AMOLED: only the outline of the numerals and one in four halftone dots, shifted every minute\n- MIP watches: designed for 64 colours; the seconds dot keeps running in low power\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Steps and the step goal come from the watch itself. Without a step goal the plate shows an even tint and only the step count is printed. Light-by-day paper uses the sunrise and sunset of the watch when it shares them, otherwise it switches at 7:00 and 19:00. Settings are in the Connect IQ app on your phone.",
+  "nl": "Riso drukt de tijd op je pols als een tweekleurige risodruk: grote fluorroze cijfers over een blauw halftoonraster, op licht papier met wat korrel en hier en daar een inktspatje. Waar de twee inkten elkaar overlappen ontstaat een derde kleur, paars, net als bij een echte riso. De roze plaat ligt een pixel of twee uit register, en elk uur valt hij net anders, dus elk uur is een nieuwe druk. Draai je pols en de roze plaat schuift in register.\n\nDe blauwe plaat is je stappen. Het raster vult de druk van onderen tot het deel van je dagelijkse stapdoel dat je gelopen hebt, gemeten naar oppervlakte, dus de helft van je doel vult precies de helft van de plaat. Onder die lijn groeien de punten naar volle inkt onderaan, erboven houdt het papier alleen een lichte tint. Het precieze aantal en je doel staan onderaan, bijvoorbeeld 6 512 / 10 000.\n\nWAT HET DOET\n\n- Grote gestapelde tijd in een zware grotesk, 12 of 24 uur zoals op je horloge\n- Stappen tegen je stapdoel als blauwe halftoon die de ronde plaat vult, oppervlakte-juist\n- Paarse overdruk waar blauwe punten in de roze cijfers vallen; registermerken tonen het misregister van dit uur\n- Datum bovenaan; stappen en doel onderaan (in papierkleur op volle inkt als de plaat zo vol is)\n- Papier: licht overdag en donker 's nachts, of altijd licht, of altijd donker\n- Inkt: fluorroze en blauw, of oranje en groenblauw\n- Bij een polsdraai schuift de roze plaat in register; een roze secondestip loopt langs de rand (uit te zetten)\n- Always-on op AMOLED: alleen de omtrek van de cijfers en één op vier rasterpunten, elke minuut verschoven\n- MIP-horloges: ontworpen voor 64 kleuren; de secondestip loopt door in low power\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Stappen en stapdoel komen van het horloge zelf. Zonder stapdoel toont de plaat een gelijkmatige tint en staat alleen het aantal stappen onderaan. Het papier licht overdag gebruikt zonsopkomst en -ondergang van het horloge als het die deelt, anders wisselt het om 7:00 en 19:00. Instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "168",
+  "icon": "assets/icons/riso.png",
+  "shots": [],
+  "changed": 1796128401564,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "eb5fb309-d671-4ed8-98f1-de03c96b4c11",
   "slug": "jellytime",
   "name": "Jellytime - Jelly digits that show your energy",
