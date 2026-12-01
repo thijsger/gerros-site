@@ -2063,6 +2063,28 @@
           "How often you met your goal, your average and your best week"
         ]
       ]
+    },
+    "loopwise": {
+      "title": "Loopwise",
+      "tag": "Track and loop lap counter",
+      "cat": "sport",
+      "id": "0cd36f02-3f63-4aed-8ed4-aa3dbb5ded38",
+      "pending": true,
+      "accent": "#F04E30",
+      "screens": [
+        [
+          "Every lap counted on your loop",
+          "Indoor tracks, stadium lanes or a lap of the car park"
+        ],
+        [
+          "Set your loop once",
+          "200 m indoor, lane 4 outdoors or your own loop in metres or yards"
+        ],
+        [
+          "It learns how far off your watch is",
+          "Every lap is checked against the real loop, per pace"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2149,6 +2171,7 @@
     "delve",
     "synapse",
     "hallload",
-    "weekline"
+    "weekline",
+    "loopwise"
   ]
 }
