@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "935fb30b-2ef8-4316-92b4-f1d34de58438",
+  "slug": "ropeline",
+  "name": "Ropeline - Jump Rope Counter and Interval Coach",
+  "desc": "Ropeline counts your jump rope skips from the movement of your wrist and shows what other counters leave out: every miss, your longest unbroken streak and exactly where in the round it happened. A ring around the screen moves on with every jump; inside it a light arc marks your longest streak.\n\nCounts are never final: if the watch counted 96 and you know it was 104, correct the round before or after saving. Ropeline learns from your corrections and adjusts its own sensitivity.\n\nWHAT IT DOES\n- Free jumping or rounds by time or by jump count, with rest for a fixed time or until your heart rate has dropped to your recovery level (65% of max by default).\n- Ready-made workouts: 10 × 1:00, Tabata 8 × 0:20, 5 × 100 with heart rate recovery, 6 × 2:00, plus your own workout with up to 30 rounds.\n- Live: jumps in this round, longest streak, misses, jump rate and heart rate. Vibration at the start and end of every round.\n- Summary after each workout: correct jumps, misses and streak per round, then save or discard.\n- Saves to Garmin Connect as a cardio activity with laps per round and charts for jumps and jump rate; totals, misses, longest streak and rounds appear in the summary.\n- History of your last 40 workouts with corrections, delete, and jumps added by hand. Week view with seven bars and the change versus last week; records for longest streak, most jumps in a minute, best day and all-time total.\n- Daily goal, calories from jump rate and your weight, double-unders as an estimate.\n- Glance with today's jumps against your goal. Works with buttons only; touch is ignored during rounds so a sweaty wrist cannot pause you.\n\nWHAT IT NEEDS\n- A watch with a wrist heart rate sensor. Wear it snug: the count comes from the bounce of your jump.\n- Double-unders are estimated from a longer, harder jump; the watch feels your jump, not the rope.\nRopeline is a training tool, not a medical device.",
+  "nl": "Ropeline telt je sprongen met het springtouw uit de beweging van je pols en laat zien wat andere tellers weglaten: elke misser, je langste ononderbroken reeks en precies waar in de ronde die zat. Een ring langs het scherm loopt per sprong verder; binnenin markeert een lichte boog je langste reeks.\n\nEen telling is nooit definitief: telde het horloge 96 en weet je dat het er 104 waren, corrigeer de ronde dan voor of na het opslaan. Ropeline leert van je correcties en past zijn gevoeligheid zelf aan.\n\nWAT HET DOET\n- Vrij springen of rondes op tijd of op aantal sprongen, met rust van een vaste tijd of tot je hartslag tot je herstelniveau is gezakt (standaard 65 % van je maximum).\n- Kant-en-klare trainingen: 10 × 1:00, Tabata 8 × 0:20, 5 × 100 met hartslagherstel, 6 × 2:00, plus je eigen training met tot 30 rondes.\n- Live: sprongen in deze ronde, langste reeks, missers, springtempo en hartslag. Trillen bij begin en einde van elke ronde.\n- Samenvatting na elke training: sprongen, missers en reeks per ronde corrigeren, dan opslaan of weggooien.\n- Opslaan in Garmin Connect als cardio-activiteit met een ronde per lap en grafieken van sprongen en springtempo; totaal, missers, langste reeks en rondes staan in de samenvatting.\n- Historie van je laatste 40 trainingen met corrigeren, verwijderen en met de hand toevoegen. Weekoverzicht met zeven staven en het verschil met vorige week; records voor langste reeks, meeste sprongen in een minuut, beste dag en totaal.\n- Dagdoel, calorieën uit springtempo en je gewicht, double-unders als schatting.\n- Glance met de sprongen van vandaag tegenover je doel. Volledig met knoppen te bedienen; aanraken doet niets tijdens rondes, zodat een bezwete pols je niet pauzeert.\n\nWAT HET NODIG HEEFT\n- Een horloge met een hartslagsensor aan de pols. Draag het strak: de telling komt uit het veren van je sprong.\n- Double-unders worden geschat uit een langere, hardere sprong; het horloge voelt je sprong, niet het touw.\nRopeline is een trainingshulpmiddel, geen medisch hulpmiddel.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "219",
+  "icon": "assets/icons/ropeline.png",
+  "shots": [],
+  "changed": 1796145299591,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "b7f8fda7-400f-43f6-8f49-f61b26337b46",
   "slug": "kith",
   "name": "Kith - Virtual Pet That Grows With Your Steps",

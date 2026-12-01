@@ -1887,6 +1887,37 @@
   "main": "1",
   "screens": 3
  },
+ "ropeline": {
+  "circles": {
+   "1": [
+    372.0,
+    507.9,
+    248.0,
+    "GESCHAT"
+   ],
+   "2": [
+    1141.4,
+    493.6,
+    258.9,
+    "GESCHAT"
+   ],
+   "3": [
+    360.2,
+    500.3,
+    242.5,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.9,
+    242.1,
+    130.8,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "schuss": {
   "circles": {
    "1": [

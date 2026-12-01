@@ -1953,6 +1953,28 @@
           "Fed, fit, rested and calm from your own last weeks"
         ]
       ]
+    },
+    "ropeline": {
+      "title": "Ropeline",
+      "tag": "Jump rope counter and interval coach",
+      "cat": "health",
+      "id": "935fb30b-2ef8-4316-92b4-f1d34de58438",
+      "pending": true,
+      "accent": "#FF6B5B",
+      "screens": [
+        [
+          "Every jump counted, every miss too",
+          "Your longest streak and where in the round it happened"
+        ],
+        [
+          "Rest until your heart rate drops",
+          "Or for a fixed time, between rounds by time or by jumps"
+        ],
+        [
+          "Your week of skipping",
+          "Jumps per day, compared with last week"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2034,6 +2056,7 @@
     "summitline",
     "dayleaf",
     "solargraph",
-    "kith"
+    "kith",
+    "ropeline"
   ]
 }
