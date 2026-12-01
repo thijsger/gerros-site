@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "a682d55a-0322-4e3f-87d5-04a1e9fa4fd6",
+  "slug": "hallload",
+  "name": "Hallload - Indoor Team Sport Load, No GPS",
+  "desc": "Hallload measures your load in basketball, handball, futsal, floorball, ice hockey, volleyball, korfball and netball, where GPS gives you 0 km. It adds up the movement of your wrist (PlayerLoad), weighs your heart rate by zone (TRIMP) or multiplies how hard it felt by the minutes (sRPE), and splits your session into play time and bench time.\n\nThe ring on the main screen fills with today's load. Inside it a light arc shows your band: the load that keeps your last 7 days between 0.8 and 1.3 times your last 28. One look tells you whether today is about what you are used to, below it or clearly above it. The band uses only your own data and appears after 21 days.\n\nWHAT IT DOES\n- Load from movement (PlayerLoad), heart rate (Edwards TRIMP) or feel (RPE × minutes), your choice; the band follows that measure.\n- Play time and bench time: still for 45 seconds without steps counts as bench, automatically and backdated; you can also mark changes yourself.\n- Periods per sport (quarters, halves, sets) as laps, training or match.\n- Estimated distance from steps × step length, time in speed zones and sprints. Calibrate your step length once on a 5-minute outdoor run with GPS; correcting a distance afterwards fine-tunes it further.\n- Summary with effort (RPE 0-10) and corrections before you save. History of 60 sessions with edit, delete and add a session played without the watch.\n- Week view, a 28-day chart of your ratio, vibration when you enter or leave your band.\n- Saves to Garmin Connect with load, play time, bench time, distance, TRIMP, sRPE and sprints per period.\n- Glance with today's load and your band. 16 languages, km or miles.\n\nWHAT IT NEEDS\nA watch with heart rate and motion sensor; GPS only for the optional calibration run. The wrist moves more than the trunk, so PlayerLoad is not the same number a vest gives, and indoor distance is an estimate. Hallload is a planning aid, not a medical device and not a diagnosis. Check your league's rules before wearing a watch in a match.",
+  "nl": "Hallload meet je belasting bij basketbal, handbal, zaalvoetbal, floorball, ijshockey, volleybal, korfbal en netbal, waar GPS je 0 km geeft. Het telt de beweging van je pols op (PlayerLoad), weegt je hartslag per zone (TRIMP) of vermenigvuldigt hoe zwaar het voelde met de minuten (sRPE), en splitst je sessie in speeltijd en banktijd.\n\nDe ring op het hoofdscherm vult zich met de belasting van vandaag. Erbinnen toont een lichte boog je band: de belasting die je laatste 7 dagen tussen 0,8 en 1,3 keer je laatste 28 houdt. Eén blik zegt of vandaag ongeveer is wat je gewend bent, eronder zit of er duidelijk boven. De band gebruikt alleen je eigen data en verschijnt na 21 dagen.\n\nWAT HET DOET\n- Belasting uit beweging (PlayerLoad), hartslag (Edwards-TRIMP) of gevoel (RPE × minuten), naar keuze; de band volgt die maat.\n- Speeltijd en banktijd: 45 seconden stil zonder stappen telt als bank, automatisch en met terugwerkende kracht; wissels kun je ook zelf zetten.\n- Periodes per sport (kwarten, helften, sets) als ronden, training of wedstrijd.\n- Geschatte afstand uit stappen × staplengte, tijd per snelheidszone en sprints. Kalibreer je staplengte één keer met een buitenloop van 5 minuten met GPS; een afstand achteraf corrigeren stelt hem verder bij.\n- Samenvatting met zwaarte (RPE 0-10) en correcties vóór het opslaan. Historie van 60 sessies met wijzigen, verwijderen en een sessie zonder horloge toevoegen.\n- Weekoverzicht, een grafiek van je verhouding over 28 dagen, trillen als je je band in- of uitgaat.\n- Opslaan in Garmin Connect met belasting, speeltijd, banktijd, afstand, TRIMP, sRPE en sprints per periode.\n- Glance met de belasting van vandaag en je band. 16 talen, km of mijl.\n\nWAT HET NODIG HEEFT\nEen horloge met hartslag- en bewegingssensor; GPS alleen voor de optionele kalibratieloop. De pols beweegt meer dan de romp, dus PlayerLoad is niet hetzelfde getal als dat van een vest, en afstand in de zaal is een schatting. Hallload is een hulp bij plannen, geen medisch hulpmiddel en geen diagnose. Kijk in de regels van je competitie of een horloge in een wedstrijd mag.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/hallload.png",
+  "shots": [],
+  "changed": 1796147396208,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "5b9609c3-3b79-4b2e-a714-236ddaf1352c",
   "slug": "synapse",
   "name": "Synapse - Brain Training & Daily Sharpness",

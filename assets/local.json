@@ -986,6 +986,37 @@
   "main": "1",
   "screens": 5
  },
+ "hallload": {
+  "circles": {
+   "1": [
+    368.4,
+    506.5,
+    244.6,
+    "GESCHAT"
+   ],
+   "2": [
+    1171.6,
+    506.8,
+    231.7,
+    "GESCHAT"
+   ],
+   "3": [
+    367.5,
+    496.0,
+    225.1,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.3,
+    241.9,
+    126.9,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "hopline": {
   "circles": {
    "1": [

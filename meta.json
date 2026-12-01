@@ -2019,6 +2019,28 @@
           "A 30-day trend, and whether sleep or stress moves your score"
         ]
       ]
+    },
+    "hallload": {
+      "title": "Hallload",
+      "tag": "Indoor team sport load, no GPS",
+      "cat": "sport",
+      "id": "a682d55a-0322-4e3f-87d5-04a1e9fa4fd6",
+      "pending": true,
+      "accent": "#FF9A3D",
+      "screens": [
+        [
+          "Your load in the hall, without GPS",
+          "Basketball, handball, futsal, volleyball and more"
+        ],
+        [
+          "Play time and bench time",
+          "Split automatically, per quarter or period"
+        ],
+        [
+          "Your own load band",
+          "Your last 7 days against your last 28, from your own data"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2103,6 +2125,7 @@
     "kith",
     "ropeline",
     "delve",
-    "synapse"
+    "synapse",
+    "hallload"
   ]
 }
