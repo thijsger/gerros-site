@@ -1547,6 +1547,37 @@
   "main": "1",
   "screens": 3
  },
+ "portolan": {
+  "circles": {
+   "1": [
+    380.3,
+    485.3,
+    237.2,
+    "bezel+lijn"
+   ],
+   "2": [
+    1105.3,
+    493.4,
+    235.5,
+    "bezel+lijn"
+   ],
+   "3": [
+    375.6,
+    486.0,
+    232.1,
+    "bezel+lijn"
+   ],
+   "cover": [
+    249.0,
+    248.4,
+    128.2,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "powcast": {
   "circles": {
    "1": [

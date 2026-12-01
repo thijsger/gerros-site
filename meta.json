@@ -1843,6 +1843,28 @@
           "Also steps, intensity minutes, calories, floors or watch battery"
         ]
       ]
+    },
+    "portolan": {
+      "title": "Portolan",
+      "tag": "Sea chart with 12 hours of wind barbs",
+      "cat": "faces",
+      "id": "d83a7d39-7d78-46d5-98b3-8509a9235762",
+      "pending": true,
+      "accent": "#D4A94A",
+      "screens": [
+        [
+          "Twelve hours of wind on the dial",
+          "A wind barb at every hour: now and the next eleven hours"
+        ],
+        [
+          "It tells you when the wind changes",
+          "The first hour it turns or picks up, here N 4 Bft at 7 pm"
+        ],
+        [
+          "Read the wind like a weather map",
+          "A short feather is 5 knots, a long one 10"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1919,6 +1941,7 @@
     "candlewick",
     "barotrend",
     "jumphour",
-    "wheelhouse"
+    "wheelhouse",
+    "portolan"
   ]
 }
