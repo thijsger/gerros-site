@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "3850189a-362e-4e5d-8ba0-aae5328e23c2",
+  "slug": "dayleaf",
+  "name": "Dayleaf - Tear-off calendar with sun and moon",
+  "desc": "Dayleaf turns your watch into a page of a tear-off day calendar. At the top you see the cardboard back of the pad with the torn stubs of earlier pages and a row of perforation holes; the time is printed large in the coloured header of today's page. Below it come the month and year, a big day number in a narrow Didone serif, red on Sundays, and the full name of the weekday. Under the page you see the side of the pad: the further the year goes, the thinner it gets.\n\nLike the almanac line on a real calendar page, the face computes today's sunrise and sunset for where you are, on the watch itself, and draws the phase of the moon. Your next appointment from the calendar on your watch is written on the page in pencil and circled by hand. On the first wrist turn of a new day, yesterday's page rolls up and tears off; on every other wrist turn the bottom edge of the page lifts for a moment, like paper does.\n\nWHAT IT DOES\n\n- The time large in the header of the page, with the seconds next to it (can be switched off)\n- A big day number, red on Sundays, with the full weekday and month in your watch language\n- Sunrise and sunset for your location, calculated on the watch (NOAA solar equations), plus the moon phase\n- Your next appointment as a pencil note, when your watch shares it\n- The side of the pad shows how much of the year is left\n- Yesterday's page tears off on the first wrist turn of the day\n- Two papers: night paper and light paper; automatic picks night paper on AMOLED and light paper on MIP\n- Always-on display on AMOLED: a dim outline of the day number, the time and the weekday, shifted every minute\n- MIP watches: a page designed for 64 colours, with the seconds running in low power\n- 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Sunrise and sunset need a location: the watch takes it from the weather on your phone or from your last GPS activity; without one the face shows only the moon. The appointment appears on watches that share calendar events with watch faces (Connect IQ 4.2 and newer, paired with Garmin Connect); without one the pencil note simply stays away, never dashes. Settings are in the Connect IQ app on your phone.",
+  "nl": "Dayleaf maakt van je horloge een blaadje van een scheurkalender. Bovenaan zie je de kartonnen rug van het blok met de snippers van eerdere blaadjes en een rij perforatiegaatjes; de tijd staat groot gedrukt in de gekleurde kop van het blad van vandaag. Daaronder de maand en het jaar, een groot dagcijfer in een smalle Didone-letter, op zondag rood, en de weekdag voluit. Onder het blad zie je de zijkant van het blok: hoe verder het jaar, hoe dunner.\n\nZoals de almanakregel op een echt kalenderblad rekent de wijzerplaat de zonsopkomst en -ondergang van vandaag voor jouw plek uit, op het horloge zelf, en tekent de stand van de maan. Je volgende afspraak uit de agenda op je horloge staat met potlood op het blad, met de hand omcirkeld. Bij de eerste polsdraai van een nieuwe dag rolt het blad van gisteren op en scheurt eraf; bij elke andere polsdraai tilt de onderrand even op, zoals papier doet.\n\nWAT HET DOET\n\n- De tijd groot in de kop van het blad, met de seconden ernaast (uit te zetten)\n- Een groot dagcijfer, op zondag rood, met de weekdag en de maand voluit in de taal van je horloge\n- Zonsopkomst en -ondergang voor jouw plek, op het horloge berekend (zonneformules van NOAA), plus de maanfase\n- Je volgende afspraak als potloodnotitie, als je horloge die doorgeeft\n- De zijkant van het blok toont hoeveel er nog over is van het jaar\n- Het blad van gisteren scheurt eraf bij de eerste polsdraai van de dag\n- Twee soorten papier: nachtpapier en licht papier; automatisch kiest nachtpapier op AMOLED en licht papier op MIP\n- Always-on op AMOLED: een gedimde omtrek van het dagcijfer, de tijd en de weekdag, die elke minuut verschuift\n- MIP-horloges: een blad ontworpen voor 64 kleuren, met de seconden ook in low power\n- 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Voor zonsopkomst en -ondergang is een plek nodig: het horloge haalt die uit het weer op je telefoon of uit je laatste GPS-activiteit; zonder plek toont de wijzerplaat alleen de maan. De afspraak verschijnt op horloges die agenda-afspraken met wijzerplaten delen (Connect IQ 4.2 en nieuwer, gekoppeld aan Garmin Connect); zonder afspraak blijft de potloodnotitie gewoon weg, nooit streepjes. Instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "168",
+  "icon": "assets/icons/dayleaf.png",
+  "shots": [],
+  "changed": 1796143172283,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
   "slug": "summitline",
   "name": "Summitline - Topo map with your weekly ascent",

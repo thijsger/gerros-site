@@ -1887,6 +1887,28 @@
           "Your weekly ascent goal in metres or feet, with your altitude now"
         ]
       ]
+    },
+    "dayleaf": {
+      "title": "Dayleaf",
+      "tag": "Tear-off calendar with sun and moon",
+      "cat": "faces",
+      "id": "3850189a-362e-4e5d-8ba0-aae5328e23c2",
+      "pending": true,
+      "accent": "#E2685A",
+      "screens": [
+        [
+          "A tear-off calendar page",
+          "The time in the header, the day large, with sunrise, sunset and the moon"
+        ],
+        [
+          "Red on Sundays",
+          "The full weekday and month in your watch language"
+        ],
+        [
+          "Your next appointment in pencil",
+          "Circled by hand, on night paper or light paper"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1965,6 +1987,7 @@
     "jumphour",
     "wheelhouse",
     "portolan",
-    "summitline"
+    "summitline",
+    "dayleaf"
   ]
 }

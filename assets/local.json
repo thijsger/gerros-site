@@ -671,6 +671,37 @@
   "main": "1",
   "screens": 5
  },
+ "dayleaf": {
+  "circles": {
+   "1": [
+    375.3,
+    503.4,
+    228.2,
+    "bezel+lijn"
+   ],
+   "2": [
+    1148.1,
+    511.9,
+    233.8,
+    "bezel+lijn"
+   ],
+   "3": [
+    339.3,
+    486.8,
+    222.4,
+    "bezel+lijn"
+   ],
+   "cover": [
+    248.3,
+    247.4,
+    121.3,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "domora": {
   "circles": {
    "1": [
