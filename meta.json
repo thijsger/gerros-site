@@ -1931,6 +1931,28 @@
           "With the day length and its change since yesterday"
         ]
       ]
+    },
+    "kith": {
+      "title": "Kith",
+      "tag": "Virtual pet that grows with your steps",
+      "cat": "health",
+      "id": "b7f8fda7-400f-43f6-8f49-f61b26337b46",
+      "pending": true,
+      "accent": "#4FE0B0",
+      "screens": [
+        [
+          "A small companion that lives on your day",
+          "It grows with your steps, sleep and calm"
+        ],
+        [
+          "A new quest every day",
+          "Picked to fit your own normal, with your chance today"
+        ],
+        [
+          "Four needs, measured against your normal",
+          "Fed, fit, rested and calm from your own last weeks"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2011,6 +2033,7 @@
     "portolan",
     "summitline",
     "dayleaf",
-    "solargraph"
+    "solargraph",
+    "kith"
   ]
 }
