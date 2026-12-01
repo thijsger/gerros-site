@@ -449,6 +449,37 @@
   "main": "1",
   "screens": 5
  },
+ "comicast": {
+  "circles": {
+   "1": [
+    371.9,
+    486.5,
+    247.3,
+    "bezel+lijn"
+   ],
+   "2": [
+    1133.6,
+    505.5,
+    254.8,
+    "bezel+lijn"
+   ],
+   "3": [
+    375.1,
+    499.5,
+    185.1,
+    "bezel+lijn"
+   ],
+   "cover": [
+    248.0,
+    240.6,
+    128.6,
+    "lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "convertr": {
   "circles": {
    "1": [

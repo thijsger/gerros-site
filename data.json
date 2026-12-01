@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "b3d78684-5859-49c1-aaf2-1bca95dde5ed",
+  "slug": "comicast",
+  "name": "Comicast - Your weather day as a comic strip",
+  "desc": "Comicast turns your watch face into a comic strip in three panels: NOW, THE TURN and TONIGHT. Halftone skies, black ink and speech bubbles, with the time as the title of the strip.\n\nThe top panel is now: the time in big comic lettering, the date in a caption box, and the weather of this moment with a speech bubble (8°, FEELS 5°). The second panel is the moment your weather changes. The face scans the hourly forecast for turning points and picks the one that matters most: when the rain starts or stops (13:00 RAIN! UNTIL 17:00), thunder, snow, frost, the wind picking up, fog, the sun breaking through, or, on a calm day, the warmest moment. The third panel shows tonight (or tomorrow morning once the evening has started): the temperature and how it will feel.\n\nEvery panel draws its own scene: sun, moon and stars, clouds, rain, snow, lightning, fog and wind, on a halftone sky that changes with the weather and the time of day. When you raise your wrist the strip comes alive for a moment: rain falls, sun rays grow, lightning flashes.\n\nHOW IT WORKS\n\n- Uses the current conditions and the hourly forecast that your watch gets from your phone\n- An hour counts as wet from a 50% chance of precipitation (30% or 70% in the settings)\n- Feels-like temperature: wind chill or heat index (US National Weather Service formulas); for now the watch's own value\n- Wind turns are based on the Beaufort scale (6 and 8)\n- Day or night per panel from the real sunrise and sunset at your location (when the watch knows it)\n- No forecast: the face falls back to two panels, never to empty fields or dashes\n\nWHAT ELSE\n\n- Always-on display on AMOLED: an ink-only design with hollow comic lettering, shifted every minute\n- MIP watches: a design of its own in the 64-colour palette, with seconds\n- Temperatures follow your watch settings (Celsius or Fahrenheit), wind in km/h or mph, times in 12 or 24 hours\n- Settings: clock format, evening panel time (18:00 to 22:00), rain threshold, animation\n- 16 languages, free, no account, no phone app needed\n\nThe forecast is only as good as the weather service on your phone; Comicast shows what it says, it does not make its own forecast.",
+  "nl": "Comicast maakt van je wijzerplaat een strip in drie plaatjes: NU, DE OMSLAG en VANAVOND. Halftoonluchten, zwarte inkt en tekstballonnen, met de tijd als titel van de strip.\n\nHet bovenste plaatje is nu: de tijd in grote stripletters, de datum in een onderschrift en het weer van dit moment met een tekstballon (8°, VOELT 5°). Het tweede plaatje is het moment waarop je weer omslaat. De face scant de uurverwachting op omslagpunten en kiest de belangrijkste: wanneer de regen begint of stopt (13:00 REGEN! TOT 17:00), onweer, sneeuw, vorst, aantrekkende wind, mist, de zon die doorbreekt of, op een rustige dag, het warmste moment. Het derde plaatje toont vanavond (of morgenvroeg als de avond al begonnen is): de temperatuur en hoe die aanvoelt.\n\nElk plaatje tekent zijn eigen scène: zon, maan en sterren, wolken, regen, sneeuw, bliksem, mist en wind, op een halftoonlucht die meekleurt met het weer en het moment van de dag. Als je je pols draait komt de strip even tot leven: regen valt, zonnestralen groeien, bliksem flitst.\n\nHOE HET WERKT\n\n- Gebruikt het huidige weer en de uurverwachting die je horloge van je telefoon krijgt\n- Een uur telt als nat vanaf 50% neerslagkans (30% of 70% in de instellingen)\n- Gevoelstemperatuur: windchill of hittegetal (formules van de Amerikaanse National Weather Service); voor nu de waarde van het horloge zelf\n- Omslag in de wind volgens de schaal van Beaufort (6 en 8)\n- Dag of nacht per plaatje uit de echte zonsopkomst en -ondergang op jouw plek (als het horloge die kent)\n- Geen verwachting: de face valt terug op twee plaatjes, nooit op lege velden of streepjes\n\nVERDER\n\n- Always-on op AMOLED: een ontwerp in alleen inkt met holle stripletters, elke minuut iets verschoven\n- MIP-horloges: een eigen ontwerp in het 64-kleurenpalet, met seconden\n- Temperaturen volgen je horloge (Celsius of Fahrenheit), wind in km/h of mph, tijden in 12 of 24 uur\n- Instellingen: klokformaat, tijd van het avondplaatje (18:00 tot 22:00), regendrempel, animatie\n- 16 talen, gratis, geen account, geen telefoonapp nodig\n\nDe verwachting is zo goed als de weerdienst op je telefoon; Comicast laat zien wat die zegt en maakt zelf geen verwachting.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "173",
+  "icon": "assets/icons/comicast.png",
+  "shots": [],
+  "changed": 1796133688808,
+  "whatsnew": "",
+  "devices": 76,
+  "updates": 1
+ },
+ {
   "id": "c961a7ef-8bd1-43bc-9fe3-86ca80908b5d",
   "slug": "semafoor",
   "name": "Semafoor - Rail signal: train hard, easy or rest",

@@ -1716,6 +1716,28 @@
           "From dawn to a starry night, drawn like an old railway poster"
         ]
       ]
+    },
+    "comicast": {
+      "title": "Comicast",
+      "tag": "Your weather day as a comic strip",
+      "cat": "faces",
+      "id": "b3d78684-5859-49c1-aaf2-1bca95dde5ed",
+      "pending": true,
+      "accent": "#F2C230",
+      "screens": [
+        [
+          "Your weather day as a comic strip",
+          "Now, the turn and tonight in three panels"
+        ],
+        [
+          "It finds the moment that matters",
+          "When rain starts, thunder rolls in or the sun breaks through"
+        ],
+        [
+          "How it really feels, and tonight",
+          "Feels-like temperature now and after dark"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1786,6 +1808,7 @@
     "luciole",
     "hopline",
     "septet",
-    "semafoor"
+    "semafoor",
+    "comicast"
   ]
 }
