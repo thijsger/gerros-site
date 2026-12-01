@@ -855,6 +855,37 @@
   "main": "1",
   "screens": 5
  },
+ "jellytime": {
+  "circles": {
+   "1": [
+    1153.6,
+    492.2,
+    240.3,
+    "bezel+lijn"
+   ],
+   "2": [
+    335.2,
+    482.4,
+    226.3,
+    "bezel+lijn"
+   ],
+   "3": [
+    1146.4,
+    506.7,
+    240.5,
+    "bezel+lijn"
+   ],
+   "cover": [
+    251.2,
+    242.3,
+    124.2,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "jetshift": {
   "circles": {
    "1": [

@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "eb5fb309-d671-4ed8-98f1-de03c96b4c11",
+  "slug": "jellytime",
+  "name": "Jellytime - Jelly digits that show your energy",
+  "desc": "Jellytime sets the time in four fat digits of jelly on squared paper, hours on top and minutes below. When you turn your wrist they wobble and spring back, and when a minute ticks over the new digit drops in, squashes and bounces up. The whole wobble takes less than a second.\n\nThe jelly is your Body Battery. Rested, it is firm: the digits stand up straight and only quiver briefly. Tired, it goes soft: the digits sag, spread at the bottom and wobble long and slow. Stress shows as trembling edges, so on a calm morning the digits are smooth and after a hectic day they shiver. A small battery under the time gives the exact number.\n\nWHAT IT DOES\n\n- Time in four big jelly digits, readable at a glance; 12 or 24 hours as set on your watch\n- Body Battery sets the firmness: how straight the digits stand and how they wobble\n- Stress makes the edges tremble (calm stress keeps them smooth)\n- Body Battery as a small battery with the number; the date above the time\n- A jelly bead in the centre squeezes every second\n- Five flavours: raspberry, lime, orange, blueberry or mixed\n- Light squared paper, dark paper, or automatic: dark between your bedtime and wake time\n- On MIP watches a design made for 64 colours, with the bead still squeezing in low power\n- Always-on display on AMOLED: only dim outlines of the digits and the date, shifted every minute\n- Without Body Battery or stress data the digits stay neutral and the battery is simply left out\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Body Battery and stress come from your watch (the watch face complication or the sensor history); watches that do not measure them show the digits at a neutral firmness. Settings are in the Connect IQ app on your phone. Jellytime is a watch face for fun and awareness, not a medical device.",
+  "nl": "Jellytime zet de tijd in vier dikke cijfers van gelatine op ruitjespapier, de uren boven en de minuten onder. Als je je pols draait drillen ze en veren ze terug, en bij elke nieuwe minuut valt het nieuwe cijfer erin, wordt het platgedrukt en veert het op. Het hele gedril duurt minder dan een seconde.\n\nDe gelatine is je Body Battery. Uitgerust is ze stevig: de cijfers staan rechtop en trillen maar even na. Moe wordt ze slap: de cijfers zakken in, worden onderaan breder en drillen lang en traag. Stress zie je aan trillende randjes, dus op een rustige ochtend zijn de cijfers glad en na een drukke dag rillen ze. Een batterijtje onder de tijd geeft het precieze getal.\n\nWAT HET DOET\n\n- De tijd in vier grote gelatinecijfers, in één blik leesbaar; 12 of 24 uur zoals op je horloge\n- Body Battery bepaalt de stevigheid: hoe recht de cijfers staan en hoe ze drillen\n- Stress laat de randjes trillen (rust houdt ze glad)\n- Body Battery als klein batterijtje met het getal; de datum boven de tijd\n- Een gelatinekraaltje in het midden knijpt elke seconde\n- Vijf smaken: framboos, limoen, sinaasappel, bosbes of gemengd\n- Licht ruitjespapier, donker papier, of automatisch: donker tussen je bedtijd en wektijd\n- Op MIP-horloges een ontwerp voor 64 kleuren, en het kraaltje knijpt ook in low power door\n- Always-on op AMOLED: alleen gedimde omtrekken van de cijfers en de datum, elke minuut verschoven\n- Zonder Body Battery of stress blijven de cijfers neutraal en valt het batterijtje gewoon weg\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Body Battery en stress komen van je horloge (de complicatie van de wijzerplaat of de sensorhistorie); horloges die ze niet meten tonen de cijfers met een neutrale stevigheid. De instellingen staan in de Connect IQ-app op je telefoon. Jellytime is een wijzerplaat voor plezier en inzicht, geen medisch hulpmiddel.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "168",
+  "icon": "assets/icons/jellytime.png",
+  "shots": [],
+  "changed": 1796126170418,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "3ddce6e7-0a36-4dfb-8929-819a657961c9",
   "slug": "slinger",
   "name": "Slinger - Pendulum clock that slows as you sit",

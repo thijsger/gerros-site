@@ -1540,6 +1540,28 @@
           "Switches to ebony and steel during your sleep hours"
         ]
       ]
+    },
+    "jellytime": {
+      "title": "Jellytime",
+      "tag": "Jelly digits that show your energy",
+      "cat": "faces",
+      "id": "eb5fb309-d671-4ed8-98f1-de03c96b4c11",
+      "pending": true,
+      "accent": "#E8445E",
+      "screens": [
+        [
+          "Firm jelly when you are rested",
+          "Body Battery sets how straight the digits stand"
+        ],
+        [
+          "Soft and wobbly when you are tired",
+          "Low Body Battery makes the digits sag; stress makes them shiver"
+        ],
+        [
+          "Five jelly flavours",
+          "Raspberry, lime, orange, blueberry or mixed"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1602,6 +1624,7 @@
     "rollset",
     "afterglow",
     "stitchyear",
-    "slinger"
+    "slinger",
+    "jellytime"
   ]
 }
