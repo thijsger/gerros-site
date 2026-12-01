@@ -2265,6 +2265,37 @@
   "main": "1",
   "screens": 4
  },
+ "shiftwheel": {
+  "circles": {
+   "1": [
+    366.6,
+    494.8,
+    235.8,
+    "bezel+lijn"
+   ],
+   "2": [
+    1128.4,
+    499.2,
+    253.5,
+    "bezel+lijn"
+   ],
+   "3": [
+    372.5,
+    498.1,
+    230.3,
+    "bezel+lijn"
+   ],
+   "cover": [
+    249.1,
+    245.6,
+    125.3,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "skipower": {
   "circles": {
    "1": [

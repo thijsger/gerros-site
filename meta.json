@@ -2239,6 +2239,28 @@
           "Every blast played as a vibration on your wrist"
         ]
       ]
+    },
+    "shiftwheel": {
+      "title": "Shiftwheel",
+      "tag": "Shift rota calendar wheel with countdown",
+      "cat": "faces",
+      "id": "e4d23157-aad0-4457-a24c-a9938584a1a4",
+      "pending": true,
+      "accent": "#F4A026",
+      "screens": [
+        [
+          "Two weeks of shifts in one ring",
+          "Today at twelve, the next ten days in colour"
+        ],
+        [
+          "Day, late and night shifts",
+          "Counts down to the end of your shift"
+        ],
+        [
+          "Dark or paper look",
+          "Your own pattern, start date and shift hours"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2333,6 +2355,7 @@
     "staffwise",
     "polestar",
     "takt",
-    "sternlight"
+    "sternlight",
+    "shiftwheel"
   ]
 }
