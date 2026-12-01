@@ -1760,6 +1760,28 @@
           "A copper Moon in the Earth’s shadow when no solar eclipse is near"
         ]
       ]
+    },
+    "candlewick": {
+      "title": "Candlewick",
+      "tag": "Candle watch face for Body Battery",
+      "cat": "faces",
+      "id": "53e89419-b511-4609-874b-00243196962a",
+      "pending": true,
+      "accent": "#F2A93B",
+      "screens": [
+        [
+          "Your Body Battery as a candle",
+          "It burns down through the day as your energy runs low"
+        ],
+        [
+          "See when you will run empty",
+          "The candle predicts the time your Body Battery hits zero"
+        ],
+        [
+          "Hour marks on the candle",
+          "Where your Body Battery will be at each hour, and at bedtime"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1832,6 +1854,7 @@
     "septet",
     "semafoor",
     "comicast",
-    "syzygy"
+    "syzygy",
+    "candlewick"
   ]
 }

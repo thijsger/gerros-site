@@ -406,6 +406,37 @@
   "main": "1",
   "screens": 5
  },
+ "candlewick": {
+  "circles": {
+   "1": [
+    405.9,
+    493.8,
+    215.5,
+    "GESCHAT"
+   ],
+   "2": [
+    1111.1,
+    509.0,
+    268.9,
+    "GESCHAT"
+   ],
+   "3": [
+    386.0,
+    502.3,
+    247.3,
+    "GESCHAT"
+   ],
+   "cover": [
+    249.1,
+    244.4,
+    135.0,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "cardvault": {
   "circles": {
    "1": [

@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "53e89419-b511-4609-874b-00243196962a",
+  "slug": "candlewick",
+  "name": "Candlewick - Candle Watch Face for Body Battery",
+  "desc": "Candlewick is one tall candle on black with a living flame. The length of the candle is your Body Battery, and the painted hour bands on the wax work like a medieval candle clock: each band sits where your energy is expected to be at that hour. The lowest band tells you, on today's course, when you will run empty. The time stands large and thin beside it.\n\nThe forecast comes from today's slope of your Body Battery, measured robustly (the median of the slopes, so one workout or a short rest does not throw it off). If your energy is flat or rising, Candlewick shows where you will be at bedtime instead. Stress peaks of the day run down the candle as wax drips. After the night, the first glance shows a small curl of smoke as the candle is lit again.\n\nWHAT IT DOES\n- Candle length = Body Battery now, with the number at the top.\n- Hour bands at the forecast level, the empty moment at the foot (\"EMPTY 22:40\") or the level at bedtime (\"BEDTIME 23%\").\n- Today's high-stress periods (Garmin level 76-100) as wax drips: longer drip = longer peak.\n- At night: a small, quiet flame and your wake-up time.\n- Without Body Battery (older watches): the candle burns through your day from wake-up to bedtime, with an hour scale and the time left until bed.\n- The flame flickers when you raise your wrist; on MIP watches it keeps living every second, even in low power.\n- Always-on (AMOLED): only the outline of the candle and flame plus the time, under 10 percent luminance, shifting every minute.\n- Three candles: ivory, beeswax, deep red. 12/24 h follows your watch. 16 languages.\n\nWHAT IT NEEDS\nBody Battery and stress for the forecast and the drips (most watches from 2019 on); otherwise the day candle. Wake and sleep times from your user profile. No phone, no account, all data stays on the watch. The forecast is an estimate from today's trend, not medical advice.",
+  "nl": "Candlewick is één hoge kaars op zwart met een levende vlam. De lengte van de kaars is je Body Battery, en de geschilderde uurbanden op de was werken als een middeleeuwse kaarsklok: elke band staat waar je energie op dat uur naar verwachting staat. De onderste band zegt je wanneer je op deze koers leeg bent. De tijd staat groot en dun ernaast.\n\nDe voorspelling komt uit de helling van je Body Battery van vandaag, robuust gemeten (de mediaan van de hellingen, zodat één training of een korte rustpauze hem niet van slag brengt). Is je energie vlak of stijgt hij, dan toont Candlewick je stand bij bedtijd. Stresspieken van de dag lopen als waslopers langs de kaars. Na de nacht laat de eerste blik een klein rookpluimpje zien: de kaars wordt opnieuw aangestoken.\n\nWAT HET DOET\n- Kaarslengte = Body Battery nu, met het getal bovenaan.\n- Uurbanden op de voorspelde hoogte, het leeg-moment aan de voet (\"LEEG 22:40\") of de stand bij bedtijd (\"BEDTIJD 23%\").\n- De periodes met hoge stress van vandaag (Garmin-niveau 76-100) als waslopers: langere loper = langere piek.\n- 's Nachts: een kleine, rustige vlam en je opstaantijd.\n- Zonder Body Battery (oudere horloges): de kaars brandt door je dag van wektijd tot bedtijd, met een uurschaal en de tijd tot bedtijd.\n- De vlam flakkert als je je pols draait; op MIP-horloges leeft hij elke seconde, ook in de spaarstand.\n- Always-on (AMOLED): alleen de omtrek van kaars en vlam plus de tijd, onder 10 procent luminantie, elke minuut verschoven.\n- Drie kaarsen: ivoor, bijenwas, donkerrood. 12/24 u volgt je horloge. 16 talen.\n\nWAT HET NODIG HEEFT\nBody Battery en stress voor de voorspelling en de waslopers (de meeste horloges vanaf 2019); anders de dagkaars. Wek- en slaaptijd uit je gebruikersprofiel. Geen telefoon, geen account, alle gegevens blijven op het horloge. De voorspelling is een schatting uit de trend van vandaag, geen medisch advies.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "168",
+  "icon": "assets/icons/candlewick.png",
+  "shots": [],
+  "changed": 1796138697585,
+  "whatsnew": "",
+  "devices": 76,
+  "updates": 1
+ },
+ {
   "id": "b09d4652-ddd3-4abd-a241-35b00b346578",
   "slug": "syzygy",
   "name": "Syzygy - Next eclipse you can see, as a face",
