@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "cfdc7e37-3080-4c5a-b1e1-16e92e50c324",
+  "slug": "hopline",
+  "name": "Hopline - Pixel Platformer Watch Face",
+  "desc": "Hopline is a tiny pixel platformer that plays itself on your wrist. A hare in a red scarf stands on a level built from your own heart rate of the last four hours: calm hours are meadows, a workout becomes a mountain with a snowy top in zones 4 and 5. The time stands large in the sky, with the date and your heart rate above it.\n\nThe flag next to the hare is your step goal. Its banner climbs the pole as you walk, and the line below says when you will reach it at today's pace (flag at 17:40), or how many steps are left. The floating blocks are your weekly active minutes and today's floors: they fill with gold and turn into coins when you reach the goal. Raise your wrist and the hare hops. At night he sleeps under the moon.\n\nWHAT IT DOES\n- Level = your heart rate of the last 4 hours, scaled between your resting heart rate and the top of your own zone 5 (or your elevation, for hikes).\n- Step goal as a flag, with a forecast of the time you will reach it at today's pace.\n- Goal blocks for weekly active minutes and floors climbed; coins when reached.\n- The sky follows sunrise and sunset; the hare sleeps in your sleep window.\n- A hop when you raise your wrist (can be turned off).\n- Always-on (AMOLED): its own design with the outline of the level, the hare and the time, under 10 percent luminance, shifting every minute. MIP watches: the hare keeps blinking and twitching its ears in low power.\n- Three worlds: meadow, desert, snow. 12/24 h and units follow your watch. 16 languages.\n\nWHAT IT NEEDS\nWrist heart rate history; without it the level becomes gentle hills. Floors need a barometric altimeter; a block without data is hidden. Wake and sleep times and heart rate zones come from your user profile. No phone, no account: all data stays on the watch. The forecast is an estimate from today's pace.",
+  "nl": "Hopline is een piepkleine pixel-platformer die zichzelf speelt op je pols. Een haas met een rode sjaal staat op een level dat gebouwd is uit je eigen hartslag van de laatste vier uur: rustige uren zijn weides, een training wordt een berg met een besneeuwde top in zone 4 en 5. De tijd staat groot in de lucht, met de datum en je hartslag erboven.\n\nDe vlag naast de haas is je stapdoel. Het doek klimt in de mast terwijl je loopt, en de regel eronder zegt wanneer je hem haalt in het tempo van vandaag (vlag om 17:40), of hoeveel stappen je nog moet. De zwevende blokken zijn je actieve minuten van de week en je verdiepingen van vandaag: ze vullen zich met goud en worden munten als je het doel haalt. Draai je pols en de haas maakt een sprongetje. 's Nachts slaapt hij onder de maan.\n\nWAT HET DOET\n- Level = je hartslag van de laatste 4 uur, geschaald tussen je rusthartslag en de top van je eigen zone 5 (of je hoogte, voor wandeltochten).\n- Stapdoel als vlag, met een voorspelling van het tijdstip waarop je het haalt in het tempo van vandaag.\n- Doelblokken voor actieve minuten per week en beklommen verdiepingen; munten als ze gehaald zijn.\n- De lucht volgt zonsopkomst en zonsondergang; de haas slaapt in je slaapvenster.\n- Een sprongetje als je je pols draait (uit te zetten).\n- Always-on (AMOLED): een eigen ontwerp met de omtrek van het level, de haas en de tijd, onder 10 procent luminantie, elke minuut verschoven. MIP-horloges: de haas blijft knipperen en met zijn oren flappen, ook in de spaarstand.\n- Drie werelden: weide, woestijn, sneeuw. 12/24 uur en eenheden volgen je horloge. 16 talen.\n\nWAT HET NODIG HEEFT\nHartslaggeschiedenis van de pols; zonder wordt het level een rustig heuvellandschap. Verdiepingen vragen een barometrische hoogtemeter; een blok zonder gegevens verdwijnt. Wek- en slaaptijden en hartslagzones komen uit je gebruikersprofiel. Geen telefoon, geen account: alle gegevens blijven op het horloge. De voorspelling is een schatting uit je tempo van vandaag.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "268",
+  "icon": "assets/icons/hopline.png",
+  "shots": [],
+  "changed": 1796131454415,
+  "whatsnew": "",
+  "devices": 76,
+  "updates": 1
+ },
+ {
   "id": "6aaed6be-6431-4964-aae5-f4247e320cdd",
   "slug": "luciole",
   "name": "Luciole - Fireflies that flash together when calm",

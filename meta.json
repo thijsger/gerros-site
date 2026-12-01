@@ -1650,6 +1650,28 @@
           "The sky follows the real sun where you are"
         ]
       ]
+    },
+    "hopline": {
+      "title": "Hopline",
+      "tag": "Pixel platformer watch face",
+      "cat": "faces",
+      "id": "cfdc7e37-3080-4c5a-b1e1-16e92e50c324",
+      "pending": true,
+      "accent": "#E84A4A",
+      "screens": [
+        [
+          "A level built from your heart rate",
+          "Calm hours are meadows, a workout becomes a mountain"
+        ],
+        [
+          "Your step goal is the flag",
+          "Goal blocks turn into coins when you reach them"
+        ],
+        [
+          "At night the hare sleeps",
+          "The sky follows your sunrise and sunset"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1717,6 +1739,7 @@
     "riso",
     "enso",
     "aubade",
-    "luciole"
+    "luciole",
+    "hopline"
   ]
 }

@@ -831,6 +831,37 @@
   "main": "1",
   "screens": 5
  },
+ "hopline": {
+  "circles": {
+   "1": [
+    1078.7,
+    505.3,
+    265.7,
+    "bezel+lijn"
+   ],
+   "2": [
+    377.5,
+    498.2,
+    222.8,
+    "bezel+lijn"
+   ],
+   "3": [
+    1141.7,
+    511.3,
+    241.2,
+    "bezel+lijn"
+   ],
+   "cover": [
+    246.8,
+    244.8,
+    124.9,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "hydrosmart": {
   "circles": {
    "1": [
