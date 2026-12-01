@@ -2151,6 +2151,28 @@
           "It learns from your heart rate how long you usually rest"
         ]
       ]
+    },
+    "staffwise": {
+      "title": "Staffwise",
+      "tag": "Read notes, tap rhythm",
+      "cat": "tools",
+      "id": "79ccc267-9ba9-4a55-be79-e7f9fdbda38c",
+      "pending": true,
+      "accent": "#F5C242",
+      "screens": [
+        [
+          "Read notes in spare minutes",
+          "Pick the name from seven letters, no sound needed"
+        ],
+        [
+          "Tap the rhythm, feel the beat",
+          "The beat buzzes on your wrist, every tap is timed"
+        ],
+        [
+          "Clefs, keys, intervals and fretboard",
+          "For guitar, bass and ukulele too"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2241,6 +2263,7 @@
     "loopwise",
     "dancecard",
     "pramline",
-    "cragday"
+    "cragday",
+    "staffwise"
   ]
 }

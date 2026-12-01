@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "79ccc267-9ba9-4a55-be79-e7f9fdbda38c",
+  "slug": "staffwise",
+  "name": "Staffwise - Read Notes, Tap Rhythm",
+  "desc": "Staffwise turns spare minutes into music reading practice, without sound. A note appears on the staff, you pick its name from seven letters along the edge. Notes you miss come back sooner, notes you know well step aside, and new ledger lines arrive once you read the current range quickly and reliably.\nThe part only a watch can do: rhythm. A bar of notation appears, four buzzes count you in and you tap the rhythm while the beat keeps buzzing on your wrist. Staffwise compares every tap with the written note and shows your average gap in milliseconds and whether you tend to rush or drag.\nWHAT IT DOES\nNote reading in treble, bass, alto and tenor clef, or treble and bass mixed, with up to three ledger lines. Key signatures in major and minor, intervals from a second to an octave, and the fretboard for guitar, bass guitar and ukulele. Every item has its own Leitner box, the next question leans towards your weak spots, and a level goes up at 90 percent right with a quick median time; you can also set levels by hand. Rhythm in six levels from quarter notes to syncopation and sixteenths, tempo 40 to 160 bpm, and a tap offset you can measure. Note names as C D E, with H, or as Do Re Mi. Daily goal on the ring, a map of your staff by mastery, last 30 days, history with deleting, optional reminder on days you have not practised. Works fully with buttons or touch. Glance shows today's notes against your goal.\nWHAT IT NEEDS\nA Garmin watch from the list. Vibration must be on for the rhythm beat. Taps on a watch carry a delay of a few tens of milliseconds, so the rhythm check is generous and the tap offset lets you subtract your own delay. Everything stays on the watch.",
+  "nl": "Staffwise maakt van losse minuten oefentijd voor noten lezen, zonder geluid. Er verschijnt een noot op de balk en jij kiest de naam uit zeven letters langs de rand. Noten die je mist komen eerder terug, noten die je kent gaan opzij, en nieuwe hulplijnen komen erbij zodra je het huidige bereik vlot en foutloos leest.\nWat alleen een horloge kan: ritme. Je ziet een maat in notatie, vier trillingen tellen af en je tikt het ritme terwijl de tel op je pols doortrilt. Staffwise vergelijkt elke tik met de geschreven noot en toont je gemiddelde afwijking in milliseconden en of je jaagt of sleept.\nWAT HET DOET\nNoten lezen in viool-, bas-, alt- en tenorsleutel, of viool en bas door elkaar, tot drie hulplijnen. Voortekens in majeur en mineur, intervallen van secunde tot octaaf en de greepplank voor gitaar, basgitaar en ukelele. Elk item heeft een eigen Leitner-doos, de volgende vraag gaat naar je zwakke plekken, en een niveau gaat omhoog bij 90 procent goed en een vlotte mediane tijd; niveaus kun je ook zelf zetten. Ritme in zes niveaus van kwarten tot syncopen en zestienden, tempo 40 tot 160 bpm, en een tikvertraging die je kunt meten. Nootnamen als C D E, met H, of als Do Re Mi. Dagdoel op de ring, een kaart van je balk naar beheersing, laatste 30 dagen, historie met verwijderen, herinnering op dagen dat je nog niet geoefend hebt. Volledig met knoppen of touch. De glance toont je noten van vandaag tegen je doel.\nWAT HET NODIG HEEFT\nEen Garmin-horloge uit de lijst. Trillen moet aan staan voor de tel. Tikken op een horloge hebben een vertraging van enkele tientallen milliseconden, dus de ritmetoets is ruim en met de tikvertraging verreken je je eigen vertraging. Alles blijft op het horloge.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "202",
+  "icon": "assets/icons/staffwise.png",
+  "shots": [],
+  "changed": 1796152207994,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "0ccf9a7c-5760-4972-9657-0eec17a96874",
   "slug": "cragday",
   "name": "Cragday - Outdoor Climbing Tracker",
