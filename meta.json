@@ -1777,6 +1777,28 @@
           "Where your Body Battery will be at each hour, and at bedtime"
         ]
       ]
+    },
+    "barotrend": {
+      "title": "Barotrend",
+      "tag": "Barometer with 3-hour pressure trend",
+      "cat": "faces",
+      "id": "085b1e3e-c6dd-4632-998d-36187f5dfe9c",
+      "pending": true,
+      "accent": "#D4A94A",
+      "screens": [
+        [
+          "A barometer that shows the trend",
+          "Falling quickly turns red, in the words of the sea forecast"
+        ],
+        [
+          "The brass hand marks three hours ago",
+          "The arc between the two hands is the pressure trend"
+        ],
+        [
+          "In hPa or inHg",
+          "Follows the units of your watch"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1850,6 +1872,7 @@
     "semafoor",
     "comicast",
     "syzygy",
-    "candlewick"
+    "candlewick",
+    "barotrend"
   ]
 }

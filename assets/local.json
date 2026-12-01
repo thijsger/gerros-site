@@ -227,6 +227,37 @@
   "main": "1",
   "screens": 5
  },
+ "barotrend": {
+  "circles": {
+   "1": [
+    381.5,
+    499.4,
+    236.4,
+    "bezel+lijn"
+   ],
+   "2": [
+    1180.8,
+    482.6,
+    211.8,
+    "bezel+lijn"
+   ],
+   "3": [
+    378.4,
+    483.3,
+    226.6,
+    "bezel+lijn"
+   ],
+   "cover": [
+    251.1,
+    242.0,
+    127.9,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "baseline": {
   "circles": {
    "1": [

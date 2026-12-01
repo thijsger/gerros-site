@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "085b1e3e-c6dd-4632-998d-36187f5dfe9c",
+  "slug": "barotrend",
+  "name": "Barotrend - Barometer with 3-hour pressure trend",
+  "desc": "Barotrend is an aneroid barometer on your wrist: a dark lacquered plate with a brass scale ring from 960 to 1050 hPa, the engraved words Storm, Rain, Change, Fair and Very Dry, a black pressure needle and a brass set hand. On a real barometer you turned the set hand onto the needle every morning, so that you could see later whether the pressure had risen or fallen. Barotrend does that for you: the brass hand always sits on the pressure of three hours ago, and the arc between the two hands is the trend.\n\nThe trend is what forecasts the weather, not the number. Barotrend names it the way the Met Office does in its sea forecasts: steady, rising or falling slowly, rising or falling, quickly, or very rapidly, with the change in hPa. A fast fall lights up in red. It uses sea-level pressure and ignores pressure changes that come from your own climb or descent, so a mountain hike does not show up as a storm. Two slim hands tell the time on twelve ivory dots, and when you turn your wrist the needle settles as if you had tapped the glass.\n\nWHAT IT DOES\n\n- Sea-level pressure on a 960-1050 hPa scale, or in inHg when your watch uses feet\n- A brass set hand on the pressure of three hours ago and a coloured arc between the hands: red falling, green rising, thicker when faster\n- The trend in words and numbers (Met Office terms, for example Falling quickly, -4.8 hPa)\n- Walking, cycling or a cable car do not count as weather: changes that come from altitude are left out\n- Keeps its own pressure log, so the trend is back right after a restart\n- Two dials: black lacquer and brass, or silvered ivory and brass\n- Always-on display on AMOLED: only the 10 hPa marks, the outlines of the hands and a thin trend arc, shifted every minute\n- MIP watches: a design of its own in the 64-colour palette; optional seconds dot\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch with a barometer from the supported list. The trend appears once the watch has about three hours of pressure history. The words on the dial are the traditional barometer words, not a forecast service. Settings are in the Connect IQ app on your phone.",
+  "nl": "Barotrend is een aneroïde barometer om je pols: een donkere gelakte plaat met een messing schaalring van 960 tot 1050 hPa, de gegraveerde woorden Storm, Regen, Veranderlijk, Mooi weer en Zeer droog, een zwarte drukwijzer en een messing sleepwijzer. Op een echte barometer draaide je elke ochtend de sleepwijzer op de naald, zodat je later zag of de druk was gestegen of gedaald. Barotrend doet dat voor je: de messing wijzer staat altijd op de druk van drie uur geleden, en de boog tussen de twee wijzers is de tendens.\n\nDe tendens voorspelt het weer, niet het getal. Barotrend noemt hem zoals de Met Office dat in zijn zeeweerberichten doet: stabiel, langzaam stijgend of dalend, stijgend of dalend, snel, of zeer snel, met de verandering in hPa. Een snelle daling licht rood op. Barotrend rekent met de luchtdruk op zeeniveau en laat drukverandering door je eigen klim of afdaling weg, dus een bergwandeling geeft geen nep-storm. Twee slanke wijzers geven de tijd op twaalf ivoren stippen, en als je je pols draait komt de naald tot rust alsof je op het glas klopt.\n\nWAT HET DOET\n\n- Luchtdruk op zeeniveau op een schaal van 960-1050 hPa, of in inHg als je horloge in voet staat\n- Een messing sleepwijzer op de druk van drie uur geleden en een gekleurde boog tussen de wijzers: rood dalend, groen stijgend, dikker als het sneller gaat\n- De tendens in woorden en cijfers (Met Office-termen, bijvoorbeeld Snel dalend, -4,8 hPa)\n- Lopen, fietsen of een kabelbaan tellen niet als weer: verandering door hoogte wordt weggelaten\n- Houdt een eigen druklogboek bij, zodat de tendens na een herstart meteen terug is\n- Twee wijzerplaten: zwarte lak en messing, of zilverwit en messing\n- Always-on op AMOLED: alleen de streepjes per 10 hPa, de omtrek van de wijzers en een dunne tendensboog, elke minuut iets verschoven\n- MIP-horloges: een eigen ontwerp in het 64-kleurenpalet; secondestip naar keuze\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge met barometer uit de lijst. De tendens verschijnt zodra het horloge ongeveer drie uur drukhistorie heeft. De woorden op de plaat zijn de traditionele barometerwoorden, geen weerdienst. De instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "167",
+  "icon": "assets/icons/barotrend.png",
+  "shots": [],
+  "changed": 1796139655508,
+  "whatsnew": "",
+  "devices": 74,
+  "updates": 1
+ },
+ {
   "id": "53e89419-b511-4609-874b-00243196962a",
   "slug": "candlewick",
   "name": "Candlewick - Candle Watch Face for Body Battery",
