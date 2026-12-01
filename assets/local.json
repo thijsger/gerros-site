@@ -2734,6 +2734,37 @@
   "main": "1",
   "screens": 4
  },
+ "sternlight": {
+  "circles": {
+   "1": [
+    356.3,
+    479.9,
+    236.3,
+    "GESCHAT"
+   ],
+   "2": [
+    1108.7,
+    497.4,
+    264.1,
+    "GESCHAT"
+   ],
+   "3": [
+    403.4,
+    506.7,
+    249.5,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.6,
+    242.0,
+    136.5,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "stitchyear": {
   "circles": {
    "1": [

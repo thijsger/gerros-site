@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "1a9082ee-5828-451e-8c3b-e9aa519a5636",
+  "slug": "sternlight",
+  "name": "Sternlight - COLREGs lights and rules trainer",
+  "desc": "Learn the collision regulations on your wrist: navigation lights, right of way, sound signals and day shapes. Sternlight shows a ship the way you would see her at night, as glowing lights on black water, and asks what she is, where she is going and what you do. Short daily sessions bring every card back just before you would forget it.\nA study and reference aid for sailors, motor boaters and exam candidates (RYA, ICC, SKS, USCG). Turn any ship in the lights explorer and watch her lights change with the sectors of Rule 21, work backwards from the lights you see to the ship, and check who gives way under Rules 12 to 18. Our own summaries of the rules, not the official text, and not for navigation.\nWHAT IT DOES\n115 cards: lights from three sides, which way she heads, 25 right-of-way situations, 16 sound signals felt as vibration and 9 day shapes. Spaced repetition with five boxes, new cards a few a day, an exam of 20 questions with your mistakes, progress per topic and a 14-day chart. Lights explorer with 23 ship types, What do I see (lights to ship), Who gives way (power, sail with tacks, fishing, restricted, not under command, constrained by draught), and a bearing helper: take two or three compass bearings and see if the bearing is steady (Rule 7). Glance with the cards due today. 16 languages.\nWHAT IT NEEDS\nNo phone, no internet, no account. The bearing helper uses the watch compass where the watch has one (about 5 degrees, a hint only) and works by hand everywhere else. Inland rules (CEVNI, US Inland) are not covered.",
+  "nl": "Leer de bepalingen ter voorkoming van aanvaring op je pols: navigatielichten, voorrang, geluidsseinen en dagmerken. Sternlight toont een schip zoals je het 's nachts ziet, als gloeiende lichten op zwart water, en vraagt wat het is, waar het heen gaat en wat jij doet. Korte dagelijkse sessies brengen elke kaart terug vlak voordat je hem zou vergeten.\nEen studie- en naslaghulp voor zeilers, motorbootvaarders en examenkandidaten (Klein Vaarbewijs, RYA, ICC, SKS). Draai elk schip in de lichtenkijker en zie zijn lichten veranderen met de sectoren van Regel 21, werk terug van de lichten die je ziet naar het schip, en kijk wie uitwijkt volgens Regel 12 tot 18. Eigen samenvattingen van de regels, niet de officiële tekst, en niet om mee te navigeren.\nWAT HET DOET\n115 kaarten: lichten van drie kanten, welke kant het schip op gaat, 25 voorrangssituaties, 16 geluidsseinen als trilling en 9 dagmerken. Herhaling met vijf vakken, elke dag een paar nieuwe kaarten, een examen van 20 vragen met je fouten, voortgang per onderwerp en een grafiek van 14 dagen. Lichtenkijker met 23 scheepstypen, Wat zie ik (lichten naar schip), Wie wijkt uit (motor, zeil met boeg, vissend, beperkt, onmanoeuvreerbaar, diepgangbeperkt) en een peilhulp: neem twee of drie kompaspeilingen en zie of de peiling staat (Regel 7). Glance met de kaarten van vandaag. 16 talen.\nWAT HET NODIG HEEFT\nGeen telefoon, geen internet, geen account. De peilhulp gebruikt het kompas van het horloge als dat er is (ongeveer 5 graden, alleen een aanwijzing) en werkt overal met de hand. Binnenvaartregels (BPR, CEVNI) zitten er niet in.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "202",
+  "icon": "assets/icons/sternlight.png",
+  "shots": [],
+  "changed": 1796154597349,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "e9d63bcc-db70-4e3e-a532-8ba512594322",
   "slug": "takt",
   "name": "Takt - Time Study and Takt Time",

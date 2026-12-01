@@ -2217,6 +2217,28 @@
           "Normal time plus allowance, and pieces per hour"
         ]
       ]
+    },
+    "sternlight": {
+      "title": "Sternlight",
+      "tag": "COLREGs lights and rules trainer",
+      "cat": "tools",
+      "id": "1a9082ee-5828-451e-8c3b-e9aa519a5636",
+      "pending": true,
+      "accent": "#2EE59D",
+      "screens": [
+        [
+          "Her lights, the way you see them at night",
+          "Turn the ship and watch each light come and go"
+        ],
+        [
+          "Who gives way?",
+          "Rules 12 to 18, from what you see to what you do"
+        ],
+        [
+          "Sound signals you can feel",
+          "Every blast played as a vibration on your wrist"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2310,6 +2332,7 @@
     "cragday",
     "staffwise",
     "polestar",
-    "takt"
+    "takt",
+    "sternlight"
   ]
 }
