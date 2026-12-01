@@ -2238,6 +2238,37 @@
   "main": "1",
   "screens": 3
  },
+ "syzygy": {
+  "circles": {
+   "1": [
+    1156.1,
+    501.4,
+    246.6,
+    "bezel+lijn"
+   ],
+   "2": [
+    369.0,
+    495.2,
+    237.1,
+    "bezel+lijn"
+   ],
+   "3": [
+    1119.4,
+    515.8,
+    271.9,
+    "bezel+lijn"
+   ],
+   "cover": [
+    249.2,
+    242.7,
+    133.9,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "treadset": {
   "circles": {
    "1": [

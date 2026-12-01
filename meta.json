@@ -1738,6 +1738,28 @@
           "Feels-like temperature now and after dark"
         ]
       ]
+    },
+    "syzygy": {
+      "title": "Syzygy",
+      "tag": "The next eclipse you can see, as a watch face",
+      "cat": "faces",
+      "id": "b09d4652-ddd3-4abd-a241-35b00b346578",
+      "pending": true,
+      "accent": "#F2A93B",
+      "screens": [
+        [
+          "The next eclipse you can see",
+          "Drawn the way you will see it from where you are"
+        ],
+        [
+          "Totality, counted down",
+          "Coverage, duration and your local time window"
+        ],
+        [
+          "Lunar eclipses too",
+          "A copper Moon in the Earth’s shadow when no solar eclipse is near"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1809,6 +1831,7 @@
     "hopline",
     "septet",
     "semafoor",
-    "comicast"
+    "comicast",
+    "syzygy"
   ]
 }
