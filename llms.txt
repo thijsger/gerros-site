@@ -77,40 +77,40 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Rollset](https://gerros.app/apps/rollset.html): Pipe offsets and cut lengths. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/e531ca30-f1af-43dd-af1a-96e22b92bd6c. Rating in the Connect IQ Store.
 - [Afterglow](https://gerros.app/apps/afterglow.html): Sunset and sunrise color score. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c. Rating in the Connect IQ Store.
 - [Stitchyear](https://gerros.app/apps/stitchyear.html): Temperature blanket watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/249aab40-788d-40dd-956e-41f4f41e178e. Status: in review.
-- [Slinger](https://gerros.app/apps/slinger.html): Pendulum clock that slows as you sit. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/3ddce6e7-0a36-4dfb-8929-819a657961c9. Status: in review.
-- [Jellytime](https://gerros.app/apps/jellytime.html): Jelly digits that show your energy. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/eb5fb309-d671-4ed8-98f1-de03c96b4c11. Status: in review.
-- [Riso](https://gerros.app/apps/riso.html): Risograph print, steps fill the plate. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/eae775f9-d245-4ffb-a4d6-d5ce0252998b. Status: in review.
-- [Enso](https://gerros.app/apps/enso.html): Zen brush circle that shows your stress. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c9ecc4d8-07d1-40c3-9301-97694ba72008. Status: in review.
-- [Aubade](https://gerros.app/apps/aubade.html): Morning report face with a real dawn sky. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/15e400bc-e9a0-4769-b42a-ba803bba0c4b. Status: in review.
-- [Luciole](https://gerros.app/apps/luciole.html): Fireflies that flash together when you are calm. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/6aaed6be-6431-4964-aae5-f4247e320cdd. Status: in review.
+- [Slinger](https://gerros.app/apps/slinger.html): Pendulum clock watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/3ddce6e7-0a36-4dfb-8929-819a657961c9. Status: in review.
+- [Jellytime](https://gerros.app/apps/jellytime.html): Jelly digital watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/eb5fb309-d671-4ed8-98f1-de03c96b4c11. Status: in review.
+- [Riso](https://gerros.app/apps/riso.html): Risograph print watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/eae775f9-d245-4ffb-a4d6-d5ce0252998b. Status: in review.
+- [Enso](https://gerros.app/apps/enso.html): Zen brush watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c9ecc4d8-07d1-40c3-9301-97694ba72008. Status: in review.
+- [Aubade](https://gerros.app/apps/aubade.html): Sunrise sky watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/15e400bc-e9a0-4769-b42a-ba803bba0c4b. Status: in review.
+- [Luciole](https://gerros.app/apps/luciole.html): Firefly meadow watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/6aaed6be-6431-4964-aae5-f4247e320cdd. Status: in review.
 - [Hopline](https://gerros.app/apps/hopline.html): Pixel platformer watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/cfdc7e37-3080-4c5a-b1e1-16e92e50c324. Status: in review.
-- [Septet](https://gerros.app/apps/septet.html): Your training week as a rosette. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/8cf74cf2-2b9b-45be-b493-b420f315b361. Status: in review.
-- [Semafoor](https://gerros.app/apps/semafoor.html): Rail signal: train hard, easy or rest. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c961a7ef-8bd1-43bc-9fe3-86ca80908b5d. Status: in review.
-- [Comicast](https://gerros.app/apps/comicast.html): Your weather day as a comic strip. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/b3d78684-5859-49c1-aaf2-1bca95dde5ed. Status: in review.
-- [Syzygy](https://gerros.app/apps/syzygy.html): The next eclipse you can see, as a watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/b09d4652-ddd3-4abd-a241-35b00b346578. Status: in review.
+- [Septet](https://gerros.app/apps/septet.html): Weekly training watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/8cf74cf2-2b9b-45be-b493-b420f315b361. Status: in review.
+- [Semafoor](https://gerros.app/apps/semafoor.html): Railway signal watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c961a7ef-8bd1-43bc-9fe3-86ca80908b5d. Status: in review.
+- [Comicast](https://gerros.app/apps/comicast.html): Comic weather watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/b3d78684-5859-49c1-aaf2-1bca95dde5ed. Status: in review.
+- [Syzygy](https://gerros.app/apps/syzygy.html): Eclipse countdown watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/b09d4652-ddd3-4abd-a241-35b00b346578. Status: in review.
 - [Candlewick](https://gerros.app/apps/candlewick.html): Candle watch face for Body Battery. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/53e89419-b511-4609-874b-00243196962a. Status: in review.
-- [Barotrend](https://gerros.app/apps/barotrend.html): Barometer with 3-hour pressure trend. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/085b1e3e-c6dd-4632-998d-36187f5dfe9c. Status: in review.
-- [Jumphour](https://gerros.app/apps/jumphour.html): Jumping hour with recovery time. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/77b63ed7-3615-47f5-b683-98e9212fcdd0. Status: in review.
-- [Wheelhouse](https://gerros.app/apps/wheelhouse.html): Roulette wheel that shows your step goal odds. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/0848f33d-bf0b-4410-82d9-5a9e51400d3e. Status: in review.
-- [Portolan](https://gerros.app/apps/portolan.html): Sea chart with 12 hours of wind barbs. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/d83a7d39-7d78-46d5-98b3-8509a9235762. Status: in review.
-- [Summitline](https://gerros.app/apps/summitline.html): Topo map with your weekly ascent. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/9db490bb-4215-46ea-aaf2-0d8ee563905c. Status: in review.
-- [Dayleaf](https://gerros.app/apps/dayleaf.html): Tear-off calendar with sun and moon. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/3850189a-362e-4e5d-8ba0-aae5328e23c2. Status: in review.
-- [Solargraph](https://gerros.app/apps/solargraph.html): Months of sun paths as a watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/a5fb1b4d-9547-487b-8b15-f7aea507e47a. Status: in review.
+- [Barotrend](https://gerros.app/apps/barotrend.html): Barometer watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/085b1e3e-c6dd-4632-998d-36187f5dfe9c. Status: in review.
+- [Jumphour](https://gerros.app/apps/jumphour.html): Jump hour watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/77b63ed7-3615-47f5-b683-98e9212fcdd0. Status: in review.
+- [Wheelhouse](https://gerros.app/apps/wheelhouse.html): Roulette watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/0848f33d-bf0b-4410-82d9-5a9e51400d3e. Status: in review.
+- [Portolan](https://gerros.app/apps/portolan.html): Sea chart wind watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/d83a7d39-7d78-46d5-98b3-8509a9235762. Status: in review.
+- [Summitline](https://gerros.app/apps/summitline.html): Topo map watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/9db490bb-4215-46ea-aaf2-0d8ee563905c. Status: in review.
+- [Dayleaf](https://gerros.app/apps/dayleaf.html): Tear-off calendar watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/3850189a-362e-4e5d-8ba0-aae5328e23c2. Status: in review.
+- [Solargraph](https://gerros.app/apps/solargraph.html): Sun path watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/a5fb1b4d-9547-487b-8b15-f7aea507e47a. Status: in review.
 - [Kith](https://gerros.app/apps/kith.html): Virtual pet that grows with your steps. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/b7f8fda7-400f-43f6-8f49-f61b26337b46. Status: in review.
 - [Ropeline](https://gerros.app/apps/ropeline.html): Jump rope counter and interval coach. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/935fb30b-2ef8-4316-92b4-f1d34de58438. Status: in review.
 - [Delve](https://gerros.app/apps/delve.html): Dungeon RPG powered by your steps. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/1bfc459c-123f-4ce0-8c95-ce01a67556f7. Status: in review.
 - [Synapse](https://gerros.app/apps/synapse.html): Brain training and daily sharpness. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/5b9609c3-3b79-4b2e-a714-236ddaf1352c. Status: in review.
-- [Hallload](https://gerros.app/apps/hallload.html): Indoor team sport load, no GPS. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/a682d55a-0322-4e3f-87d5-04a1e9fa4fd6. Status: in review.
+- [Hallload](https://gerros.app/apps/hallload.html): Indoor team sport tracker. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/a682d55a-0322-4e3f-87d5-04a1e9fa4fd6. Status: in review.
 - [Weekline](https://gerros.app/apps/weekline.html): Weekly running goal and streak. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/843b45e2-9b2a-4ad6-8992-95602c1fb2b4. Status: in review.
 - [Loopwise](https://gerros.app/apps/loopwise.html): Track and loop lap counter. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/0cd36f02-3f63-4aed-8ed4-aa3dbb5ded38. Status: in review.
 - [Dancecard](https://gerros.app/apps/dancecard.html): Dance counter per song. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/99243a72-5dbf-45fd-89d3-81a3e809ff22. Status: in review.
 - [Pramline](https://gerros.app/apps/pramline.html): Stroller running pace and steps. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/b797fe44-977b-4d36-bb6f-c1af3734d255. Status: in review.
 - [Cragday](https://gerros.app/apps/cragday.html): Outdoor climbing tracker. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/0ccf9a7c-5760-4972-9657-0eec17a96874. Status: in review.
-- [Staffwise](https://gerros.app/apps/staffwise.html): Read notes, tap rhythm. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/79ccc267-9ba9-4a55-be79-e7f9fdbda38c. Status: in review.
+- [Staffwise](https://gerros.app/apps/staffwise.html): Sight reading trainer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/79ccc267-9ba9-4a55-be79-e7f9fdbda38c. Status: in review.
 - [Polestar](https://gerros.app/apps/polestar.html): Polar scope alignment. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/187acdcf-1cae-48ac-987a-5c45eb874d68. Status: in review.
 - [Takt](https://gerros.app/apps/takt.html): Time study and takt time. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/e9d63bcc-db70-4e3e-a532-8ba512594322. Status: in review.
 - [Sternlight](https://gerros.app/apps/sternlight.html): COLREGs lights and rules trainer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/1a9082ee-5828-451e-8c3b-e9aa519a5636. Status: in review.
-- [Shiftwheel](https://gerros.app/apps/shiftwheel.html): Shift rota calendar wheel with countdown. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/e4d23157-aad0-4457-a24c-a9938584a1a4. Status: in review.
+- [Shiftwheel](https://gerros.app/apps/shiftwheel.html): Shift schedule watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/e4d23157-aad0-4457-a24c-a9938584a1a4. Status: in review.
 
 ## Pages
 

@@ -1516,7 +1516,7 @@
     },
     "slinger": {
       "title": "Slinger",
-      "tag": "Pendulum clock that slows as you sit",
+      "tag": "Pendulum clock watch face",
       "cat": "faces",
       "id": "3ddce6e7-0a36-4dfb-8929-819a657961c9",
       "pending": true,
@@ -1538,7 +1538,7 @@
     },
     "jellytime": {
       "title": "Jellytime",
-      "tag": "Jelly digits that show your energy",
+      "tag": "Jelly digital watch face",
       "cat": "faces",
       "id": "eb5fb309-d671-4ed8-98f1-de03c96b4c11",
       "pending": true,
@@ -1560,7 +1560,7 @@
     },
     "riso": {
       "title": "Riso",
-      "tag": "Risograph print, steps fill the plate",
+      "tag": "Risograph print watch face",
       "cat": "faces",
       "id": "eae775f9-d245-4ffb-a4d6-d5ce0252998b",
       "pending": true,
@@ -1582,7 +1582,7 @@
     },
     "enso": {
       "title": "Enso",
-      "tag": "Zen brush circle that shows your stress",
+      "tag": "Zen brush watch face",
       "cat": "faces",
       "id": "c9ecc4d8-07d1-40c3-9301-97694ba72008",
       "pending": true,
@@ -1604,7 +1604,7 @@
     },
     "aubade": {
       "title": "Aubade",
-      "tag": "Morning report face with a real dawn sky",
+      "tag": "Sunrise sky watch face",
       "cat": "faces",
       "id": "15e400bc-e9a0-4769-b42a-ba803bba0c4b",
       "pending": true,
@@ -1626,7 +1626,7 @@
     },
     "luciole": {
       "title": "Luciole",
-      "tag": "Fireflies that flash together when you are calm",
+      "tag": "Firefly meadow watch face",
       "cat": "faces",
       "id": "6aaed6be-6431-4964-aae5-f4247e320cdd",
       "pending": true,
@@ -1670,7 +1670,7 @@
     },
     "septet": {
       "title": "Septet",
-      "tag": "Your training week as a rosette",
+      "tag": "Weekly training watch face",
       "cat": "faces",
       "id": "8cf74cf2-2b9b-45be-b493-b420f315b361",
       "pending": true,
@@ -1692,7 +1692,7 @@
     },
     "semafoor": {
       "title": "Semafoor",
-      "tag": "Rail signal: train hard, easy or rest",
+      "tag": "Railway signal watch face",
       "cat": "faces",
       "id": "c961a7ef-8bd1-43bc-9fe3-86ca80908b5d",
       "pending": true,
@@ -1714,7 +1714,7 @@
     },
     "comicast": {
       "title": "Comicast",
-      "tag": "Your weather day as a comic strip",
+      "tag": "Comic weather watch face",
       "cat": "faces",
       "id": "b3d78684-5859-49c1-aaf2-1bca95dde5ed",
       "pending": true,
@@ -1736,7 +1736,7 @@
     },
     "syzygy": {
       "title": "Syzygy",
-      "tag": "The next eclipse you can see, as a watch face",
+      "tag": "Eclipse countdown watch face",
       "cat": "faces",
       "id": "b09d4652-ddd3-4abd-a241-35b00b346578",
       "pending": true,
@@ -1780,7 +1780,7 @@
     },
     "barotrend": {
       "title": "Barotrend",
-      "tag": "Barometer with 3-hour pressure trend",
+      "tag": "Barometer watch face",
       "cat": "faces",
       "id": "085b1e3e-c6dd-4632-998d-36187f5dfe9c",
       "pending": true,
@@ -1802,7 +1802,7 @@
     },
     "jumphour": {
       "title": "Jumphour",
-      "tag": "Jumping hour with recovery time",
+      "tag": "Jump hour watch face",
       "cat": "faces",
       "id": "77b63ed7-3615-47f5-b683-98e9212fcdd0",
       "pending": true,
@@ -1824,7 +1824,7 @@
     },
     "wheelhouse": {
       "title": "Wheelhouse",
-      "tag": "Roulette wheel that shows your step goal odds",
+      "tag": "Roulette watch face",
       "cat": "faces",
       "id": "0848f33d-bf0b-4410-82d9-5a9e51400d3e",
       "pending": true,
@@ -1846,7 +1846,7 @@
     },
     "portolan": {
       "title": "Portolan",
-      "tag": "Sea chart with 12 hours of wind barbs",
+      "tag": "Sea chart wind watch face",
       "cat": "faces",
       "id": "d83a7d39-7d78-46d5-98b3-8509a9235762",
       "pending": true,
@@ -1868,7 +1868,7 @@
     },
     "summitline": {
       "title": "Summitline",
-      "tag": "Topo map with your weekly ascent",
+      "tag": "Topo map watch face",
       "cat": "faces",
       "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
       "pending": true,
@@ -1890,7 +1890,7 @@
     },
     "dayleaf": {
       "title": "Dayleaf",
-      "tag": "Tear-off calendar with sun and moon",
+      "tag": "Tear-off calendar watch face",
       "cat": "faces",
       "id": "3850189a-362e-4e5d-8ba0-aae5328e23c2",
       "pending": true,
@@ -1912,7 +1912,7 @@
     },
     "solargraph": {
       "title": "Solargraph",
-      "tag": "Months of sun paths as a watch face",
+      "tag": "Sun path watch face",
       "cat": "faces",
       "id": "a5fb1b4d-9547-487b-8b15-f7aea507e47a",
       "pending": true,
@@ -2022,7 +2022,7 @@
     },
     "hallload": {
       "title": "Hallload",
-      "tag": "Indoor team sport load, no GPS",
+      "tag": "Indoor team sport tracker",
       "cat": "sport",
       "id": "a682d55a-0322-4e3f-87d5-04a1e9fa4fd6",
       "pending": true,
@@ -2154,7 +2154,7 @@
     },
     "staffwise": {
       "title": "Staffwise",
-      "tag": "Read notes, tap rhythm",
+      "tag": "Sight reading trainer",
       "cat": "tools",
       "id": "79ccc267-9ba9-4a55-be79-e7f9fdbda38c",
       "pending": true,
@@ -2242,7 +2242,7 @@
     },
     "shiftwheel": {
       "title": "Shiftwheel",
-      "tag": "Shift rota calendar wheel with countdown",
+      "tag": "Shift schedule watch face",
       "cat": "faces",
       "id": "e4d23157-aad0-4457-a24c-a9938584a1a4",
       "pending": true,
