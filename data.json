@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "e9d63bcc-db70-4e3e-a532-8ba512594322",
+  "slug": "takt",
+  "name": "Takt - Time Study and Takt Time",
+  "desc": "Takt is a stopwatch time study on your wrist, for industrial engineers, lean coaches and team leaders who stand at the line with one hand free. Split the job into up to six elements, press LAP (or tap the screen) at the end of each one, and Takt times every cycle element by element.\n\nWhile you time, the ring is one takt long: the cycle grows over it, element by element, and turns coral the moment it runs past takt. Under the big cycle time Takt tells you how many observations you still need for the accuracy you chose, so you know when to stop.\n\nWHAT IT DOES\n- Normal time per element: average x your rating x how often the element occurs (elements that happen every few cycles can be skipped).\n- Standard time with allowance, on normal time or as a share of the shift, and pieces per hour.\n- Takt time from available time per shift and demand, compared with the average cycle and the standard time.\n- Observations needed, live: n = (t s / (k mean)) squared with Student's t, at 95 or 90 percent and plus or minus 2, 5 or 10 percent. Shows the accuracy you have reached.\n- Outliers flagged automatically (per element, 3 times the interquartile range); every cycle can be counted, left out or deleted afterwards.\n- Undo a wrong press, even across the end of a cycle; leave out an abnormal cycle; discard a session.\n- Seconds, centiminutes (decimal minutes) or TMU.\n- Up to 12 studies with up to 120 cycles each, timed over as many sessions as you like.\n- Pages for the cycles (dot chart with average and takt), elements, standard time and observations.\n- Optional: saves to Garmin Connect with a lap per element and the results in the summary.\n- Glance with the standard time and how many observations are left. 16 languages.\n\nWHAT IT NEEDS\nAny supported watch; no sensors, no phone, no account. All data stays on the watch. Takt is a measuring aid; the rating and allowances are your professional judgement.",
+  "nl": "Takt is een tijdstudie met stopwatch op je pols, voor industrial engineers, lean-begeleiders en teamleiders die met één hand vrij aan de lijn staan. Deel het werk op in hooguit zes elementen, druk op LAP (of tik op het scherm) aan het eind van elk element en Takt meet elke cyclus per element.\n\nTijdens het meten is de ring één takt lang: de cyclus groeit er element voor element overheen en kleurt koraal zodra hij de takt voorbij is. Onder de grote cyclustijd zegt Takt hoeveel waarnemingen je nog nodig hebt voor de gekozen nauwkeurigheid, zodat je weet wanneer je kunt stoppen.\n\nWAT HET DOET\n- Normaaltijd per element: gemiddelde x je beoordeling x hoe vaak het element voorkomt (elementen die maar af en toe voorkomen kun je overslaan).\n- Standaardtijd met toeslag, op de normaaltijd of als deel van de dienst, en stuks per uur.\n- Takttijd uit beschikbare tijd per dienst en vraag, naast de gemiddelde cyclus en de standaardtijd.\n- Benodigde waarnemingen, live: n = (t s / (k gemiddelde)) in het kwadraat met de t-verdeling van Student, bij 95 of 90 procent en plus of min 2, 5 of 10 procent. Toont de bereikte nauwkeurigheid.\n- Uitschieters automatisch gemarkeerd (per element, 3 maal de interkwartielafstand); elke cyclus kun je achteraf laten meetellen, weglaten of verwijderen.\n- Een verkeerde druk terugdraaien, ook over het eind van een cyclus; een afwijkende cyclus weglaten; een sessie weggooien.\n- Seconden, centiminuten (decimale minuten) of TMU.\n- Tot 12 studies met elk tot 120 cycli, verdeeld over zoveel sessies als je wilt.\n- Pagina's voor de cycli (stippengrafiek met gemiddelde en takt), elementen, standaardtijd en waarnemingen.\n- Optioneel: opslaan in Garmin Connect met een ronde per element en de uitkomsten in de samenvatting.\n- Glance met de standaardtijd en hoeveel waarnemingen er nog nodig zijn. 16 talen.\n\nWAT HET NODIG HEEFT\nElk ondersteund horloge; geen sensoren, geen telefoon, geen account. Alle gegevens blijven op het horloge. Takt is een meethulpmiddel; de beoordeling en toeslagen blijven jouw vakoordeel.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/takt.png",
+  "shots": [],
+  "changed": 1796153896234,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "187acdcf-1cae-48ac-987a-5c45eb874d68",
   "slug": "polestar",
   "name": "Polestar - Polar Scope Alignment",

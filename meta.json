@@ -2195,6 +2195,28 @@
           "Where Polaris will be later tonight"
         ]
       ]
+    },
+    "takt": {
+      "title": "Takt",
+      "tag": "Time study and takt time",
+      "cat": "tools",
+      "id": "e9d63bcc-db70-4e3e-a532-8ba512594322",
+      "pending": true,
+      "accent": "#FFD60A",
+      "screens": [
+        [
+          "Time study on your wrist",
+          "Press LAP at each element, the ring is one takt long"
+        ],
+        [
+          "Every cycle at a glance",
+          "Average, spread and outliers against your takt"
+        ],
+        [
+          "Standard time, checked against takt",
+          "Normal time plus allowance, and pieces per hour"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2287,6 +2309,7 @@
     "pramline",
     "cragday",
     "staffwise",
-    "polestar"
+    "polestar",
+    "takt"
   ]
 }
