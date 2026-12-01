@@ -2041,6 +2041,28 @@
           "Your last 7 days against your last 28, from your own data"
         ]
       ]
+    },
+    "weekline": {
+      "title": "Weekline",
+      "tag": "Weekly running goal and streak",
+      "cat": "sport",
+      "id": "843b45e2-9b2a-4ad6-8992-95602c1fb2b4",
+      "pending": true,
+      "accent": "#3DDC6A",
+      "screens": [
+        [
+          "One weekly goal, only your runs count",
+          "With a forecast for Sunday from your own pattern"
+        ],
+        [
+          "Your week in the glance",
+          "Kilometres against your goal, without opening the app"
+        ],
+        [
+          "Twelve weeks at a glance",
+          "How often you met your goal, your average and your best week"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2126,6 +2148,7 @@
     "ropeline",
     "delve",
     "synapse",
-    "hallload"
+    "hallload",
+    "weekline"
   ]
 }

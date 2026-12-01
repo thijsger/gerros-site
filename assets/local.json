@@ -2715,6 +2715,37 @@
   "main": "1",
   "screens": 5
  },
+ "weekline": {
+  "circles": {
+   "1": [
+    356.1,
+    502.2,
+    251.7,
+    "GESCHAT"
+   ],
+   "2": [
+    1120.3,
+    521.4,
+    255.1,
+    "bezel+lijn"
+   ],
+   "3": [
+    382.6,
+    497.8,
+    237.4,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.0,
+    248.1,
+    133.0,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "wheelhouse": {
   "circles": {
    "1": [

@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "843b45e2-9b2a-4ad6-8992-95602c1fb2b4",
+  "slug": "weekline",
+  "name": "Weekline - Weekly Running Goal & Streak",
+  "desc": "Weekline keeps one weekly distance goal for the sport you pick, and nothing else counts. Walks never inflate your running week, rides stay out of it, and the glance shows in one look how far you are: this week's kilometres, your goal and a line that fills day by day.\n\nThe ring on the main screen is your week. Every day you ran is its own piece, today in a lighter green, and a dotted line shows where you will end up by Sunday. The forecast comes from your own weekday pattern over the last six weeks, so a runner with a long Saturday gets a different forecast than one who runs every morning. Weekline also tells you what you still need per day, your chance to make it, and warns you when this week heads well above your usual weeks.\n\nWHAT IT DOES\n- Weekly distance goal for runs, rides, walks and hikes, swims, or everything with a distance, in kilometres or miles.\n- Reads the activities your watch recorded and keeps them in sync; new runs show up in the glance without opening the app.\n- Forecast for the end of the week from the median of your last six full weeks, the chance to reach your goal and the distance you still need per day.\n- Big-jump warning when the week heads above 1.3 times your 4-week average (can be turned off).\n- Daily streak with no start date: a day counts from one mile (or 1, 2, 3, 5 km), Weekline counts back by itself and shows how many hours are left today.\n- This week as seven day bars, the last 12 weeks with your goal line, best week, weeks on goal and goal weeks in a row.\n- Fix anything afterwards: change a distance, leave an activity out, add a run you did without your watch, or delete it again.\n- Goal suggestion from your own last four weeks; the week starts on Monday, Sunday, Saturday or like your watch.\n- Settings on the watch and in Garmin Connect. Works with buttons and touch, 16 languages.\n\nWHAT IT NEEDS\n- A watch with Connect IQ 3.3 or newer that shares its activity list with apps. How far back that list goes differs per model; Weekline fills in from the day you install it, so the forecast appears after two full weeks.\n- No phone connection, no account, no internet. Everything stays on the watch. Weekline is a training aid, not medical advice.",
+  "nl": "Weekline houdt één weekdoel in afstand bij voor de sport die je kiest, en verder telt niets mee. Wandelingen blazen je loopweek nooit op, fietsritten blijven erbuiten, en de glance laat in één blik zien hoe ver je bent: de kilometers van deze week, je doel en een lijn die dag voor dag volloopt.\n\nDe ring op het hoofdscherm is je week. Elke dag dat je liep is een eigen stuk, vandaag in lichter groen, en een stippellijn laat zien waar je zondag uitkomt. De prognose komt uit je eigen weekdagpatroon van de laatste zes weken, dus wie op zaterdag lang loopt krijgt een andere prognose dan wie elke ochtend loopt. Weekline zegt ook wat je per dag nog nodig hebt, hoe groot de kans is dat je het haalt, en waarschuwt als deze week ver boven je gewone weken uitkomt.\n\nWAT HET DOET\n- Weekdoel in afstand voor hardlopen, fietsen, wandelen en wandeltochten, zwemmen, of alles met een afstand, in kilometers of mijlen.\n- Leest de activiteiten die je horloge opnam en houdt ze bij; nieuwe runs staan in de glance zonder de app te openen.\n- Prognose voor het eind van de week uit de mediaan van je laatste zes volle weken, de kans dat je je doel haalt en wat je per dag nog nodig hebt.\n- Waarschuwing bij een grote sprong als de week boven 1,3 keer je gemiddelde van 4 weken uitkomt (uit te zetten).\n- Dagreeks zonder startdatum: een dag telt vanaf één mijl (of 1, 2, 3, 5 km), Weekline telt zelf terug en laat zien hoeveel uur je vandaag nog hebt.\n- Deze week als zeven dagstaven, de laatste 12 weken met je doellijn, beste week, weken met doel gehaald en doelweken op rij.\n- Alles achteraf te corrigeren: afstand wijzigen, een activiteit niet meetellen, een run zonder horloge toevoegen of weer verwijderen.\n- Voorstel voor je doel uit je eigen laatste vier weken; de week begint op maandag, zondag, zaterdag of zoals je horloge.\n- Instellingen op het horloge en in Garmin Connect. Werkt met knoppen en aanraken, 16 talen.\n\nWAT HET NODIG HEEFT\n- Een horloge met Connect IQ 3.3 of nieuwer dat zijn activiteitenlijst met apps deelt. Hoe ver die lijst teruggaat verschilt per model; Weekline vult aan vanaf de dag van installatie, dus de prognose verschijnt na twee volle weken.\n- Geen telefoonverbinding, geen account, geen internet. Alles blijft op het horloge. Weekline is een trainingshulp, geen medisch advies.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "220",
+  "icon": "assets/icons/weekline.png",
+  "shots": [],
+  "changed": 1796148063145,
+  "whatsnew": "",
+  "devices": 97,
+  "updates": 1
+ },
+ {
   "id": "a682d55a-0322-4e3f-87d5-04a1e9fa4fd6",
   "slug": "hallload",
   "name": "Hallload - Indoor Team Sport Load, No GPS",
