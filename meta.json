@@ -1909,6 +1909,28 @@
           "Circled by hand, on night paper or light paper"
         ]
       ]
+    },
+    "solargraph": {
+      "title": "Solargraph",
+      "tag": "Months of sun paths as a watch face",
+      "cat": "faces",
+      "id": "a5fb1b4d-9547-487b-8b15-f7aea507e47a",
+      "pending": true,
+      "accent": "#E8A04A",
+      "screens": [
+        [
+          "Months of sun paths on your watch",
+          "Every day is one arc, and today burns live"
+        ],
+        [
+          "Star trails after dusk",
+          "As long as the time since sunset, around the celestial pole"
+        ],
+        [
+          "High in summer, low in winter",
+          "With the day length and its change since yesterday"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1988,6 +2010,7 @@
     "wheelhouse",
     "portolan",
     "summitline",
-    "dayleaf"
+    "dayleaf",
+    "solargraph"
   ]
 }

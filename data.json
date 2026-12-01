@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "a5fb1b4d-9547-487b-8b15-f7aea507e47a",
+  "slug": "solargraph",
+  "name": "Solargraph - Months of sun paths as a face",
+  "desc": "Solargraph is a watch face built around one image: a long exposure of your own sky.\n\nPhotographers make solargraphs with a pinhole camera that stays open for months. Every day the sun burns its path into the paper, and the paths stack up from one solstice to the next: high and wide in summer, low and short in winter. Cloudy hours leave a gap. This face makes that picture on your wrist, for your location, and keeps adding to it.\n\nEach day of the last six months is one arc above a quiet landscape silhouette. Today burns live: the arc grows through the day with the sun at its tip, and when you raise your wrist it traces today's path in under a second. After dusk the camera turns to the celestial pole and you see star trails, as long as the time since dusk.\n\nUnder the horizon you read the date, the time, the next sunrise or sunset, and today's day length with the change since yesterday (DAY 8:05 · −2m07s).\n\nHOW IT WORKS\n\n- The sun's path is computed on the watch with the NOAA solar formulas for your location, for every day of the exposure\n- Every hour the face notes whether the sun was shining, from the current weather on your phone. Sunny hours burn bright, partly cloudy hours burn faint, cloudy hours leave a gap\n- Hours the face could not see (before you installed it, or without weather) show as a thin dark path, never as sunshine\n- Star trails use the brightest stars of the Yale Bright Star Catalogue around the pole of your hemisphere\n- Your location comes from the weather on your phone or your last activity, or you enter coordinates in the settings\n\nWHAT ELSE\n\n- Always-on display on AMOLED: a sparse version with every eighth arc, today and the time, shifted every minute\n- Times follow your 12 or 24 hour setting; the polar night and the midnight sun are shown as such\n- Settings: exposure of 3, 6 or 12 months, star trails or sun arcs at night, automatic or manual location, clock format, animation\n- 16 languages, free, no account, no phone app needed",
+  "nl": "Solargraph is een wijzerplaat rond één beeld: een lange belichting van je eigen hemel.\n\nFotografen maken solargrafieën met een gaatjescamera die maanden openstaat. Elke dag brandt de zon haar baan in het papier, en de banen stapelen van de ene zonnewende naar de andere: hoog en breed in de zomer, laag en kort in de winter. Bewolkte uren laten een gat. Deze face maakt dat beeld op je pols, voor jouw plek, en vult het elke dag aan.\n\nElke dag van de afgelopen zes maanden is één boog boven een stil landschapssilhouet. Vandaag brandt live: de boog groeit door de dag met de zon aan de kop, en als je je pols draait trekt hij de baan van vandaag in minder dan een seconde. Na de schemering draait de camera naar de hemelpool en zie je sterrensporen, zo lang als de tijd sinds de schemering.\n\nOnder de horizon lees je de datum, de tijd, de volgende zonsopkomst of -ondergang, en de daglengte van vandaag met de verandering sinds gisteren (DAG 8:05 · −2m07s).\n\nHOE HET WERKT\n\n- De zonnebaan wordt op het horloge uitgerekend met de NOAA-zonneformules voor jouw plek, voor elke dag van de belichting\n- Elk uur noteert de face of de zon scheen, uit het actuele weer op je telefoon. Zonnige uren branden fel, half bewolkte zwak, bewolkte uren laten een gat\n- Uren die de face niet kon zien (voor de installatie, of zonder weer) staan als dunne donkere baan, nooit als zon\n- Sterrensporen gebruiken de helderste sterren uit de Yale Bright Star Catalogue rond de pool van jouw halfrond\n- Je locatie komt van het weer op je telefoon of je laatste activiteit, of je vult coördinaten in bij de instellingen\n\nVERDER\n\n- Always-on op AMOLED: een sobere versie met één op de acht bogen, vandaag en de tijd, elke minuut iets verschoven\n- Tijden volgen je 12- of 24-uursinstelling; poolnacht en middernachtszon staan er als zodanig\n- Instellingen: belichting van 3, 6 of 12 maanden, 's nachts sterrensporen of zonnebogen, automatische of handmatige locatie, klokformaat, animatie\n- 16 talen, gratis, geen account, geen telefoonapp nodig",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "270",
+  "icon": "assets/icons/solargraph.png",
+  "shots": [],
+  "changed": 1796143823622,
+  "whatsnew": "",
+  "devices": 51,
+  "updates": 1
+ },
+ {
   "id": "3850189a-362e-4e5d-8ba0-aae5328e23c2",
   "slug": "dayleaf",
   "name": "Dayleaf - Tear-off calendar with sun and moon",
