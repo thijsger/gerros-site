@@ -1392,7 +1392,6 @@
       "tag": "Idle farm powered by your steps",
       "cat": "games",
       "id": "efbd6817-848f-42fa-b710-caf2896d3ae4",
-      "pending": true,
       "accent": "#7BD650",
       "screens": [
         [
@@ -1414,7 +1413,6 @@
       "tag": "Cheapest time to run appliances",
       "cat": "money",
       "id": "235ff735-ad5e-44df-ad52-86f01afbd7fe",
-      "pending": true,
       "accent": "#3DDC84",
       "screens": [
         [
@@ -1436,7 +1434,6 @@
       "tag": "Tendon load coach",
       "cat": "health",
       "id": "9c8d2ec3-744a-4134-8d29-55dd09de5ac0",
-      "pending": true,
       "accent": "#33C9C0",
       "screens": [
         [
@@ -1458,7 +1455,6 @@
       "tag": "Pipe offsets and cut lengths",
       "cat": "tools",
       "id": "e531ca30-f1af-43dd-af1a-96e22b92bd6c",
-      "pending": true,
       "accent": "#5AA9E6",
       "screens": [
         [
@@ -1480,7 +1476,6 @@
       "tag": "Sunset and sunrise color score",
       "cat": "sport",
       "id": "2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c",
-      "pending": true,
       "accent": "#FF7A90",
       "screens": [
         [
