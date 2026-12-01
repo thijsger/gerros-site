@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
+  "slug": "skipower",
+  "name": "Skipower - Estimated XC Ski Power",
+  "desc": "Skipower shows an estimated power for cross-country skiing and roller skiing, live in watts or W/kg, without a power sensor or HRM-Pro. It works on watches where Garmin ski power is missing or not recorded, and with any chest strap or none at all.\nThe number comes from a physical model: gravity on the slope, snow friction, air drag and acceleration, using speed, altitude, barometer and the weather. Descents count as 0 W. The snow friction calibrates itself on your glides, and the field shows how far that calibration is.\nWHAT IT DOES\nLarge watt number in every field size (1, 2, 3 or 4 fields and full screen), 1, 3, 10 or 30 s smoothing, power zone in colour (7 zones from your ski FTP), normalized power, W/kg, snow type automatic from the weather or chosen by you (new, fine-grained, old coarse, icy, wet, roller ski), self-calibration of snow friction on descents, estimated power, NP and max saved to the activity so Garmin Connect shows a chart, lap and summary values.\nWHAT IT NEEDS\nA watch with GPS; a barometer and phone weather help. Set your weight, ski FTP and technique in Garmin Connect (data field settings). How to add: in the XC ski activity open Settings, Data Screens, choose a field and pick Skipower under Connect IQ. This is an estimate, not a measurement: wind and technique are not measured.",
+  "nl": "Skipower toont een geschat vermogen voor langlaufen en rolskiën, live in watt of W/kg, zonder vermogensmeter of HRM-Pro. Het werkt op horloges waar Garmins skivermogen ontbreekt of niet wordt opgeslagen, met elke borstband of zonder.\nHet getal komt uit een natuurkundig model: zwaartekracht op de helling, sneeuwwrijving, luchtweerstand en versnelling, uit snelheid, hoogte, barometer en het weer. Afdalingen tellen als 0 W. De sneeuwwrijving kalibreert zichzelf in je afdalingen, en het veld laat zien hoe ver die kalibratie is.\nWAT HET DOET\nGroot wattgetal in elke veldmaat (1, 2, 3 of 4 velden en volledig scherm), gemiddelde over 1, 3, 10 of 30 s, vermogenszone in kleur (7 zones vanuit je ski-FTP), genormaliseerd vermogen, W/kg, sneeuwtype automatisch uit het weer of zelf gekozen (vers, fijnkorrelig, oud grof, ijzig, nat, rolski), zelfkalibratie van de sneeuwwrijving in afdalingen, geschat vermogen, NP en maximum in de activiteit zodat Garmin Connect een grafiek, ronde- en overzichtswaarden toont.\nWAT HET NODIG HEEFT\nEen horloge met GPS; barometer en weer van de telefoon helpen. Stel gewicht, ski-FTP en techniek in via Garmin Connect (instellingen van het gegevensveld). Toevoegen: open in de langlaufactiviteit Instellingen, Gegevensschermen, kies een veld en kies Skipower onder Connect IQ. Dit is een schatting, geen meting: wind en techniek worden niet gemeten.",
+  "type": "4",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "183",
+  "icon": "assets/icons/skipower.png",
+  "shots": [],
+  "changed": 1796150762192,
+  "whatsnew": "",
+  "devices": 124,
+  "updates": 1
+ },
+ {
   "id": "b797fe44-977b-4d36-bb6f-c1af3734d255",
   "slug": "pramline",
   "name": "Pramline - Stroller Running Pace and Steps",
