@@ -1606,6 +1606,28 @@
           "Still, calm, restless or tense; on black, paper or gold"
         ]
       ]
+    },
+    "aubade": {
+      "title": "Aubade",
+      "tag": "Morning report face with a real dawn sky",
+      "cat": "faces",
+      "id": "15e400bc-e9a0-4769-b42a-ba803bba0c4b",
+      "pending": true,
+      "accent": "#E9A86A",
+      "screens": [
+        [
+          "Your morning report on the face",
+          "Sleep score, overnight Body Battery and your first event"
+        ],
+        [
+          "Your real sky behind the time",
+          "Coloured by the height of the sun where you are"
+        ],
+        [
+          "Minutes left until bed",
+          "An hour before bedtime it turns dark and shows tomorrow’s wake time"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1671,6 +1693,7 @@
     "slinger",
     "jellytime",
     "riso",
-    "enso"
+    "enso",
+    "aubade"
   ]
 }

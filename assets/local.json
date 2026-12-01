@@ -153,6 +153,37 @@
   "main": "1",
   "screens": 5
  },
+ "aubade": {
+  "circles": {
+   "1": [
+    1107.0,
+    513.8,
+    252.3,
+    "bezel+lijn"
+   ],
+   "2": [
+    367.5,
+    512.2,
+    225.4,
+    "bezel+lijn"
+   ],
+   "3": [
+    1150.7,
+    522.8,
+    236.4,
+    "bezel+lijn"
+   ],
+   "cover": [
+    247.6,
+    250.6,
+    122.3,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "barocast": {
   "circles": {
    "1": [
