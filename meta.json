@@ -2261,6 +2261,34 @@
           "Your own pattern, start date and shift hours"
         ]
       ]
+    },
+    "fixpoint-handheld": {
+      "title": "Fixpoint Handheld",
+      "tag": "Position from compass bearings on GPSMAP and Montana handhelds",
+      "cat": "tools",
+      "accent": "#F0B23C",
+      "screens": [
+        [
+          "You are here",
+          "Position from three bearings"
+        ],
+        [
+          "Aim",
+          "Point the device at a landmark"
+        ],
+        [
+          "Accuracy",
+          "Error ellipse and cocked hat"
+        ],
+        [
+          "Points",
+          "Your saved landmarks"
+        ],
+        [
+          "Go to",
+          "Arrow and distance back to a point"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2306,6 +2334,7 @@
     "graded",
     "blueline",
     "fixpoint",
+    "fixpoint-handheld",
     "baseline",
     "schuss",
     "flume",
