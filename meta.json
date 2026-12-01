@@ -1865,6 +1865,28 @@
           "A short feather is 5 knots, a long one 10"
         ]
       ]
+    },
+    "summitline": {
+      "title": "Summitline",
+      "tag": "Topo map with your weekly ascent",
+      "cat": "faces",
+      "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
+      "pending": true,
+      "accent": "#F07A3A",
+      "screens": [
+        [
+          "Your weekly climb as a mountain",
+          "The walker stands at the metres you climbed this week"
+        ],
+        [
+          "A night map or a paper map",
+          "Every week a new mountain, with lakes, peaks and valleys"
+        ],
+        [
+          "Reach the summit, raise the flag",
+          "Your weekly ascent goal in metres or feet, with your altitude now"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1942,6 +1964,7 @@
     "barotrend",
     "jumphour",
     "wheelhouse",
-    "portolan"
+    "portolan",
+    "summitline"
   ]
 }

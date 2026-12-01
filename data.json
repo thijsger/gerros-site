@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
+  "slug": "summitline",
+  "name": "Summitline - Topo map with your weekly ascent",
+  "desc": "Summitline fills your watch with a topographic map: fine contour lines with a thicker index line every fifth, lit from the north-west so the mountain stands out in relief, with lakes, side peaks and valleys running off the edge. At the summit sits the time, as the spot height of the mountain, with a halo so the lines make way for it. Every week brings a new mountain.\n\nA dotted trail climbs from the valley to the summit. The walker on it stands at the height you have climbed this week, as a share of your weekly ascent goal, so the contour lines are your metres: the index lines carry the values of your goal. A small open circle on the trail shows where you should be by tonight to reach the summit by the end of the week. Turn your wrist and the trail draws itself up to where you are; reach the goal and a flag goes up on the summit. Below the time you see the metres this week against the goal, and your current altitude.\n\nWHAT IT DOES\n\n- Elevation gain this week (since the first day of the week set on your watch) against a weekly goal, in metres or feet as set on your watch\n- The walker on the trail at your share of the goal, with a pace marker for tonight\n- Weekly goal: automatic (7 x your daily floors goal, 3 m per floor) or 250 to 5000 m\n- Your current altitude from the barometric altimeter\n- The time as the spot height on the summit, the date at the top\n- A new mountain every week (four mountains), or keep your favourite\n- Two maps: night (dark, lines tinted by height) and paper; automatic picks night on AMOLED and paper on MIP\n- Always-on display on AMOLED: only the index lines, the trail and the time, dimmed and shifted every minute\n- MIP watches: a map designed for 64 colours; the walker's beacon blinks every second in low power\n- 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch with a barometric altimeter from the supported list. The weekly ascent comes from the floors climbed your watch records (Garmin counts a floor as 3 m / 10 ft of ascent), so the first week after installing may start part-way. Without ascent data the face simply shows the map, the summit and the time, never dashes. Settings are in the Connect IQ app on your phone.",
+  "nl": "Summitline vult je horloge met een topografische kaart: fijne hoogtelijnen met om de vijf een dikkere indexlijn, belicht vanuit het noordwesten zodat de berg in reliëf staat, met meren, bijtoppen en dalen die over de rand lopen. Op de top staat de tijd, als hoogtegetal van de berg, met een halo zodat de lijnen ervoor wijken. Elke week komt er een nieuwe berg.\n\nEen gestippeld pad klimt van het dal naar de top. De wandelaar erop staat op de hoogte die je deze week geklommen hebt, als deel van je weekdoel; de hoogtelijnen zijn dus je meters, en de indexlijnen dragen de waarden van je doel. Een klein open rondje op het pad laat zien waar je vanavond moet staan om aan het eind van de week de top te halen. Draai je pols en het pad tekent zich naar boven tot waar je bent; haal je het doel, dan gaat er een vlag op de top. Onder de tijd staan de meters van deze week tegen het doel, en je hoogte nu.\n\nWAT HET DOET\n\n- Hoogtemeters deze week (vanaf de eerste dag van de week die op je horloge staat) tegen een weekdoel, in meters of voet zoals op je horloge\n- De wandelaar op het pad op jouw deel van het doel, met een schemapunt voor vanavond\n- Weekdoel: automatisch (7 x je dagdoel verdiepingen, 3 m per verdieping) of 250 tot 5000 m\n- Je hoogte nu uit de barometrische hoogtemeter\n- De tijd als hoogtegetal op de top, bovenaan de datum\n- Elke week een nieuwe berg (vier bergen), of houd je favoriet\n- Twee kaarten: nacht (donker, lijnen getint naar hoogte) en papier; automatisch kiest nacht op AMOLED en papier op MIP\n- Always-on op AMOLED: alleen de indexlijnen, het pad en de tijd, gedimd en elke minuut verschoven\n- MIP-horloges: een kaart ontworpen voor 64 kleuren; het baken van de wandelaar knippert elke seconde in low power\n- 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge met barometrische hoogtemeter uit de lijst. De weekhoogte komt uit de verdiepingen die je horloge telt (Garmin rekent een verdieping als 3 m / 10 ft stijging), dus de eerste week na installatie kan halverwege beginnen. Zonder hoogtedata toont de wijzerplaat gewoon de kaart, de top en de tijd, nooit streepjes. Instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "270",
+  "icon": "assets/icons/summitline.png",
+  "shots": [],
+  "changed": 1796142515988,
+  "whatsnew": "",
+  "devices": 74,
+  "updates": 1
+ },
+ {
   "id": "d83a7d39-7d78-46d5-98b3-8509a9235762",
   "slug": "portolan",
   "name": "Portolan - Sea chart with 12 hours of wind barbs",

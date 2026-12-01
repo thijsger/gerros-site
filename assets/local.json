@@ -2362,6 +2362,37 @@
   "main": "1",
   "screens": 3
  },
+ "summitline": {
+  "circles": {
+   "1": [
+    387.5,
+    494.6,
+    218.5,
+    "bezel+lijn"
+   ],
+   "2": [
+    1136.1,
+    509.2,
+    239.8,
+    "bezel+lijn"
+   ],
+   "3": [
+    359.2,
+    481.1,
+    225.6,
+    "bezel+lijn"
+   ],
+   "cover": [
+    249.3,
+    247.9,
+    125.3,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "syzygy": {
   "circles": {
    "1": [
