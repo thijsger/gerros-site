@@ -1496,6 +1496,28 @@
           "Cloud layers, horizon and air"
         ]
       ]
+    },
+    "stitchyear": {
+      "title": "Stitchyear",
+      "tag": "Temperature blanket watch face",
+      "cat": "faces",
+      "id": "249aab40-788d-40dd-956e-41f4f41e178e",
+      "pending": true,
+      "accent": "#D0A749",
+      "screens": [
+        [
+          "A year of temperatures, knitted",
+          "Every day is one row in the colour of its high"
+        ],
+        [
+          "Today’s row on the needle",
+          "Knitted live, stitch by stitch, as the day goes by"
+        ],
+        [
+          "Colour bands for your climate",
+          "Temperate, cold-winter or hot-summer sets, in °C or °F"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1556,6 +1578,7 @@
     "offpeak",
     "reload",
     "rollset",
-    "afterglow"
+    "afterglow",
+    "stitchyear"
   ]
 }

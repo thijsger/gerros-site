@@ -1897,6 +1897,37 @@
   "main": "1",
   "screens": 4
  },
+ "stitchyear": {
+  "circles": {
+   "1": [
+    384.1,
+    500.1,
+    239.5,
+    "bezel+lijn"
+   ],
+   "2": [
+    1136.7,
+    507.8,
+    239.2,
+    "bezel+lijn"
+   ],
+   "3": [
+    341.6,
+    509.8,
+    225.7,
+    "bezel+lijn"
+   ],
+   "cover": [
+    252.2,
+    246.4,
+    124.4,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "treadset": {
   "circles": {
    "1": [

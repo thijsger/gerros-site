@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "249aab40-788d-40dd-956e-41f4f41e178e",
+  "slug": "stitchyear",
+  "name": "Stitchyear - Temperature Blanket Watch Face",
+  "desc": "Stitchyear knits a temperature blanket on your wrist. Every day becomes one row of knitted stitches in the colour of that day's high temperature, the way knitters make a temperature blanket over a year. Today's row hangs on the needle and is knitted live from left to right as the day goes by, in the colour of today's high so far.\n\nThe time is embroidered on the blanket in cream stitches, large enough to read at a glance. Above the needle you see the date and today's high in its yarn colour. Turn your wrist and the needle knits a few stitches. Stitchyear starts its blanket on 1 January, or on the day you install it, and by the end of the year the whole year hangs below the needle.\n\nWHAT IT DOES\n- Logs the daily high from Garmin Weather on the watch, one value per day, for the whole year.\n- Colours each row by temperature band, with three knitter-style band sets: temperate (5 °C or 10 °F steps), cold winters and hot summers, or your own bands. Follows your °C or °F setting.\n- Short gaps (watch off for up to 3 days) are filled in between the days around them; longer gaps are knitted in grey, so the blanket stays honest.\n- When the year has more days than fit on the screen, each row holds a few days and the stitches mix their colours, like a marled yarn.\n- Always-on mode on AMOLED watches shows a dimmed embroidered time, the needle and today's row, and shifts every minute.\n- Optional seconds on non-AMOLED watches. 16 languages for the settings.\n\nWHAT IT NEEDS\n- Garmin Weather on the watch (via Garmin Connect on your phone) for the daily high. Without weather the day is knitted in grey.\n- The watch face must be active to log a day; there is no weather history to fill the past, so the blanket starts on 1 January or on the day you install it.\n- Settings in the Garmin Connect app: colour bands, temperature unit, time format, seconds and the knitting animation. Free, no ads, no data leaves your watch.",
+  "nl": "Stitchyear breit een temperatuurdeken om je pols. Elke dag wordt één rij gebreide steken in de kleur van de maximumtemperatuur van die dag, zoals breiers een jaar lang een temperatuurdeken maken. De rij van vandaag hangt op de naald en wordt live van links naar rechts gebreid terwijl de dag vordert, in de kleur van de hoogste temperatuur tot nu toe.\n\nDe tijd is in crèmekleurige steken op de deken geborduurd, groot genoeg om in één blik te lezen. Boven de naald staan de datum en de dagmax van vandaag in de kleur van het garen. Draai je pols en de naald breit een paar steken. Stitchyear begint zijn deken op 1 januari of op de dag dat je hem installeert, en aan het eind van het jaar hangt het hele jaar onder de naald.\n\nWAT HET DOET\n- Logt elke dag de dagmax uit Garmin Weather op het horloge, één waarde per dag, het hele jaar.\n- Kleurt elke rij naar temperatuurband, met drie bandensets zoals breiers ze gebruiken: gematigd (stappen van 5 °C of 10 °F), koude winters en hete zomers, of eigen banden. Volgt je instelling voor °C of °F.\n- Korte gaten (horloge tot 3 dagen uit) worden ingevuld tussen de dagen eromheen; langere gaten worden grijs gebreid, zodat de deken eerlijk blijft.\n- Heeft het jaar meer dagen dan er rijen op het scherm passen, dan bevat elke rij een paar dagen en mengen de steken hun kleuren, zoals gemêleerd garen.\n- Always-on op AMOLED-horloges toont de geborduurde tijd gedimd, met de naald en de rij van vandaag, en verschuift elke minuut.\n- Seconden als optie op horloges zonder AMOLED. Instellingen in 16 talen.\n\nWAT HET NODIG HEEFT\n- Garmin Weather op het horloge (via Garmin Connect op je telefoon) voor de dagmax. Zonder weer wordt de dag grijs gebreid.\n- De wijzerplaat moet actief zijn om een dag te loggen. Er is geen weerhistorie om het verleden in te vullen, dus de deken begint op 1 januari of op de dag van installatie.\n- Instellingen in de Garmin Connect-app: kleurbanden, temperatuureenheid, tijdnotatie, seconden en de breianimatie. Gratis, geen advertenties, er gaan geen gegevens van je horloge af.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "168",
+  "icon": "assets/icons/stitchyear.png",
+  "shots": [],
+  "changed": 1796123319945,
+  "whatsnew": "",
+  "devices": 75,
+  "updates": 1
+ },
+ {
   "id": "4e941306-ac48-4555-adc7-eb088e04a1af",
   "slug": "loopday",
   "name": "Loopday - Roller coaster log with g-forces",
