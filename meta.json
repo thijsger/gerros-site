@@ -1628,6 +1628,28 @@
           "An hour before bedtime it turns dark and shows tomorrow’s wake time"
         ]
       ]
+    },
+    "luciole": {
+      "title": "Luciole",
+      "tag": "Fireflies that flash together when you are calm",
+      "cat": "faces",
+      "id": "6aaed6be-6431-4964-aae5-f4247e320cdd",
+      "pending": true,
+      "accent": "#C8E84A",
+      "screens": [
+        [
+          "Calm, and they flash together",
+          "Stressed, and every firefly keeps its own time"
+        ],
+        [
+          "They come out after your sunset",
+          "The number of fireflies is your Body Battery"
+        ],
+        [
+          "By day, dandelion seeds",
+          "The sky follows the real sun where you are"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1694,6 +1716,7 @@
     "jellytime",
     "riso",
     "enso",
-    "aubade"
+    "aubade",
+    "luciole"
   ]
 }

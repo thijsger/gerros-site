@@ -1133,6 +1133,37 @@
   "main": "1",
   "screens": 3
  },
+ "luciole": {
+  "circles": {
+   "1": [
+    349.9,
+    507.5,
+    221.0,
+    "bezel+lijn"
+   ],
+   "2": [
+    1142.2,
+    509.6,
+    249.0,
+    "bezel+lijn"
+   ],
+   "3": [
+    378.8,
+    512.5,
+    236.4,
+    "bezel+lijn"
+   ],
+   "cover": [
+    246.6,
+    247.0,
+    126.0,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "meridia": {
   "circles": {
    "1": [
