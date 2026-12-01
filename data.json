@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "0ccf9a7c-5760-4972-9657-0eec17a96874",
+  "slug": "cragday",
+  "name": "Cragday - Outdoor Climbing Tracker",
+  "desc": "Cragday records a day of outdoor sport climbing and sees by itself when you climb, rest in the rope, get lowered or walk to the next sector. You do not press anything on the wall: the barometer and your arm movement tell routes apart, belaying and rope work never start a route, and walking to another sector never counts as descending.\nAfter each route you add the grade, not before. Cragday keeps the height, time on the wall, falls and pitches of every route, builds your grade pyramid and compares the load of the day with your own normal day. It also learns from your heart rate how long you usually need before the next try and tells you when you are ready.\nWHAT IT DOES\nAutomatic route detection from the barometer (climbing, resting, lowering, walking) with a debounce against false starts while belaying. Grade after the route in French, YDS or UIAA, lead or top rope, changeable later. Falls and multi-pitch detected. Session load = grade points times metres, against your normal day. Ready for the next attempt from your own heart rate recovery. Grade pyramid of 30 days, last 30 days, history of 120 days. Add a route you climbed without the watch, correct heights, remove a false detection. Metres or feet. Every route is a lap in Garmin Connect with height, grade, load and falls. Glance with your metres and routes of the last 7 days. Works fully with buttons; taps do nothing while you climb.\nWHAT IT NEEDS\nA watch with a barometer. Heart rate is optional (for the ready time). Detection thresholds are tuned on simulated climbs; use the lap button or Not a route when a crag fools it. Not a safety device and no medical advice.",
+  "nl": "Cragday legt een dag buiten sportklimmen vast en ziet zelf wanneer je klimt, in het touw rust, zakt of naar de volgende sector loopt. Aan de wand druk je nergens op: de barometer en je armbeweging herkennen de routes, zekeren en touwwerk starten nooit een route, en lopen naar een andere sector telt nooit als dalen.\nNa elke route vul je de graad in, niet ervoor. Cragday bewaart per route de hoogte, tijd aan de wand, vallen en touwlengtes, bouwt je graadpiramide en vergelijkt de belasting van de dag met je eigen normale dag. Uit je hartslag leert het hoe lang je gewoonlijk nodig hebt voor de volgende poging en zegt het wanneer je klaar bent.\nWAT HET DOET\nAutomatische routeherkenning met de barometer (klimmen, rusten, zakken, lopen) met demping tegen valse starts tijdens het zekeren. Graad na de route in Frans, YDS of UIAA, voorklimmen of toprope, later aan te passen. Vallen en multipitch herkend. Sessiebelasting = graadpunten maal meters, tegen je normale dag. Klaar voor de volgende poging uit je eigen hartslagherstel. Graadpiramide over 30 dagen, laatste 30 dagen, historie van 120 dagen. Route zonder horloge toevoegen, hoogtes corrigeren, een valse herkenning weghalen. Meter of voet. Elke route is een ronde in Garmin Connect met hoogte, graad, belasting en vallen. Glance met je meters en routes van de laatste 7 dagen. Volledig met knoppen te bedienen; tikken doen niets tijdens het klimmen.\nWAT HET NODIG HEEFT\nEen horloge met barometer. Hartslag is optioneel (voor de klaar-tijd). De drempels zijn afgesteld op gesimuleerde klimmen; gebruik de rondeknop of Geen route als een rots hem foppen. Geen veiligheidsmiddel en geen medisch advies.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "219",
+  "icon": "assets/icons/cragday.png",
+  "shots": [],
+  "changed": 1796151486189,
+  "whatsnew": "",
+  "devices": 99,
+  "updates": 1
+ },
+ {
   "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
   "slug": "skipower",
   "name": "Skipower - Estimated XC Ski Power",

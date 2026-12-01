@@ -2129,6 +2129,28 @@
           "Hands on the stroller still count as walking"
         ]
       ]
+    },
+    "cragday": {
+      "title": "Cragday",
+      "tag": "Outdoor climbing tracker",
+      "cat": "sport",
+      "id": "0ccf9a7c-5760-4972-9657-0eec17a96874",
+      "pending": true,
+      "accent": "#F0A24B",
+      "screens": [
+        [
+          "It sees when you climb",
+          "No buttons on the wall: routes, rests and belaying apart"
+        ],
+        [
+          "Your grade pyramid",
+          "Add the grade after the route, not before"
+        ],
+        [
+          "Ready for the next route",
+          "It learns from your heart rate how long you usually rest"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2218,6 +2240,7 @@
     "weekline",
     "loopwise",
     "dancecard",
-    "pramline"
+    "pramline",
+    "cragday"
   ]
 }
