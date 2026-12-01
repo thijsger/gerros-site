@@ -2107,6 +2107,28 @@
           "Tempo, peak heart rate and how fast you recovered"
         ]
       ]
+    },
+    "pramline": {
+      "title": "Pramline",
+      "tag": "Stroller running pace and steps",
+      "cat": "sport",
+      "id": "b797fe44-977b-4d36-bb6f-c1af3734d255",
+      "pending": true,
+      "accent": "#4DA3FF",
+      "screens": [
+        [
+          "Your solo pace, behind the stroller",
+          "The pace you would run alone at the same effort"
+        ],
+        [
+          "Hills, wind and weight included",
+          "Uphill at 6:32 with the stroller is 4:01 on your own"
+        ],
+        [
+          "The steps your watch missed",
+          "Hands on the stroller still count as walking"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2195,6 +2217,7 @@
     "hallload",
     "weekline",
     "loopwise",
-    "dancecard"
+    "dancecard",
+    "pramline"
   ]
 }

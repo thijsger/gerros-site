@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "b797fe44-977b-4d36-bb6f-c1af3734d255",
+  "slug": "pramline",
+  "name": "Pramline - Stroller Running Pace and Steps",
+  "desc": "Pramline is for running and walking behind a stroller. Your watch sees you slow down and your heart rate go up, and your training plan no longer fits. Pramline shows the pace you would run on your own at the same effort, big on the screen, with the pace you actually run below it. So 5:30 in your plan is 5:30 again, stroller or not.\n\nIt works out what the stroller asks of you every second: rolling resistance from the wheels and the surface, the hill from your altitude, the wind from the weather, and the weight of stroller and child. The numbers behind it come from treadmill studies of stroller running. After a calibration run without the stroller it also learns from your own heart rate how heavy your stroller really is for you.\n\nWHAT IT DOES\n- Solo pace next to your real pace, live, per km or mile and for the whole run. Choose flat-ground equivalent or the pace on this hill.\n- Stroller and child weight, two hands, one hand or push and let go, air or foam tyres, paved, path or grass.\n- Steps estimated from distance and your step length, because your wrist on the handlebar barely counts them. Shown next to what the watch counted.\n- A solo pace target with a margin: the watch buzzes when you drift out of it and once when you are back.\n- Distance or time goal with finish estimate, weekly goal, auto lap per km or mile, optional auto pause.\n- Pushing power, grade, wind and the extra calories the stroller cost you.\n- Summary before saving, history of 60 runs with splits, correct steps, delete, add a run done without the watch.\n- 30-day chart of solo and real pace, the stroller cost at your usual pace, glance with your week.\n- Saves to Garmin Connect with solo speed and pushing power charts, solo time, estimated steps and stroller load.\n- Running and walking, km or miles, kg or lb, 16 languages.\n\nWHAT IT NEEDS\nA watch with GPS and wrist heart rate. Wind needs weather from your phone. The estimated steps are shown in Pramline and saved in the activity, but an app cannot add them to the daily step count of your watch. The model is an estimate based on published studies and your own data, not a measurement. Pramline is a training aid, not a medical device.",
+  "nl": "Pramline is voor hardlopen en wandelen achter de kinderwagen. Je horloge ziet je trager lopen en je hartslag stijgen, en je schema klopt niet meer. Pramline toont groot het tempo dat je bij dezelfde inzet zonder wagen zou lopen, met daaronder het tempo dat je echt loopt. Zo is 5:30 uit je schema weer 5:30, met of zonder wagen.\n\nHet rekent elke seconde uit wat de wagen van je vraagt: rolweerstand van de wielen en de ondergrond, de helling uit je hoogte, de wind uit het weer en het gewicht van wagen en kind. De cijfers erachter komen uit loopbandstudies met kinderwagens. Na een kalibratieloop zonder wagen leert het ook uit je eigen hartslag hoe zwaar jouw wagen echt voor je is.\n\nWAT HET DOET\n- Solo-tempo naast je echte tempo, live, per km of mijl en voor de hele loop. Kies als op vlak terrein of op deze helling.\n- Gewicht van wagen en kind, twee handen, één hand of duwen en loslaten, luchtbanden of kunststof, verhard, pad of gras.\n- Stappen geschat uit afstand en je staplengte, want je pols aan de duwstang telt ze nauwelijks. Naast wat het horloge zelf telde.\n- Een doel voor het solo-tempo met marge: het horloge trilt als je eruit loopt en één keer als je er weer in zit.\n- Doel in afstand of tijd met verwachte eindtijd, weekdoel, ronde per km of mijl, autopauze naar keuze.\n- Duwvermogen, helling, wind en de extra calorieën die de wagen je kostte.\n- Samenvatting vóór het opslaan, historie van 60 loops met tussentijden, stappen corrigeren, verwijderen, een loop zonder horloge toevoegen.\n- Grafiek van 30 dagen met solo- en echt tempo, wat de wagen je kost bij je gewone tempo, glance met je week.\n- Opslaan in Garmin Connect met grafieken van solo-snelheid en duwvermogen, solo-tijd, geschatte stappen en het gewicht van de wagen.\n- Hardlopen en wandelen, km of mijl, kg of lb, 16 talen.\n\nWAT HET NODIG HEEFT\nEen horloge met GPS en hartslag aan de pols. Voor de wind is het weer van je telefoon nodig. De geschatte stappen staan in Pramline en in de activiteit, maar een app kan ze niet bij het dagtotaal stappen van je horloge optellen. Het model is een schatting op basis van gepubliceerde studies en je eigen gegevens, geen meting. Pramline is een trainingshulp, geen medisch hulpmiddel.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "220",
+  "icon": "assets/icons/pramline.png",
+  "shots": [],
+  "changed": 1796150041870,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "99243a72-5dbf-45fd-89d3-81a3e809ff22",
   "slug": "dancecard",
   "name": "Dancecard - Dance Counter per Song",
