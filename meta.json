@@ -1799,6 +1799,28 @@
           "Follows the units of your watch"
         ]
       ]
+    },
+    "jumphour": {
+      "title": "Jumphour",
+      "tag": "Jumping hour with recovery time",
+      "cat": "faces",
+      "id": "77b63ed7-3615-47f5-b683-98e9212fcdd0",
+      "pending": true,
+      "accent": "#4C7BD9",
+      "screens": [
+        [
+          "Your recovery as a moment on the clock",
+          "Ready Wed 15:50, on a fan that shrinks as you recover"
+        ],
+        [
+          "A jumping hour and flyback minutes",
+          "On the hour the minute hand flies back to zero"
+        ],
+        [
+          "The colour follows your training status",
+          "From productive to strained, on a 0 to 96 hour fan"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1873,6 +1895,7 @@
     "comicast",
     "syzygy",
     "candlewick",
-    "barotrend"
+    "barotrend",
+    "jumphour"
   ]
 }

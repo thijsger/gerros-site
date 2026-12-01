@@ -1109,6 +1109,37 @@
   "main": "1",
   "screens": 4
  },
+ "jumphour": {
+  "circles": {
+   "1": [
+    347.8,
+    490.4,
+    215.6,
+    "bezel+lijn"
+   ],
+   "2": [
+    1134.3,
+    488.0,
+    244.4,
+    "bezel+lijn"
+   ],
+   "3": [
+    370.5,
+    495.5,
+    233.9,
+    "bezel+lijn"
+   ],
+   "cover": [
+    247.7,
+    243.1,
+    132.7,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "laddr": {
   "circles": {
    "1": [

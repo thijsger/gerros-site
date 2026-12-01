@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "77b63ed7-3615-47f5-b683-98e9212fcdd0",
+  "slug": "jumphour",
+  "name": "Jumphour - Jumping hour with recovery time",
+  "desc": "Jumphour is a watch face built like a piece of fine watchmaking. The hour sits in a window at twelve, on a disc that jumps to the next hour. The minutes run along a 200-degree fan in the lower half, and on the hour the minute hand flies back to zero while the hour disc turns one step. When you raise your wrist within two minutes after the hour, you still see that jump.\n\nThe inner fan is your recovery. Your Garmin watch already calculates a recovery time after every workout, but it shows it as a number of hours somewhere in a widget. Jumphour turns it into a moment on the clock: ready Wed 07:40. The fan shrinks as you recover, and its colour follows your training status, from productive to strained. On watches without recovery data the inner fan becomes a retrograde date, so the dial is never empty.\n\nWHAT IT DOES\n\n- A jumping hour in a window and retrograde minutes that fly back on the hour\n- Recovery time as a clock moment, for example Ready Wed 07:40, on a 0-96 hour fan\n- The fan colour and the word above it follow your training status (where the watch shares it)\n- Day and date in two small windows next to the hour\n- 12 or 24 hours, following your watch settings\n- Two dials: midnight blue sunburst with steel, or silvered opaline with blued steel\n- A short animation when you raise your wrist; no animation in low power\n- Always-on display on AMOLED: a dimmed outline design under 2 % brightness that moves every minute\n- MIP watches: a design of its own in the 64-colour palette; optional seconds dot\n- 16 languages, free, no account and no phone connection needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Recovery time comes from the watch itself (Connect IQ 4.2 complication, or the activity data on older watches); some watches do not share it with third-party watch faces, and then Jumphour shows the retrograde date instead. Training status colours need Connect IQ 4.2 or later. Jumphour shows what your watch calculates and does not give training or health advice. Settings are in the Connect IQ app on your phone.",
+  "nl": "Jumphour is een wijzerplaat die gebouwd is als fijne horlogerie. Het uur staat in een venster op twaalf, op een schijf die naar het volgende uur springt. De minuten lopen over een waaier van 200 graden in de onderhelft, en op het hele uur vliegt de minutenwijzer terug naar nul terwijl de uurschijf één stap draait. Draai je je pols binnen twee minuten na het uur, dan zie je die sprong nog.\n\nDe binnenste waaier is je herstel. Je Garmin rekent na elke training al een hersteltijd uit, maar toont die als een aantal uren ergens in een widget. Jumphour maakt er een moment op de klok van: fit wo 07:40. De waaier krimpt terwijl je herstelt, en zijn kleur volgt je trainingsstatus, van productief tot overbelast. Op horloges zonder hersteldata wordt de binnenste waaier een retrograde datum, dus de plaat is nooit leeg.\n\nWAT HET DOET\n\n- Een springend uur in een venster en retrograde minuten die op het hele uur terugvliegen\n- Hersteltijd als klokmoment, bijvoorbeeld Fit wo 07:40, op een waaier van 0-96 uur\n- De kleur van de waaier en het woord erboven volgen je trainingsstatus (als het horloge die deelt)\n- Dag en datum in twee kleine vensters naast het uur\n- 12 of 24 uur, zoals je horloge staat ingesteld\n- Twee wijzerplaten: nachtblauw zonnestraal met staal, of zilver opaline met gebruind staal\n- Een korte animatie als je je pols draait; geen animatie in de spaarstand\n- Always-on op AMOLED: een gedimd lijnontwerp onder 2 % helderheid dat elke minuut verschuift\n- MIP-horloges: een eigen ontwerp in het 64-kleurenpalet; secondestip naar keuze\n- 16 talen, gratis, geen account en geen telefoonverbinding nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. De hersteltijd komt van het horloge zelf (Connect IQ 4.2-complication, of de activiteitsgegevens op oudere horloges); sommige horloges delen hem niet met wijzerplaten van derden, en dan toont Jumphour de retrograde datum. De kleuren van de trainingsstatus vragen Connect IQ 4.2 of nieuwer. Jumphour toont wat je horloge berekent en geeft geen trainings- of gezondheidsadvies. De instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "167",
+  "icon": "assets/icons/jumphour.png",
+  "shots": [],
+  "changed": 1796140282984,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
+ },
+ {
   "id": "085b1e3e-c6dd-4632-998d-36187f5dfe9c",
   "slug": "barotrend",
   "name": "Barotrend - Barometer with 3-hour pressure trend",
