@@ -1694,6 +1694,28 @@
           "Five dots show the days since your last run, ride, swim, walk and strength session"
         ]
       ]
+    },
+    "semafoor": {
+      "title": "Semafoor",
+      "tag": "Rail signal: train hard, easy or rest",
+      "cat": "faces",
+      "id": "c961a7ef-8bd1-43bc-9fe3-86ca80908b5d",
+      "pending": true,
+      "accent": "#D9342B",
+      "screens": [
+        [
+          "Train hard, easy or rest?",
+          "The signal arm answers, like on a real railway"
+        ],
+        [
+          "It tells you why",
+          "Sleep, recovery, Body Battery and stress; the weakest one is named"
+        ],
+        [
+          "A sky that follows the day",
+          "From dawn to a starry night, drawn like an old railway poster"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1763,6 +1785,7 @@
     "aubade",
     "luciole",
     "hopline",
-    "septet"
+    "septet",
+    "semafoor"
   ]
 }
