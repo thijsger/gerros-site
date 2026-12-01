@@ -1584,6 +1584,28 @@
           "Light paper by day, dark paper at night"
         ]
       ]
+    },
+    "enso": {
+      "title": "Enso",
+      "tag": "Zen brush circle that shows your stress",
+      "cat": "faces",
+      "id": "c9ecc4d8-07d1-40c3-9301-97694ba72008",
+      "pending": true,
+      "accent": "#E5482E",
+      "screens": [
+        [
+          "One brush circle per hour",
+          "The stroke grows with the minutes; the gap is what is left"
+        ],
+        [
+          "Your stress is in the brush",
+          "Calm minutes give full ink, a rushed hour runs dry"
+        ],
+        [
+          "One word for every hour",
+          "Still, calm, restless or tense; on black, paper or gold"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1648,6 +1670,7 @@
     "stitchyear",
     "slinger",
     "jellytime",
-    "riso"
+    "riso",
+    "enso"
   ]
 }

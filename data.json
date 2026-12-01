@@ -698,6 +698,25 @@
   "updates": 3
  },
  {
+  "id": "c9ecc4d8-07d1-40c3-9301-97694ba72008",
+  "slug": "enso",
+  "name": "Enso - Zen Brush Circle for Stress",
+  "desc": "Enso is one brush stroke on black that becomes a Zen circle over the hour. The stroke starts at twelve and grows with the minutes; the opening that is left is the rest of the hour. In the middle a vermilion seal carries the time, hours above minutes, like the four characters of a name seal.\n\nThe character of the stroke is your stress, minute by minute. When you are calm the brush is full and even; when you are rushed it runs dry and ragged, with white streaks through the ink. So every hour you get a quiet rest score without a number. The previous hour stays faintly underneath, so you can see whether this hour is calmer. Below the seal one word sums up the hour: still, calm, restless or tense.\n\nWHAT IT DOES\n- One ensō per hour: length = minutes passed, opening = minutes left, a fresh circle every hour.\n- Stroke texture = your stress per minute from the watch's stress history (Garmin levels 0-25 rest, 26-50 low, 51-75 medium, 76-100 high).\n- The previous hour as a faded circle underneath.\n- One word for this hour's calm, and the date above the seal.\n- When you raise your wrist, the brush lays down the stroke of this hour in under a second.\n- A small red bead at the brush tip breathes in a 10-second rhythm (6 breaths per minute); on MIP watches it keeps breathing every second, even in low power.\n- Always-on (AMOLED): three hairs of the stroke and the outline of the seal, under 2 percent luminance, shifting every minute.\n- Ink on black, ink on paper or gold on black. 12/24 h follows your watch. 16 languages.\n\nWHAT IT NEEDS\nA watch with stress tracking for the texture and the word (most watches from 2019 on). Without stress data the stroke stays even and the word is hidden. No phone, no account, all data stays on the watch. The rest score is a picture of your watch's stress values, not medical advice.",
+  "nl": "Enso is één penseelstreek op zwart die in een uur een zen-cirkel wordt. De streek begint op twaalf uur en groeit met de minuten; de opening die overblijft is de rest van het uur. In het midden staat een vermiljoen stempel met de tijd, uren boven minuten, zoals de vier tekens van een naamstempel.\n\nHet karakter van de streek is je stress, minuut voor minuut. Ben je rustig, dan is het penseel vol en egaal; ben je gejaagd, dan wordt het droog en rafelig, met witte strepen door de inkt. Zo krijg je elk uur een stille rustscore zonder getal. Het vorige uur blijft vaag eronder staan, zodat je ziet of dit uur rustiger is. Onder het stempel vat één woord het uur samen: stil, kalm, onrustig of gejaagd.\n\nWAT HET DOET\n- Eén ensō per uur: lengte = verstreken minuten, opening = resterende minuten, elk uur een verse cirkel.\n- Textuur van de streek = je stress per minuut uit de stressgeschiedenis van het horloge (Garmin-niveaus 0-25 rust, 26-50 laag, 51-75 middel, 76-100 hoog).\n- Het vorige uur als vervaagde cirkel eronder.\n- Eén woord voor de rust van dit uur, en de datum boven het stempel.\n- Als je je pols draait, zet het penseel de streek van dit uur in minder dan een seconde neer.\n- Een klein rood kraaltje op de penseelpunt ademt in een ritme van 10 seconden (6 ademhalingen per minuut); op MIP-horloges ademt het elke seconde door, ook in de spaarstand.\n- Always-on (AMOLED): drie haren van de streek en de omtrek van het stempel, onder 2 procent luminantie, elke minuut verschoven.\n- Inkt op zwart, inkt op papier of goud op zwart. 12/24 u volgt je horloge. 16 talen.\n\nWAT HET NODIG HEEFT\nEen horloge met stressmeting voor de textuur en het woord (de meeste horloges vanaf 2019). Zonder stressgegevens blijft de streek egaal en verdwijnt het woord. Geen telefoon, geen account, alle gegevens blijven op het horloge. De rustscore is een beeld van de stresswaarden van je horloge, geen medisch advies.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "266",
+  "icon": "assets/icons/enso.png",
+  "shots": [],
+  "changed": 1796129138457,
+  "whatsnew": "",
+  "devices": 76,
+  "updates": 1
+ },
+ {
   "id": "eae775f9-d245-4ffb-a4d6-d5ce0252998b",
   "slug": "riso",
   "name": "Riso - Risograph print, steps fill the plate",
