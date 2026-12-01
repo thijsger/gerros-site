@@ -1701,6 +1701,37 @@
   "main": "1",
   "screens": 3
  },
+ "septet": {
+  "circles": {
+   "1": [
+    352.1,
+    498.3,
+    229.7,
+    "GESCHAT"
+   ],
+   "2": [
+    1150.1,
+    500.6,
+    244.3,
+    "bezel+lijn"
+   ],
+   "3": [
+    390.8,
+    499.0,
+    248.1,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.6,
+    247.7,
+    126.4,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "shiftpay": {
   "circles": {
    "1": [

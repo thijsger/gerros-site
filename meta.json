@@ -1672,6 +1672,28 @@
           "The sky follows your sunrise and sunset"
         ]
       ]
+    },
+    "septet": {
+      "title": "Septet",
+      "tag": "Your training week as a rosette",
+      "cat": "faces",
+      "id": "8cf74cf2-2b9b-45be-b493-b420f315b361",
+      "pending": true,
+      "accent": "#FFA51F",
+      "screens": [
+        [
+          "Your training week as a rosette",
+          "One petal per day, every sport in its own colour"
+        ],
+        [
+          "Every sport counts",
+          "Running, cycling, swimming, walking and strength"
+        ],
+        [
+          "Weekly distance or total time",
+          "Five dots show the days since your last run, ride, swim, walk and strength session"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -1740,6 +1762,7 @@
     "enso",
     "aubade",
     "luciole",
-    "hopline"
+    "hopline",
+    "septet"
   ]
 }
