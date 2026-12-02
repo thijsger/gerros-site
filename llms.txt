@@ -59,7 +59,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Graded](https://gerros.app/apps/graded.html): Incline treadmill walking coach. Sport & outdoors, version 2.0.1, store: https://apps.garmin.com/apps/d5c08143-9a4f-4f72-a678-0adc2d603ed1. Rating 3.5/5 from 4 reviews.
 - [Blueline](https://gerros.app/apps/blueline.html): Ice hockey shifts and recovery. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/e13ab4b1-5fdb-4994-88cb-d02b4f6f002e. Rating 5.0/5 from 1 reviews.
 - [Fixpoint](https://gerros.app/apps/fixpoint.html): Position from compass bearings. Everyday tools, version 2.1.0, store: https://apps.garmin.com/apps/55e57328-7c11-4472-b372-f567af8799c0. Rating 5.0/5 from 1 reviews.
-- [Fixpoint Handheld](https://gerros.app/apps/fixpoint-handheld.html): Position from compass bearings on GPSMAP and Montana handhelds. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/f8a85fa9-fac7-454d-a33c-b0c0f3be0b86. Rating in the Connect IQ Store.
+- [Fixpoint Handheld](https://gerros.app/apps/fixpoint-handheld.html): Position from compass bearings on GPSMAP and Montana handhelds. Everyday tools, version 1.1.0, store: https://apps.garmin.com/apps/f8a85fa9-fac7-454d-a33c-b0c0f3be0b86. Rating in the Connect IQ Store.
 - [Baseline](https://gerros.app/apps/baseline.html): Daily check of six health signals. Health & habits, version 2.0.0, store: https://apps.garmin.com/apps/0e80d313-7f2b-4c2b-ad2b-c4fee937fc40. Rating 3.5/5 from 2 reviews.
 - [Schuss](https://gerros.app/apps/schuss.html): Ski and snowboard tracker. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/542eec60-a9f7-47d8-9037-49a0c1221959. Rating 3.0/5 from 2 reviews.
 - [Flume](https://gerros.app/apps/flume.html): Endless pool swim tracker. Sport & outdoors, version 2.2.0, store: https://apps.garmin.com/apps/d555d45f-cc9c-4229-85d7-4ce515f8c534. Rating 5.0/5 from 2 reviews.
@@ -82,7 +82,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Riso](https://gerros.app/apps/riso.html): Risograph print watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/eae775f9-d245-4ffb-a4d6-d5ce0252998b. Status: in review.
 - [Enso](https://gerros.app/apps/enso.html): Zen brush watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c9ecc4d8-07d1-40c3-9301-97694ba72008. Status: in review.
 - [Aubade](https://gerros.app/apps/aubade.html): Sunrise sky watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/15e400bc-e9a0-4769-b42a-ba803bba0c4b. Status: in review.
-- [Luciole](https://gerros.app/apps/luciole.html): Firefly meadow watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/6aaed6be-6431-4964-aae5-f4247e320cdd. Status: in review.
+- [Luciole](https://gerros.app/apps/luciole.html): Firefly meadow watch face. Watch faces, version 1.0.1, store: https://apps.garmin.com/apps/6aaed6be-6431-4964-aae5-f4247e320cdd. Status: in review.
 - [Hopline](https://gerros.app/apps/hopline.html): Pixel platformer watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/cfdc7e37-3080-4c5a-b1e1-16e92e50c324. Status: in review.
 - [Septet](https://gerros.app/apps/septet.html): Weekly training watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/8cf74cf2-2b9b-45be-b493-b420f315b361. Status: in review.
 - [Semafoor](https://gerros.app/apps/semafoor.html): Railway signal watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/c961a7ef-8bd1-43bc-9fe3-86ca80908b5d. Status: in review.
@@ -91,7 +91,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Candlewick](https://gerros.app/apps/candlewick.html): Candle watch face for Body Battery. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/53e89419-b511-4609-874b-00243196962a. Status: in review.
 - [Barotrend](https://gerros.app/apps/barotrend.html): Barometer watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/085b1e3e-c6dd-4632-998d-36187f5dfe9c. Status: in review.
 - [Jumphour](https://gerros.app/apps/jumphour.html): Jump hour watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/77b63ed7-3615-47f5-b683-98e9212fcdd0. Status: in review.
-- [Wheelhouse](https://gerros.app/apps/wheelhouse.html): Roulette watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/0848f33d-bf0b-4410-82d9-5a9e51400d3e. Status: in review.
+- [Wheelhouse](https://gerros.app/apps/wheelhouse.html): Roulette watch face. Watch faces, version 1.0.3, store: https://apps.garmin.com/apps/0848f33d-bf0b-4410-82d9-5a9e51400d3e. Status: in review.
 - [Portolan](https://gerros.app/apps/portolan.html): Sea chart wind watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/d83a7d39-7d78-46d5-98b3-8509a9235762. Status: in review.
 - [Summitline](https://gerros.app/apps/summitline.html): Topo map watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/9db490bb-4215-46ea-aaf2-0d8ee563905c. Status: in review.
 - [Dayleaf](https://gerros.app/apps/dayleaf.html): Tear-off calendar watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/3850189a-362e-4e5d-8ba0-aae5328e23c2. Status: in review.
