@@ -2342,28 +2342,28 @@
  "skipower": {
   "circles": {
    "1": [
-    383.3,
-    480.7,
-    225.4,
-    "bezel+lijn"
+    383.5,
+    478,
+    235.6,
+    "handmatig (geplakte sim-opname)"
    ],
    "2": [
-    1151.9,
-    499.9,
-    252.3,
-    "GESCHAT"
+    1151.8,
+    500,
+    256.1,
+    "handmatig (geplakte sim-opname)"
    ],
    "3": [
-    356.6,
-    495.1,
-    245.7,
-    "bezel+lijn"
+    357.7,
+    492.0,
+    256.5,
+    "handmatig (ticks)"
    ],
    "cover": [
-    247.1,
-    246.4,
-    126.5,
-    "bezel+lijn"
+    249.8,
+    244.6,
+    132.4,
+    "handmatig (geplakte sim-opname)"
    ]
   },
   "hero": true,
