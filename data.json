@@ -2308,7 +2308,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "2.1.0",
+  "version": "2.2.0",
   "category": "202",
   "icon": "assets/icons/lastpage.png",
   "shots": [
@@ -2318,10 +2318,10 @@
    "assets/shots/lastpage-4.jpg",
    "assets/shots/lastpage-5.jpg"
   ],
-  "changed": 1796171533000,
-  "whatsnew": "Audiobooks: when you add a book, choose Book or Audiobook. Enter the length in hours and minutes, set your playback speed and log the timestamp from your listening app when you stop. Time left, minutes a day, finish date, streak and the glance all work for audiobooks too. Your existing books stay as they are.",
+  "changed": 1796209544000,
+  "whatsnew": "Audiobooks: when you log your spot, choose Position or Time left. With Time left, enter the time remaining in the book, like Spotify shows it, and Lastpage works out your position. Lastpage remembers your choice for each book.",
   "devices": 185,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "5ae53323-9c5b-48d6-8474-c04dc1492845",
