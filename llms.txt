@@ -21,7 +21,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 **How is the price built up?** From the hours the brief needs: screens, features, devices and languages. You get one fixed price for the whole scope before anything is built, so the risk of overrun is mine, not yours.
 **Do you do NDAs and invoices?** Yes. GerrOS is a registered Dutch company; you get a proper invoice, VAT reverse-charged for EU businesses.
 
-## Apps (89, all run on the watch without a phone, account or subscription)
+## Apps (90, all run on the watch without a phone, account or subscription)
 
 - [Caffi](https://gerros.app/apps/caffi.html): Caffeine in your body, hour by hour. Health & habits, version 3.2.0, store: https://apps.garmin.com/apps/67e8316b-2d74-46fe-abda-86ba4e7a4188. Rating 4.8/5 from 9 reviews.
 - [Sobr](https://gerros.app/apps/sobr.html): Blood-alcohol estimate with the time you drop under your limit. Health & habits, version 3.6.1, store: https://apps.garmin.com/apps/b20b6df0-5943-48bb-be5e-73b3441253d7. Rating 5.0/5 from 10 reviews.
@@ -53,7 +53,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Lastpage](https://gerros.app/apps/lastpage.html): Reading tracker with your finish date. Everyday tools, version 2.2.0, store: https://apps.garmin.com/apps/5130c288-b013-451b-bc83-dd37f1641ae2. Rating 5.0/5 from 2 reviews.
 - [Meridia](https://gerros.app/apps/meridia.html): World clock with daylight saving. Everyday tools, version 2.0.1, store: https://apps.garmin.com/apps/2bf457d8-1a2e-4cf0-8248-5d8e862d3da0. Rating 5.0/5 from 1 reviews.
 - [MorseTap](https://gerros.app/apps/morsetap.html): Learn, practise and translate Morse code. Everyday tools, version 2.1.0, store: https://apps.garmin.com/apps/0d5c42f2-903c-4428-98c6-f7ffaf674555. Rating 4.0/5 from 7 reviews.
-- [Nappr](https://gerros.app/apps/nappr.html): Power nap that wakes you before deep sleep. Health & habits, version 2.0.1, store: https://apps.garmin.com/apps/af54a959-2564-4117-8de7-7e1e90b807b5. Rating 5.0/5 from 2 reviews.
+- [Nappr](https://gerros.app/apps/nappr.html): Power nap that wakes you before deep sleep. Health & habits, version 2.0.2, store: https://apps.garmin.com/apps/af54a959-2564-4117-8de7-7e1e90b807b5. Rating 5.0/5 from 2 reviews.
 - [Reactr](https://gerros.app/apps/reactr.html): Reaction-time trainer with a 5-round test. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/b3c49541-6aba-49c8-a271-ee0a4967ee79. Rating 5.0/5 from 3 reviews.
 - [Speedometer Pro](https://gerros.app/apps/speedometer-pro.html): GPS speedometer with ten instrument faces. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/9f23b16c-4816-43e4-b467-8aac293d0d31. Rating 4.3/5 from 8 reviews.
 - [Graded](https://gerros.app/apps/graded.html): Incline treadmill walking coach. Sport & outdoors, version 2.0.1, store: https://apps.garmin.com/apps/d5c08143-9a4f-4f72-a678-0adc2d603ed1. Rating 3.5/5 from 4 reviews.
@@ -112,6 +112,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Sternlight](https://gerros.app/apps/sternlight.html): COLREGs lights and rules trainer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/1a9082ee-5828-451e-8c3b-e9aa519a5636. Status: in review.
 - [Shiftwheel](https://gerros.app/apps/shiftwheel.html): Shift schedule watch face. Watch faces, version 1.0.0, store: https://apps.garmin.com/apps/e4d23157-aad0-4457-a24c-a9938584a1a4. Status: in review.
 - [Elmer](https://gerros.app/apps/elmer.html): Ham radio license exam trainer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d. Status: in review.
+- [Kroonveld](https://gerros.app/apps/kroonveld.html): Daily queens logic puzzle. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/f656c417-a4f5-40e5-8ef7-25879d92c52e. Status: in review.
 
 ## Pages
 

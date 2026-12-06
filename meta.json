@@ -2311,6 +2311,28 @@
           "Pass or fail, and the topic you missed most"
         ]
       ]
+    },
+    "kroonveld": {
+      "title": "Kroonveld",
+      "tag": "Daily queens logic puzzle",
+      "cat": "games",
+      "id": "f656c417-a4f5-40e5-8ef7-25879d92c52e",
+      "pending": true,
+      "accent": "#4F7CFF",
+      "screens": [
+        [
+          "A new crown puzzle every day",
+          "One crown per row, column and colour region"
+        ],
+        [
+          "Hints that name the rule",
+          "Stuck? The hint shows the next logical step"
+        ],
+        [
+          "Keep your streak going",
+          "Days in a row, longest streak and this week"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2408,6 +2430,7 @@
     "takt",
     "sternlight",
     "shiftwheel",
-    "elmer"
+    "elmer",
+    "kroonveld"
   ]
 }

@@ -1400,6 +1400,37 @@
   "main": "1",
   "screens": 3
  },
+ "kroonveld": {
+  "circles": {
+   "1": [
+    353.9,
+    495.1,
+    235.4,
+    "GESCHAT"
+   ],
+   "2": [
+    1161.8,
+    487.4,
+    237.7,
+    "GESCHAT"
+   ],
+   "3": [
+    353.1,
+    498.8,
+    235.2,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.0,
+    249.4,
+    138.1,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "laddr": {
   "circles": {
    "1": [

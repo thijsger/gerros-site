@@ -711,6 +711,25 @@
   "updates": 1
  },
  {
+  "id": "f656c417-a4f5-40e5-8ef7-25879d92c52e",
+  "slug": "kroonveld",
+  "name": "Kroonveld - Daily Queens Logic Puzzle",
+  "desc": "Kroonveld is the daily crown puzzle for your watch: Star Battle with coloured regions, the logic game many people know as the queens puzzle. Place one crown in every row, every column and every coloured region, and no two crowns may touch, not even diagonally. Every puzzle has exactly one solution and can be solved without guessing, checked by computer before release.\nEveryone gets the same puzzle each day, small at the start of the week and bigger towards Sunday: 6×6 on Monday and Tuesday, 7×7 midweek, 8×8 on Friday and Saturday and a 9×9 on Sunday. Solve it on the day to grow your streak; missed a day? Catch up in the archive.\nWHAT IT DOES\nDaily puzzle with streak, week view and archive of the last five weeks. Free play with 5×5 practice boards up to 9×9, over 1,200 puzzles in total. Hints that start from your own board and name the rule they use (one place left, region in one row, would close a row, groups of regions); ask twice and the hint carries the step out. Dots around a crown, clashing crowns shown in red, undo, start over, skip. Best times per size and a clock you can hide. Patterns in the regions for colour-blind players and MIP screens. Optional reminder only on days the puzzle is still open. Pick a square, then confirm: tap twice on touch screens, or choose a row and a square with UP, DOWN and START on button watches. Glance shows today's board size, your progress and the week. 16 languages.\nWHAT IT NEEDS\nNothing: no phone, no internet, no account and no ads. Free.",
+  "nl": "Kroonveld is de dagelijkse kroonpuzzel voor je horloge: Star Battle met kleurvlakken, het logicaspel dat veel mensen kennen als de koninginnenpuzzel. Zet in elke rij, elke kolom en elk kleurvlak één kroon, en twee kronen raken elkaar nooit, ook niet schuin. Elke puzzel heeft precies één oplossing en is op te lossen zonder gokken, vooraf met de computer gecontroleerd.\nIedereen krijgt elke dag dezelfde puzzel, klein aan het begin van de week en groter naar zondag toe: 6×6 op maandag en dinsdag, 7×7 midden in de week, 8×8 op vrijdag en zaterdag en een 9×9 op zondag. Los hem op de dag zelf op en je reeks groeit; een dag gemist? Haal hem in via het archief.\nWAT HET DOET\nDagpuzzel met reeks, weekoverzicht en een archief van vijf weken. Vrij spelen van 5×5 oefenborden tot 9×9, ruim 1.200 puzzels. Hints die vanaf jouw eigen bord werken en de regel noemen (nog één plek, vlak in één rij, sluit een rij af, groepen van vlakken); vraag twee keer en de hint voert de stap uit. Stippen rond een kroon, botsende kronen in rood, ongedaan maken, opnieuw beginnen, overslaan. Beste tijden per maat en een klok die je kunt verbergen. Patronen in de vlakken voor kleurenblinden en MIP-schermen. Herinnering (optioneel) alleen op dagen dat de puzzel nog open is. Kies een vakje en bevestig: twee keer tikken op een aanraakscherm, of een rij en een vakje kiezen met UP, DOWN en START op knophorloges. De glance toont de maat van vandaag, je voortgang en de week. 16 talen.\nWAT HET NODIG HEEFT\nNiets: geen telefoon, geen internet, geen account en geen reclame. Gratis.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/kroonveld.png",
+  "shots": [],
+  "changed": 1796598063015,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c",
   "slug": "afterglow",
   "name": "Afterglow - Sunset score",
@@ -2673,7 +2692,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "219",
   "icon": "assets/icons/nappr.png",
   "shots": [
@@ -2681,10 +2700,10 @@
    "assets/shots/nappr-2.jpg",
    "assets/shots/nappr-3.jpg"
   ],
-  "changed": 1795290473000,
+  "changed": 1796574673000,
   "whatsnew": "Fixes for newer watch software (such as fēnix 8 and 8 Pro): Nappr could close a few minutes into a nap, and on some watches sleep was never detected, so naps showed 0 min. Sleep detection now also works when the watch sends no sensor updates, and a nap without detected sleep shows its full length.",
   "devices": 189,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "2d0cc53e-6856-4a02-819b-399f9ac29fb5",
@@ -2866,7 +2885,7 @@
    "assets/shots/oneira-3.jpg"
   ],
   "changed": 1795483546000,
-  "whatsnew": "New Breathe mode with a soft tap at each inhale and exhale to help you fall back asleep, and cues that you can now clearly feel, plus a warning when Do Not Disturb or vibration is off.",
+  "whatsnew": "The night now runs in the background without recording an activity, so Garmin sleep tracking keeps working and the night continues even when the watch closes the app; cues come as a watch alert, and the old keep-open mode is still in the menu under Night mode.",
   "devices": 189,
   "updates": 8
  },
