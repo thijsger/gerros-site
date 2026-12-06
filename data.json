@@ -692,6 +692,25 @@
   "updates": 1
  },
  {
+  "id": "ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d",
+  "slug": "elmer",
+  "name": "Elmer - Ham Radio Exam Trainer",
+  "desc": "Elmer drills the US amateur radio license exams (Technician, General and Amateur Extra) in short rounds on your watch and shows one big number: your chance to pass right now. That chance is calculated, not guessed. Elmer knows the exam draws one question from each group of the official pool, estimates how likely you are to get each question right from how you answered and how long ago, and adds it all up to the probability of 26 out of 35 right (37 out of 50 for Extra).\nEvery round starts with the topic where you would lose the most points on the exam. A wrong answer shows the right one in amber with the FCC rule it comes from, and it comes back sooner. Questions you know well step aside, and what you have not practised for a while slowly fades from the estimate, so the number stays honest the week before your exam.\nWHAT IT DOES\nAll questions from the NCVEC pools: Technician 2026-2030, General 2023-2027 and Extra 2024-2028, with the errata up to February 2026. Each exam keeps its own progress. Rounds of 5, 10, 20 or 35 questions, practice per topic, read-through mode with the answer shown, and a mock exam built like the real one. The ring around the number is the whole pool, one band per topic, filled with what you have seen. Pages for your expected score per topic, your pass chance over the last 30 days and your last mock exam. Exam date with countdown, optional shuffled answers, a buzz on mistakes, a reminder only on days you have not practised, history with deleting days, reset per exam. Works fully with buttons or touch. The glance shows your pass chance and how much of the pool you have seen.\nWHAT IT NEEDS\nA Garmin watch from the list. The questions are in English, like the exam. The 45 questions that need a diagram are not shown; the estimate counts them like the rest of their topic. Elmer is a study aid, not affiliated with the FCC, the NCVEC or any VEC, and the pass chance is an estimate, not a result. Everything stays on the watch; there is no account.",
+  "nl": "Elmer oefent de Amerikaanse zendamateur-examens (Technician, General en Amateur Extra) in korte rondes op je horloge en toont één groot getal: je kans om het examen nu te halen. Die kans is berekend, niet geschat op gevoel. Elmer weet dat het examen uit elke groep van de officiële pool één vraag trekt, schat per vraag hoe groot de kans is dat je hem goed hebt uit hoe je antwoordde en hoe lang geleden, en telt dat op tot de kans op 26 van de 35 goed (37 van de 50 bij Extra).\nElke ronde begint bij het onderdeel waar je op het examen de meeste punten zou verliezen. Een fout antwoord toont het goede in amber met de FCC-regel erbij, en komt eerder terug. Vragen die je goed kent gaan opzij, en wat je een tijd niet oefende zakt langzaam weg uit de schatting, zodat het getal ook de week voor je examen eerlijk blijft.\nWAT HET DOET\nAlle vragen uit de NCVEC-pools: Technician 2026-2030, General 2023-2027 en Extra 2024-2028, met de errata tot februari 2026. Elk examen houdt zijn eigen voortgang bij. Rondes van 5, 10, 20 of 35 vragen, oefenen per onderwerp, doorlezen met het antwoord erbij, en een proefexamen zoals het echte. De ring rond het getal is de hele pool, één band per onderwerp, gevuld met wat je al zag. Pagina's met je verwachte score per onderwerp, je slaagkans over de laatste 30 dagen en je laatste proefexamen. Examendatum met aftellen, antwoorden husselen, trillen bij een fout, een herinnering alleen op dagen zonder oefenen, historie met dagen verwijderen, reset per examen. Werkt volledig met knoppen of aanraken. De glance toont je slaagkans en hoeveel van de pool je al zag.\nWAT HET NODIG HEEFT\nEen Garmin-horloge uit de lijst. De vragen zijn Engels, net als het examen. De 45 vragen met een schema staan er niet in; de schatting telt ze mee zoals de rest van hun onderdeel. Elmer is een leerhulp, niet verbonden aan de FCC, de NCVEC of een VEC, en de slaagkans is een schatting, geen uitslag. Alles blijft op het horloge; er is geen account.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "202",
+  "icon": "assets/icons/elmer.png",
+  "shots": [],
+  "changed": 1796596719744,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c",
   "slug": "afterglow",
   "name": "Afterglow - Sunset score",
@@ -1572,13 +1591,13 @@
   "id": "b3a0b5d5-b0b0-448e-923d-c419a5ca263d",
   "slug": "ebbcast",
   "name": "Ebbcast - Body Battery forecast and alerts",
-  "desc": "Ebbcast learns how your Body Battery behaves through the day and tells you where it is heading. For every hour it learns how fast your level drops or rises, separately for workdays and weekends, and projects your current level forward to bedtime: what you will have left, and when you will cross your own threshold.\n\nIt checks in the background every 15 minutes, so the glance stays current and you get a notification when your Body Battery falls below the threshold, or an early warning when the forecast says you will get there within two hours. A stress level above your usual for that hour steepens the next two hours of the forecast. Ebbcast is a planning aid, not a medical device.\n\nWHAT IT DOES\n- Forecast of your Body Battery at bedtime and the time it is expected to drop below your threshold\n- While you sleep: expected level at wake-up\n- Learned hourly pattern per workday and weekend, shown as a bar chart of points per hour\n- Today's curve with the forecast line and your threshold\n- Threshold alert and early warning, at most once a day each, never in your sleep window\n- Training cost: compares your daytime drop on days with 30+ intensity minutes against rest days\n- Glance with current level, forecast and a bar with threshold and forecast markers\n- Adjustable threshold, bedtime and wake time (defaults from your user profile)\n\nWHAT IT NEEDS\n- A watch with Body Battery and stress history\n- Wear the watch day and night; the forecast becomes reliable after a few days of learning\n- Notifications need a watch that supports them; on other watches the app opens itself with a vibration",
-  "nl": "Ebbcast leert hoe je Body Battery zich door de dag gedraagt en vertelt waar het heen gaat. Per uur leert het hoe snel je stand daalt of stijgt, apart voor werkdagen en weekend, en rekent je huidige stand door tot bedtijd: wat je dan nog over hebt, en wanneer je onder je eigen drempel zakt.\n\nElk kwartier kijkt het op de achtergrond mee, zodat de glance actueel blijft en je een melding krijgt als je Body Battery onder de drempel zakt, of een vroege waarschuwing als de voorspelling zegt dat je daar binnen twee uur komt. Meer stress dan je gewend bent op dat uur maakt de komende twee uur van de voorspelling steiler. Ebbcast is een planningshulp, geen medisch hulpmiddel.\n\nWHAT IT DOES\n- Voorspelling van je Body Battery bij bedtijd en het tijdstip waarop je onder je drempel zakt\n- Tijdens je slaap: verwachte stand bij opstaan\n- Geleerd uurpatroon per werkdag en weekend, als staafgrafiek in punten per uur\n- Grafiek van vandaag met voorspellingslijn en drempel\n- Drempelmelding en vroege waarschuwing, elk hooguit één keer per dag, nooit in je slaapvenster\n- Prijs van trainen: vergelijkt je daling overdag op dagen met 30+ intensiteitsminuten met rustdagen\n- Glance met huidige stand, voorspelling en een balk met drempel- en voorspellingsstreepje\n- Instelbare drempel, bedtijd en opstaantijd (standaard uit je gebruikersprofiel)\n\nWHAT IT NEEDS\n- Een horloge met Body Battery- en stresshistorie\n- Draag het horloge dag en nacht; na een paar dagen leren wordt de voorspelling betrouwbaar\n- Meldingen vragen een horloge dat ze ondersteunt; op andere horloges opent de app zichzelf met een trilling",
+  "desc": "Ebbcast learns how your Body Battery behaves through the day and tells you where it is heading. For every hour it learns how fast your level drops or rises, separately for workdays and weekends, and projects your current level forward to bedtime: what you will have left, and when you will cross your own threshold.\n\nIt checks in the background every 15 minutes, so the glance stays current and you get a notification when your Body Battery falls below the threshold, or an early warning when the forecast says you will get there within two hours. Since 1.1 the forecast compares today with your own last 14 days over the same hours and shows a range that narrows towards bedtime, plus how close yesterday's forecast came. Ebbcast is a planning aid, not a medical device.\n\nWHAT IT DOES\n- Forecast of your Body Battery at bedtime and the time it is expected to drop below your threshold\n- While you sleep: expected level at wake-up\n- Learned hourly pattern per workday and weekend, shown as a bar chart of points per hour\n- Today's curve with the forecast line and your threshold\n- Threshold alert and early warning, at most once a day each, never in your sleep window\n- Training cost: compares your daytime drop on days with 30+ intensity minutes against rest days\n- Glance with current level, forecast and a bar with threshold and forecast markers\n- Adjustable threshold, bedtime and wake time (defaults from your user profile)\n\nWHAT IT NEEDS\n- A watch with Body Battery and stress history\n- Wear the watch day and night; the forecast becomes reliable after a few days of learning\n- Notifications need a watch that supports them; on other watches the app opens itself with a vibration",
+  "nl": "Ebbcast leert hoe je Body Battery zich door de dag gedraagt en vertelt waar het heen gaat. Per uur leert het hoe snel je stand daalt of stijgt, apart voor werkdagen en weekend, en rekent je huidige stand door tot bedtijd: wat je dan nog over hebt, en wanneer je onder je eigen drempel zakt.\n\nElk kwartier kijkt het op de achtergrond mee, zodat de glance actueel blijft en je een melding krijgt als je Body Battery onder de drempel zakt, of een vroege waarschuwing als de voorspelling zegt dat je daar binnen twee uur komt. Sinds 1.1 vergelijkt de voorspelling vandaag met je eigen laatste 14 dagen over dezelfde uren en toont een bandbreedte die smaller wordt richting bedtijd, plus hoe dicht de voorspelling van gisteren erbij zat. Ebbcast is een planningshulp, geen medisch hulpmiddel.\n\nWHAT IT DOES\n- Voorspelling van je Body Battery bij bedtijd en het tijdstip waarop je onder je drempel zakt\n- Tijdens je slaap: verwachte stand bij opstaan\n- Geleerd uurpatroon per werkdag en weekend, als staafgrafiek in punten per uur\n- Grafiek van vandaag met voorspellingslijn en drempel\n- Drempelmelding en vroege waarschuwing, elk hooguit één keer per dag, nooit in je slaapvenster\n- Prijs van trainen: vergelijkt je daling overdag op dagen met 30+ intensiteitsminuten met rustdagen\n- Glance met huidige stand, voorspelling en een balk met drempel- en voorspellingsstreepje\n- Instelbare drempel, bedtijd en opstaantijd (standaard uit je gebruikersprofiel)\n\nWHAT IT NEEDS\n- Een horloge met Body Battery- en stresshistorie\n- Draag het horloge dag en nacht; na een paar dagen leren wordt de voorspelling betrouwbaar\n- Meldingen vragen een horloge dat ze ondersteunt; op andere horloges opent de app zichzelf met een trilling",
   "type": "2",
   "rating": 2.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "category": "219",
   "icon": "assets/icons/ebbcast.png",
   "shots": [
@@ -1586,10 +1605,10 @@
    "assets/shots/ebbcast-2.jpg",
    "assets/shots/ebbcast-3.jpg"
   ],
-  "changed": 1793950882000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796574145000,
+  "whatsnew": "Steadier bedtime forecast: it now uses your own last 14 days for the same hours, mixed with your hour pattern and only part of today's trend, and no longer jumps on a single stress reading. You now see a range (like 28-36) that narrows towards bedtime, how many days it is based on, and how close yesterday's noon forecast came.",
   "devices": 156,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "aa5df0a1-aa50-4117-b810-db6c08670588",
@@ -2663,7 +2682,7 @@
    "assets/shots/nappr-3.jpg"
   ],
   "changed": 1795290473000,
-  "whatsnew": "Nappr now stays open during the whole nap, so the alarm and your nap log are no longer lost when the screen turns off.",
+  "whatsnew": "Fixes for newer watch software (such as fēnix 8 and 8 Pro): Nappr could close a few minutes into a nap, and on some watches sleep was never detected, so naps showed 0 min. Sleep detection now also works when the watch sends no sensor updates, and a nap without detected sleep shows its full length.",
   "devices": 189,
   "updates": 10
  },

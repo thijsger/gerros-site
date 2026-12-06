@@ -2289,6 +2289,28 @@
           "Arrow and distance back to a point"
         ]
       ]
+    },
+    "elmer": {
+      "title": "Elmer",
+      "tag": "Ham radio license exam trainer",
+      "cat": "tools",
+      "id": "ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d",
+      "pending": true,
+      "accent": "#FFB000",
+      "screens": [
+        [
+          "Your chance to pass, right now",
+          "Technician, General and Amateur Extra"
+        ],
+        [
+          "Real questions from the official pools",
+          "Short rounds, one question at a time"
+        ],
+        [
+          "A full mock exam, scored like the real one",
+          "Pass or fail, and the topic you missed most"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2385,6 +2407,7 @@
     "polestar",
     "takt",
     "sternlight",
-    "shiftwheel"
+    "shiftwheel",
+    "elmer"
   ]
 }
