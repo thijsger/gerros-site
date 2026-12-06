@@ -2333,6 +2333,28 @@
           "Days in a row, longest streak and this week"
         ]
       ]
+    },
+    "trackside": {
+      "title": "Trackside",
+      "tag": "Decathlon and heptathlon points calculator",
+      "cat": "sport",
+      "id": "8185f92c-b808-4758-954c-7edb2579df40",
+      "pending": true,
+      "accent": "#FF7A45",
+      "screens": [
+        [
+          "Enter a time, see the points",
+          "Every event of the decathlon and heptathlon"
+        ],
+        [
+          "What you need for your goal",
+          "A target mark for every event left"
+        ],
+        [
+          "Points per event",
+          "Day 1, day 2 and your average"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2431,6 +2453,7 @@
     "sternlight",
     "shiftwheel",
     "elmer",
-    "kroonveld"
+    "kroonveld",
+    "trackside"
   ]
 }

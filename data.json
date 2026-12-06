@@ -730,6 +730,25 @@
   "updates": 1
  },
  {
+  "id": "8185f92c-b808-4758-954c-7edb2579df40",
+  "slug": "trackside",
+  "name": "Trackside - Decathlon Heptathlon Points Calculator",
+  "desc": "Trackside scores your decathlon, heptathlon or pentathlon with the official World Athletics combined events formulas, and answers the question you ask between two events: what do I need in the next one to reach my goal? The main screen says it in one line, for example 1500 m in 4:38.38 for 7,000.\n\nThe ring is your goal. Every event you finished is its own piece of it, and a thin line shows where your personal bests take you. Enter a time, height or distance with the buttons or the screen and the points update as you go; a new result starts at what you need, so it usually takes only a few presses. The points you still need are shared over the events left in line with your PBs, so every target asks about the same of you.\n\nWHAT IT DOES\n- Decathlon (men and women), heptathlon, indoor heptathlon and pentathlons, in the order of the rules.\n- Points per event, per day and in total, exactly as the IAAF Scoring Tables for Combined Events (checked against every row of the tables).\n- Hand timing (+0.24 s below 400 m, +0.14 s at 400 m), field events in metres or feet and inches.\n- Projection from your PBs, a target mark for every event left, and points to mark for any event: what you need for 800 points.\n- Fix or clear any result, keep up to 30 competitions in history, new PBs are taken over automatically.\n- Glance with your score, your goal and a line per event.\n- 16 languages; everything stays on your watch.\n\nWHAT IT NEEDS\nNothing but your watch: no phone, no account, no sensors. Hand-entered results only; Trackside does not time or measure events.",
+  "nl": "Trackside telt je tienkamp, zevenkamp of vijfkamp met de officiële meerkampformules van World Athletics, en beantwoordt de vraag die je tussen twee onderdelen stelt: wat heb ik op het volgende nodig voor mijn doel? Het hoofdscherm zegt het in één regel, bijvoorbeeld 1500 m in 4:38,38 voor 7.000.\n\nDe ring is je doel. Elk onderdeel dat je deed is er een eigen stuk van, en een dunne lijn laat zien waar je met je persoonlijke records uitkomt. Voer een tijd, hoogte of afstand in met de knoppen of het scherm en de punten lopen mee; een nieuwe prestatie begint op wat je nodig hebt, dus meestal zijn een paar tikken genoeg. De punten die je nog nodig hebt worden verdeeld naar verhouding van je PR's, zodat elk doel ongeveer evenveel van je vraagt.\n\nWAT HET DOET\n- Tienkamp (mannen en vrouwen), zevenkamp, zevenkamp indoor en vijfkampen, in de volgorde van de regels.\n- Punten per onderdeel, per dag en totaal, precies als de IAAF Scoring Tables for Combined Events (nagerekend tegen elke regel van de tabellen).\n- Handtijd (+0,24 s onder 400 m, +0,14 s op 400 m), veldnummers in meters of feet en inches.\n- Prognose uit je PR's, een doelprestatie voor elk resterend onderdeel, en punten naar prestatie voor elk onderdeel: wat heb je nodig voor 800 punten.\n- Elke prestatie corrigeren of wissen, tot 30 meerkampen in de historie, nieuwe PR's worden vanzelf overgenomen.\n- Glance met je stand, je doel en een lijn per onderdeel.\n- 16 talen; alles blijft op je horloge.\n\nWAT HET NODIG HEEFT\nAlleen je horloge: geen telefoon, geen account, geen sensoren. Je voert de prestaties zelf in; Trackside stopt of meet niets.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/trackside.png",
+  "shots": [],
+  "changed": 1796599276450,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c",
   "slug": "afterglow",
   "name": "Afterglow - Sunset score",
@@ -2876,7 +2895,7 @@
   "rating": 2.8,
   "reviews": 5,
   "downloads": 100,
-  "version": "2.1.0",
+  "version": "2.2.0",
   "category": "219",
   "icon": "assets/icons/oneira.png",
   "shots": [
@@ -2884,10 +2903,10 @@
    "assets/shots/oneira-2.jpg",
    "assets/shots/oneira-3.jpg"
   ],
-  "changed": 1795483546000,
+  "changed": 1796576137000,
   "whatsnew": "The night now runs in the background without recording an activity, so Garmin sleep tracking keeps working and the night continues even when the watch closes the app; cues come as a watch alert, and the old keep-open mode is still in the menu under Night mode.",
   "devices": 189,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "2a619a51-4b35-4758-ad6a-1ed2bfa3a518",

@@ -49,7 +49,7 @@
   <url><loc>https://gerros.app/apps/schuss.html</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/flume.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/laddr.html</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gerros.app/apps/oneira.html</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gerros.app/apps/oneira.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/powcast.html</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/bender.html</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/pillyr.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
@@ -98,4 +98,5 @@
   <url><loc>https://gerros.app/apps/shiftwheel.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/elmer.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/kroonveld.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gerros.app/apps/trackside.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
 </urlset>
