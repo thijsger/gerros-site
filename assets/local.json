@@ -1153,6 +1153,37 @@
   "main": "1",
   "screens": 3
  },
+ "holdfix": {
+  "circles": {
+   "1": [
+    366.2,
+    502.4,
+    238.2,
+    "GESCHAT"
+   ],
+   "2": [
+    1151.9,
+    512.6,
+    230.5,
+    "GESCHAT"
+   ],
+   "3": [
+    371.5,
+    507.0,
+    246.7,
+    "GESCHAT"
+   ],
+   "cover": [
+    249.7,
+    243.0,
+    128.7,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "hopline": {
   "circles": {
    "1": [

@@ -749,6 +749,25 @@
   "updates": 1
  },
  {
+  "id": "7a90ce1e-8091-4426-9902-f8522debfd88",
+  "slug": "holdfix",
+  "name": "Holdfix - Holding Pattern Entry Calculator",
+  "desc": "Training and reference aid only, not for real navigation: always fly your approved charts, avionics and ATC clearances. Holdfix works out how to enter a holding pattern and times every leg on the watch. Set the inbound course and the turns, and it shows the entry for your arrival heading (direct, teardrop or parallel, from the 70 degree line in the FAA AIM), the first heading after the fix, and a picture of the entry. The main screen is the holding oval itself, with your position on it and a big leg timer in the middle.\nWith the wind, true airspeed and altitude it plans the hold: inbound heading with drift correction, outbound heading with three times that correction, and the outbound time that gives a one-minute inbound leg, with the wind drift in the turns counted too. Press START over the fix and the watch times the legs and vibrates before the turn; with GPS it finds the abeam point, the turns and the fix crossing by itself. After every lap the measured inbound time corrects the next outbound leg.\nWHAT IT DOES\nEntry type, first heading and a drawing for any inbound course, right or left turns and arrival heading, with the plus or minus 5 degree margin. Wind triangle for both legs, triple drift outbound, outbound time solved for the leg time. AIM leg time by altitude (1 or 1.5 minutes) or your own, maximum holding speeds, bank limit 30 or 25 degrees. Leg timer with vibration, automatic phases with GPS or one button without, undo for a wrong press. Lap list with measured inbound times, past holds, delete what went wrong. Trainer with random holds, score and streak. Glance with the running leg timer or your next entry. 16 languages.\nWHAT IT NEEDS\nA watch with GPS for the automatic phases; the timer works without. Your inbound course, turns, airspeed and the wind. Nothing else: no phone, no account, no internet.",
+  "nl": "Alleen voor training en naslag, niet voor echte navigatie: vlieg altijd volgens je goedgekeurde kaarten, avionica en klaringen. Holdfix rekent uit hoe je een holding in gaat en timet elk been op het horloge. Stel de inbound koers en de bochten in, en je ziet de entry voor je aankomstkoers (direct, teardrop of parallel, met de 70-gradenlijn uit de FAA AIM), de eerste koers na het punt en een tekening van de entry. Het hoofdscherm is het holding-ovaal zelf, met jouw positie erop en een grote beentimer in het midden.\nMet wind, ware luchtsnelheid en hoogte plant het de hold: inbound koers met driftcorrectie, uitbeenkoers met drie keer die correctie, en de uitbeentijd die een inbound been van een minuut geeft, met de drift in de bochten meegerekend. Druk op START boven het punt en het horloge timet de benen en trilt voor de bocht; met GPS vindt het zelf het punt naast de fix, de bochten en het passeren van de fix. Na elk rondje corrigeert de gemeten inbound-tijd het volgende uitbeen.\nWAT HET DOET\nEntry, eerste koers en tekening voor elke inbound koers, rechtsom of linksom en elke aankomstkoers, met de marge van 5 graden. Windriehoek op beide benen, drievoudige drift op het uitbeen, uitbeentijd opgelost voor de beentijd. AIM-beentijd per hoogte (1 of 1,5 minuut) of een eigen tijd, maximale holdsnelheden, hellingsgrens 30 of 25 graden. Beentimer met trillen, automatische fases met GPS of één knop zonder, terugdraaien bij een verkeerde druk. Rondjes met gemeten inbound-tijden, voorbije holds, weggooien wat misging. Trainer met willekeurige holds, score en reeks. Glance met de lopende beentimer of je volgende entry. 16 talen.\nWAT HET NODIG HEEFT\nEen horloge met GPS voor de automatische fases; de timer werkt ook zonder. Je inbound koers, bochten, snelheid en de wind. Verder niets: geen telefoon, geen account, geen internet.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "210",
+  "icon": "assets/icons/holdfix.png",
+  "shots": [],
+  "changed": 1796601660474,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
   "id": "2f8ab6fb-37c1-44a6-ae00-d2cfb06f9e3c",
   "slug": "afterglow",
   "name": "Afterglow - Sunset score",

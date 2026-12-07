@@ -2355,6 +2355,28 @@
           "Day 1, day 2 and your average"
         ]
       ]
+    },
+    "holdfix": {
+      "title": "Holdfix",
+      "tag": "Holding pattern entry and leg timer",
+      "cat": "tools",
+      "id": "7a90ce1e-8091-4426-9902-f8522debfd88",
+      "pending": true,
+      "accent": "#E040FB",
+      "screens": [
+        [
+          "Holding entry for your heading",
+          "Direct, teardrop or parallel"
+        ],
+        [
+          "Headings and times with wind",
+          "Outbound time for a one-minute inbound leg"
+        ],
+        [
+          "A timer for every leg",
+          "Vibrates before each turn"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2454,6 +2476,7 @@
     "shiftwheel",
     "elmer",
     "kroonveld",
-    "trackside"
+    "trackside",
+    "holdfix"
   ]
 }
