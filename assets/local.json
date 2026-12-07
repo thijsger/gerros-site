@@ -3192,6 +3192,37 @@
   "main": "1",
   "screens": 5
  },
+ "vetgate": {
+  "circles": {
+   "1": [
+    366.9,
+    497.1,
+    231.6,
+    "GESCHAT"
+   ],
+   "2": [
+    1167.5,
+    507.4,
+    243.0,
+    "GESCHAT"
+   ],
+   "3": [
+    352.3,
+    508.1,
+    240.3,
+    "GESCHAT"
+   ],
+   "cover": [
+    249.1,
+    245.4,
+    131.4,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "weekline": {
   "circles": {
    "1": [

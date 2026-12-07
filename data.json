@@ -692,6 +692,25 @@
   "updates": 1
  },
  {
+  "id": "3c9502bb-ff31-417c-ab0b-08b157d34ca7",
+  "slug": "vetgate",
+  "name": "Vetgate - Endurance Riding Data Field",
+  "desc": "Vetgate is a data field for endurance riding (FEI and AERC). While you ride a loop it shows the loop speed you need to finish within your maximum ride time or target speed, and when you reach the vet gate it predicts when your horse will be pulsed down, so you know when to present.\nThe time budget counts the holds and the expected recovery time of the gates still ahead, from the rules you choose (FEI or AERC) or your own. The recovery prediction learns per horse: from your horse heart rate monitor if one is paired, otherwise from the time between arriving and presenting. A long recovery after a gate is shown during the next loop, because studies link it to a higher chance of elimination at the next gate.\nWHAT IT DOES\nNeeded loop speed in km/h or mph, your loop average and the expected finish time. The whole ride as one loop bar with a diamond per gate and a small horse head at your position. In the gate: live horse heart rate, time to the criterion (64 bpm by default) and the present-by time (FEI: 15 min, final 20 min; AERC: 30 min). Hold countdown with your out time and the speed needed after it. Optional speed limit per loop for novice or restricted rides, with an alert. Alerts inside the activity: present now, limit in 3 minutes, ride out, too fast. Works in every field size (1 to 4 fields). Needed speed, loop speed and recovery times are saved to the activity for Garmin Connect. Three horses, each with its own learned recovery.\nWHAT IT NEEDS\nA watch with GPS. Press LAP when you arrive at the vet gate, LAP when you present, and LAP when you ride out (riding out is also detected automatically). Set your loop lengths, holds and rules in Garmin Connect (data field settings). A horse heart rate monitor is optional. How to add: in your riding activity open Settings, Data Screens, choose a field and pick Vetgate under Connect IQ. The field suggests; the ride officials and veterinarians decide. Always follow the schedule of your ride.",
+  "nl": "Vetgate is een datafield voor endurance-ritten (FEI en AERC). Tijdens een lus toont het de lussnelheid die je nodig hebt om binnen je maximale rittijd of doelsnelheid te finishen, en in de vetgate voorspelt het wanneer je paard gepulsed down is, zodat je weet wanneer je presenteert.\nHet tijdsbudget rekent met de holds en het verwachte herstel in de gates die nog komen, volgens de regels die je kiest (FEI of AERC) of je eigen regels. De herstelvoorspelling leert per paard: van je paardenhartslagmeter als die gekoppeld is, anders uit de tijd tussen aankomst en presenteren. Een lange hersteltijd na een gate zie je tijdens de volgende lus, omdat onderzoek die koppelt aan een grotere kans op uitval in de volgende gate.\nWAT HET DOET\nNodige lussnelheid in km/u of mph, je lusgemiddelde en de verwachte finishtijd. De hele rit als één lusbalk met een ruitje per gate en een kleine paardenkop op je positie. In de gate: live paardenpols, tijd tot de grens (standaard 64 bpm) en het uiterlijke presenteermoment (FEI: 15 min, laatste 20 min; AERC: 30 min). Aftellen van de hold met je vertrektijd en de snelheid die je daarna nodig hebt. Optionele snelheidsgrens per lus voor novice- of beperkte ritten, met melding. Meldingen binnen de activiteit: presenteer nu, limiet over 3 minuten, op pad, te snel. Werkt in elke veldmaat (1 tot 4 velden). Nodige snelheid, lussnelheid en hersteltijden worden in de activiteit opgeslagen voor Garmin Connect. Drie paarden, elk met een eigen geleerd herstel.\nWAT HET NODIG HEEFT\nEen horloge met GPS. Druk op LAP bij aankomst in de vetgate, LAP bij het presenteren en LAP als je weer vertrekt (vertrekken wordt ook automatisch herkend). Stel luslengtes, holds en regels in via Garmin Connect (instellingen van het datafield). Een paardenhartslagmeter is optioneel. Toevoegen: open in je rij-activiteit Instellingen, Gegevensschermen, kies een veld en kies Vetgate onder Connect IQ. Het veld doet een suggestie; de wedstrijdleiding en dierenartsen beslissen. Volg altijd het programma van je rit.",
+  "type": "4",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "183",
+  "icon": "assets/icons/vetgate.png",
+  "shots": [],
+  "changed": 1796604825259,
+  "whatsnew": "",
+  "devices": 92,
+  "updates": 1
+ },
+ {
   "id": "ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d",
   "slug": "elmer",
   "name": "Elmer - Ham Radio Exam Trainer",
