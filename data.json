@@ -5835,5 +5835,24 @@
   "whatsnew": "",
   "devices": 99,
   "updates": 1
+ },
+ {
+  "id": "2ef733f1-39bd-4d85-bcde-9684c1119ee3",
+  "slug": "skep",
+  "name": "Skep - Beekeeping & Varroa Planner",
+  "desc": "Skep plans your beekeeping from the watch, so you can keep your gloves on and your phone in your pocket. It works out when each hive is due, when a new queen emerges, when a colony has no capped brood (the moment for oxalic acid) and when the forecast gives the temperature window on the label of your mite treatment.\nThe main screen is a honeycomb: every cell is a hive. Honey fills the cell after an inspection and drains until the next one is due, and a red rim shows that the mite threshold is near. Under it, big and clear, the next good hour to open your hives today: warm enough, calm and dry. Press START twice to log the hive that is due with the same values as last time, or change eggs, queen cells, brood frames and the mite count with large buttons that work with gloves.\nWHAT IT DOES\n- Brood calendar: queen 16, worker 21 and drone 24 days. From queen cells with an egg, open or capped it gives when the queen emerges, when to expect eggs, and when a split or swarm has no capped brood.\n- Mite forecast: an alcohol or sugar wash of about 300 bees becomes a percentage that grows in the brood season (roughly doubling per month), with the date the seasonal threshold of the Honey Bee Health Coalition is reached.\n- Treatment window from the daily forecast for formic acid strips, formic acid 65 percent, thymol gel or strips, thymol with oils, oxalic acid, or your own limits.\n- Inspection weather from the hourly forecast: the first hour from 15 degrees, little wind and dry (all adjustable).\n- Brood breaks (swarm, queenless split, caged queen), young queen seen, treatment started; a log per hive where you can delete anything.\n- Up to 10 hives, a glance with the next inspection hour, Celsius or Fahrenheit, 16 languages.\nWHAT IT NEEDS\nA watch with weather from Garmin Connect on your phone for the forecast; without it Skep still keeps the brood calendar, mite forecast and inspection dates. A planning aid, not veterinary advice: always follow the product label, which differs per country. All data stays on your watch.",
+  "nl": "Skep plant je imkerwerk vanaf het horloge, zodat je handschoenen aan kunnen blijven en je telefoon in je zak. Het rekent uit wanneer elke kast aan de beurt is, wanneer een nieuwe moer uitloopt, wanneer een volk geen gesloten broed heeft (het moment voor oxaalzuur) en wanneer de verwachting het temperatuurvenster van het etiket van je varroabehandeling geeft.\nHet hoofdscherm is een raat: elke cel is een kast. Na een inspectie is de cel vol honing en hij loopt leeg tot de volgende inspectie, en een rode rand laat zien dat de mijtdrempel nadert. Daaronder, groot en duidelijk, het volgende goede uur om vandaag je kasten te openen: warm genoeg, rustig en droog. Druk twee keer op START om de kast die aan de beurt is te loggen met dezelfde waarden als vorige keer, of pas eitjes, moerdoppen, broedramen en de mijttelling aan met grote knoppen die met handschoenen werken.\nWAT HET DOET\n- Broedkalender: moer 16, werkster 21 en dar 24 dagen. Uit moerdoppen met een ei, open of gesloten volgt wanneer de moer uitloopt, wanneer je eitjes kunt verwachten en wanneer een aflegger of zwerm geen gesloten broed heeft.\n- Mijtprognose: een alcohol- of suikertest van ongeveer 300 bijen wordt een percentage dat groeit in het broedseizoen (ruwweg een verdubbeling per maand), met de datum waarop de seizoensdrempel van de Honey Bee Health Coalition wordt gehaald.\n- Behandelvenster uit de dagverwachting voor mierenzuurstrips, mierenzuur 65 procent, thymolgel of -strips, thymol met oliën, oxaalzuur of eigen grenzen.\n- Inspectieweer uit de uurverwachting: het eerste uur vanaf 15 graden, weinig wind en droog (alles instelbaar).\n- Broedonderbrekingen (zwerm, moerloze aflegger, gekooide moer), jonge moer gezien, behandeling gestart; een logboek per kast waarin je alles kunt wissen.\n- Tot 10 kasten, een glance met het volgende inspectie-uur, Celsius of Fahrenheit, 16 talen.\nWAT HET NODIG HEEFT\nEen horloge met weer van Garmin Connect op je telefoon voor de verwachting; zonder weer houdt Skep de broedkalender, de mijtprognose en de inspectiedata bij. Een planningshulp, geen veterinair advies: volg altijd het etiket van het middel, dat per land verschilt. Alle gegevens blijven op je horloge.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "208",
+  "icon": "assets/icons/skep.png",
+  "shots": [],
+  "changed": 1796607184710,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

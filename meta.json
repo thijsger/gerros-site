@@ -2399,6 +2399,28 @@
           "Every club at home and today"
         ]
       ]
+    },
+    "skep": {
+      "title": "Skep",
+      "tag": "Beekeeping and varroa planner",
+      "cat": "tools",
+      "id": "2ef733f1-39bd-4d85-bcde-9684c1119ee3",
+      "pending": true,
+      "accent": "#FFB238",
+      "screens": [
+        [
+          "Every hive at a glance",
+          "And the next good hour to inspect"
+        ],
+        [
+          "Treatment window from the forecast",
+          "The days that fit the label"
+        ],
+        [
+          "Mite forecast per hive",
+          "See when the threshold is near"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2500,6 +2522,7 @@
     "kroonveld",
     "trackside",
     "holdfix",
-    "windage"
+    "windage",
+    "skep"
   ]
 }
