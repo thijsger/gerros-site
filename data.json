@@ -5892,5 +5892,24 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "31ad2dc5-83ea-4c32-8310-9c6b30970e7a",
+  "slug": "blokwerk",
+  "name": "Blokwerk - Block Puzzle 8x8",
+  "desc": "Blokwerk is a block puzzle for your watch: place three pieces on an 8x8 board and clear full rows and columns. Every hand of three is checked before you get it, so you never lose to a hand that could not be placed.\nThe pieces are Delft blue tiles, and an adviser shows the best move and why. After each game you see how often your move matched the adviser, where you lost the most, and how your last hand could have fitted.\nWHAT IT DOES\nFair dealer: for each hand it searches an order and spots in which all three pieces fit, including the lines that clear in between. Adviser tip with the reason (clears a line, keeps a 3x3 free, leaves no gaps). Daily game: ten hands from the same start for everyone, with a streak and a week view. Free play on three levels, undo, records, a score line of your last games, and a glance with today's daily game. Plays fully with buttons (step through the spots where the piece fits, START to place) or with touch (aim, then tap again to place).\nWHAT IT NEEDS\nNothing: no phone, no internet, no account, no ads. Everything is computed on the watch. In 16 languages.",
+  "nl": "Blokwerk is een blokkenpuzzel voor je horloge: leg drie stukken op een bord van 8x8 en speel volle rijen en kolommen weg. Elke hand van drie wordt gecontroleerd voordat je hem krijgt, dus je verliest nooit door een hand die niet te leggen was.\nDe stukken zijn Delfts-blauwe tegeltjes, en een adviseur toont de beste zet en waarom. Na elke partij zie je hoe vaak jouw zet die van de adviseur was, waar je het meest liet liggen en hoe je laatste hand wel had gepast.\nWAT HET DOET\nEerlijke deler: voor elke hand zoekt hij een volgorde en plekken waarin alle drie de stukken passen, met de lijnen die tussendoor wegvallen. Tip van de adviseur met de reden (ruimt een lijn, houdt 3x3 vrij, laat geen gaten). Dagspel: tien handen vanaf dezelfde start voor iedereen, met een reeks en een weekoverzicht. Vrij spel op drie niveaus, ongedaan maken, records, een scorelijn van je laatste partijen en een glance met het dagspel van vandaag. Volledig met knoppen te spelen (langs de plekken waar het stuk past, START legt) of met aanraken (richten, nog een tik legt).\nWAT HET NODIG HEEFT\nNiets: geen telefoon, geen internet, geen account, geen reclame. Alles wordt op het horloge berekend. In 16 talen.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/blokwerk.png",
+  "shots": [],
+  "changed": 1796615194677,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

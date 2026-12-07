@@ -320,6 +320,37 @@
   "main": "1",
   "screens": 3
  },
+ "blokwerk": {
+  "circles": {
+   "1": [
+    392.2,
+    506.1,
+    226.2,
+    "GESCHAT"
+   ],
+   "2": [
+    1133.8,
+    505.3,
+    258.2,
+    "GESCHAT"
+   ],
+   "3": [
+    344.5,
+    502.3,
+    229.6,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.9,
+    241.4,
+    129.6,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "blueline": {
   "circles": {
    "1": [

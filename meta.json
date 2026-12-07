@@ -2465,6 +2465,28 @@
           "Jet, clip and air of that run"
         ]
       ]
+    },
+    "blokwerk": {
+      "title": "Blokwerk",
+      "tag": "Block puzzle with an adviser",
+      "cat": "games",
+      "id": "31ad2dc5-83ea-4c32-8310-9c6b30970e7a",
+      "pending": true,
+      "accent": "#2353A7",
+      "screens": [
+        [
+          "Block puzzle on an 8x8 board",
+          "Every hand of three fits"
+        ],
+        [
+          "The adviser shows the best move",
+          "And why it is the best"
+        ],
+        [
+          "A daily game for everyone",
+          "Ten hands from the same start"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2569,6 +2591,7 @@
     "windage",
     "skep",
     "grazier",
-    "jetline"
+    "jetline",
+    "blokwerk"
   ]
 }
