@@ -2377,6 +2377,28 @@
           "Vibrates before each turn"
         ]
       ]
+    },
+    "windage": {
+      "title": "Windage",
+      "tag": "Golf plays-like distance and where to aim",
+      "cat": "sport",
+      "id": "5bab4ffd-96c7-4bfd-b5fb-a8c9953d3e51",
+      "pending": true,
+      "accent": "#73E98C",
+      "screens": [
+        [
+          "Plays-like distance and club",
+          "Wind, air and slope in one number"
+        ],
+        [
+          "Why it plays longer",
+          "Wind and air, metre by metre"
+        ],
+        [
+          "Your bag today",
+          "Every club at home and today"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2477,6 +2499,7 @@
     "elmer",
     "kroonveld",
     "trackside",
-    "holdfix"
+    "holdfix",
+    "windage"
   ]
 }

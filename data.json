@@ -5816,5 +5816,24 @@
   "whatsnew": "Undo now fully restores deuce and match stats, tiebreaks show side changes, switching sport mid-match asks for confirmation, match duration stops at match point, and the per-set page shows all five sets.",
   "devices": 178,
   "updates": 32
+ },
+ {
+  "id": "5bab4ffd-96c7-4bfd-b5fb-a8c9953d3e51",
+  "slug": "windage",
+  "name": "Windage - Golf Plays Like Distance",
+  "desc": "Windage tells you how far a golf shot really plays today and which of your own clubs fits it. Point the watch at the flag, set the distance, and read for example plays 158 (+11) with a 5-iron and aim 7 m right. It works out wind along and across the line, the density of the air from your barometer, temperature and humidity, and a flag above or below you.\nBehind the number is a real ball flight: drag and lift, fitted to TrackMan tour data and checked against the TrackMan wind table, with wind that grows with height. A headwind costs about twice what a tailwind gives, and a crosswind pushes the ball sideways, so the app tells you where to aim. The club is not simply the closest average: it is the one with the best chance to finish within 5 of the flag, using the spread of your own shots.\nWHAT IT DOES\n- Plays-like distance with wind, air density (pressure, temperature, humidity) and slope, split into wind, air and slope.\n- Club advice from your own carries with the chance of each club, plus where to aim in a crosswind.\n- Wind from Garmin Weather plus a compass aim at the flag, or your own wind as a clock direction (12 = in your face).\n- Mark a shot with GPS: the app takes out today's wind and air and learns the still-air carry of each club (median of your last 20 shots, a miss does not pull it).\n- Your bag today: every club at home and today, with the flag as a line.\n- Home conditions (elevation, temperature) for where your distances apply; metres or yards, km/h, mph or m/s.\n- Glance with your last result and how far the air carries now. 16 languages, everything stays on the watch.\nWHAT IT NEEDS\n- A watch with a compass; a barometer and Garmin Weather make it better (without them you enter the wind and it uses standard air).\n- Weather wind is a station value, not the gust between the trees. Under Rule 4.3 devices that measure wind are not allowed in a competition round: use Windage in practice rounds and casual golf.",
+  "nl": "Windage vertelt hoe ver een golfslag vandaag echt speelt en welke van je eigen clubs erbij past. Richt het horloge op de vlag, zet de afstand, en lees bijvoorbeeld speelt 158 (+11) met een ijzer 5 en mik 7 m rechts. Het rekent met de wind langs en dwars op de lijn, de dichtheid van de lucht uit je barometer, temperatuur en vocht, en een vlag hoger of lager dan jij.\nAchter het getal zit een echte balvlucht: weerstand en lift, gefit op TrackMan-tourdata en getoetst aan de TrackMan-windtabel, met wind die toeneemt met de hoogte. Tegenwind kost ongeveer twee keer zoveel als meewind oplevert, en zijwind duwt de bal opzij, dus de app zegt waar je op mikt. De club is niet simpelweg het dichtstbijzijnde gemiddelde: het is de club met de grootste kans om binnen 5 van de vlag te eindigen, met de spreiding van je eigen slagen.\nWAT HET DOET\n- Speelt-als-afstand met wind, luchtdichtheid (druk, temperatuur, vocht) en helling, uitgesplitst in wind, lucht en helling.\n- Clubadvies uit je eigen carry met de kans per club, plus waar je op mikt bij zijwind.\n- Wind uit Garmin Weather plus richten op de vlag met het kompas, of je eigen wind als klokrichting (12 = in je gezicht).\n- Een slag meten met GPS: de app haalt de wind en lucht van vandaag eruit en leert de windstille carry per club (mediaan van je laatste 20 slagen, een misser trekt niets scheef).\n- Je tas vandaag: elke club thuis en vandaag, met de vlag als lijn.\n- Thuisomstandigheden (hoogte, temperatuur) voor waar je afstanden gelden; meters of yards, km/h, mph of m/s.\n- Glance met je laatste uitkomst en hoe ver de lucht nu draagt. 16 talen, alles blijft op het horloge.\nWAT HET NODIG HEEFT\n- Een horloge met kompas; een barometer en Garmin Weather maken het beter (zonder vul je de wind zelf in en rekent het met standaardlucht).\n- Weerwind is een stationswaarde, niet de vlaag tussen de bomen. Volgens Regel 4.3 zijn apparaten die wind meten niet toegestaan in een wedstrijdronde: gebruik Windage in oefenrondes en vrije rondes.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "278",
+  "icon": "assets/icons/windage.png",
+  "shots": [],
+  "changed": 1796606096981,
+  "whatsnew": "",
+  "devices": 99,
+  "updates": 1
  }
 ]

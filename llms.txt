@@ -21,7 +21,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 **How is the price built up?** From the hours the brief needs: screens, features, devices and languages. You get one fixed price for the whole scope before anything is built, so the risk of overrun is mine, not yours.
 **Do you do NDAs and invoices?** Yes. GerrOS is a registered Dutch company; you get a proper invoice, VAT reverse-charged for EU businesses.
 
-## Apps (92, all run on the watch without a phone, account or subscription)
+## Apps (93, all run on the watch without a phone, account or subscription)
 
 - [Caffi](https://gerros.app/apps/caffi.html): Caffeine in your body, hour by hour. Health & habits, version 3.2.0, store: https://apps.garmin.com/apps/67e8316b-2d74-46fe-abda-86ba4e7a4188. Rating 4.8/5 from 9 reviews.
 - [Sobr](https://gerros.app/apps/sobr.html): Blood-alcohol estimate with the time you drop under your limit. Health & habits, version 3.6.1, store: https://apps.garmin.com/apps/b20b6df0-5943-48bb-be5e-73b3441253d7. Rating 5.0/5 from 10 reviews.
@@ -115,6 +115,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Kroonveld](https://gerros.app/apps/kroonveld.html): Daily queens logic puzzle. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/f656c417-a4f5-40e5-8ef7-25879d92c52e. Status: in review.
 - [Trackside](https://gerros.app/apps/trackside.html): Decathlon and heptathlon points calculator. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/8185f92c-b808-4758-954c-7edb2579df40. Status: in review.
 - [Holdfix](https://gerros.app/apps/holdfix.html): Holding pattern entry and leg timer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/7a90ce1e-8091-4426-9902-f8522debfd88. Status: in review.
+- [Windage](https://gerros.app/apps/windage.html): Golf plays-like distance and where to aim. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/5bab4ffd-96c7-4bfd-b5fb-a8c9953d3e51. Status: in review.
 
 ## Pages
 
