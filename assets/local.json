@@ -1079,6 +1079,37 @@
   "main": "1",
   "screens": 3
  },
+ "grazier": {
+  "circles": {
+   "1": [
+    352.7,
+    513.1,
+    241.3,
+    "GESCHAT"
+   ],
+   "2": [
+    1127.6,
+    511.1,
+    264.0,
+    "GESCHAT"
+   ],
+   "3": [
+    356.2,
+    501.0,
+    227.8,
+    "GESCHAT"
+   ],
+   "cover": [
+    248.8,
+    246.1,
+    129.9,
+    "GESCHAT"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "habitless": {
   "circles": {
    "1": [

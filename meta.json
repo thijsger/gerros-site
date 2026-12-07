@@ -2421,6 +2421,28 @@
           "See when the threshold is near"
         ]
       ]
+    },
+    "grazier": {
+      "title": "Grazier",
+      "tag": "Rotational grazing planner",
+      "cat": "tools",
+      "id": "bdaf3929-13f6-4377-96f2-66dfa9458258",
+      "pending": true,
+      "accent": "#C3E269",
+      "screens": [
+        [
+          "Time left in this paddock",
+          "And which paddock is next"
+        ],
+        [
+          "Grass wedge",
+          "Every paddock ranked by cover"
+        ],
+        [
+          "Where the wire goes today",
+          "Walk it with GPS to the spot"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2523,6 +2545,7 @@
     "trackside",
     "holdfix",
     "windage",
-    "skep"
+    "skep",
+    "grazier"
   ]
 }

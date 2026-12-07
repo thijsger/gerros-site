@@ -1172,7 +1172,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/quits.png",
   "shots": [
@@ -1180,10 +1180,10 @@
    "assets/shots/quits-2.jpg",
    "assets/shots/quits-3.jpg"
   ],
-  "changed": 1794172703000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796586150000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "b7454976-55f1-4069-96f2-787dc708ec99",
@@ -1241,7 +1241,7 @@
   "rating": 1.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "256",
   "icon": "assets/icons/nordlys.png",
   "shots": [
@@ -1249,10 +1249,10 @@
    "assets/shots/nordlys-2.jpg",
    "assets/shots/nordlys-3.jpg"
   ],
-  "changed": 1793973999000,
-  "whatsnew": "",
+  "changed": 1796586009000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 169,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "0a3fdd39-020a-4129-80ce-e442e7a19aef",
@@ -2028,7 +2028,7 @@
    "assets/shots/coldhang-3.jpg"
   ],
   "changed": 1793949675000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 170,
   "updates": 3
  },
@@ -2042,7 +2042,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/aerate.png",
   "shots": [
@@ -2050,10 +2050,10 @@
    "assets/shots/aerate-2.jpg",
    "assets/shots/aerate-3.jpg"
   ],
-  "changed": 1793944061000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796586264000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 170,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "6a804536-0b25-40a1-a0c9-06e2c661c851",
@@ -4138,7 +4138,7 @@
    "assets/shots/coil-3.jpg"
   ],
   "changed": 1793950287000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
   "updates": 8
  },
@@ -5364,7 +5364,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.7.0",
+  "version": "1.7.1",
   "category": "254",
   "icon": "assets/icons/isobar.png",
   "shots": [
@@ -5373,10 +5373,10 @@
    "assets/shots/isobar-3.jpg",
    "assets/shots/isobar-4.jpg"
   ],
-  "changed": 1796570201000,
-  "whatsnew": "Add an attack you forgot to log, and change or delete any logged attack: start, duration and intensity, from the menu or with a tap in History.",
+  "changed": 1796586660000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 178,
-  "updates": 15
+  "updates": 16
  },
  {
   "id": "c9641632-bf62-4fdb-8e28-e3a4c1c24bc5",
@@ -5487,7 +5487,7 @@
   "rating": 5.0,
   "reviews": 3,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "206",
   "icon": "assets/icons/reactr.png",
   "shots": [
@@ -5497,10 +5497,10 @@
    "assets/shots/reactr-4.jpg",
    "assets/shots/reactr-5.jpg"
   ],
-  "changed": 1795267903000,
-  "whatsnew": "Reactr 2.0 has a brand-new look: your best time and world ranking at a glance, a records page with trend chart per mode, a progress page and a clear menu.",
+  "changed": 1796585873000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list.",
   "devices": 104,
-  "updates": 14
+  "updates": 15
  },
  {
   "id": "4709a2ba-d48e-48b9-8cc0-ff741a5a85e2",
@@ -5851,6 +5851,25 @@
   "icon": "assets/icons/skep.png",
   "shots": [],
   "changed": 1796607184710,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
+  "id": "bdaf3929-13f6-4377-96f2-66dfa9458258",
+  "slug": "grazier",
+  "name": "Grazier - Rotational Grazing Planner",
+  "desc": "Grazier tells you how long the herd may stay in this paddock, where the wire goes today and which paddock is next. Walk the fence once with GPS to measure each paddock, enter the grass cover and your herd, and the watch shows for example 14 h left, Then P9 and Wire +38 m.\nThe numbers come from published grazing math: daily intake as a share of body weight (NCAT Grazier's Math), pasture allocation and break size (DairyNZ), the target pre-grazing cover from stocking rate, intake and rotation length, and rest days from your own measured grass growth. The grass wedge ranks every paddock by cover, from lush green to grazed straw, and the highest one goes next.\nWHAT IT DOES\n- Hours or days left in the paddock, counting down, with the grass that grows while the herd is in.\n- Strip grazing in 12 or 24 hour breaks: how far to move the wire, and a GPS walk that buzzes when you reach the spot.\n- Grass wedge with the target line, average cover and days of grass ahead.\n- Rotation: when each paddock is ready again, and how many paddocks you need.\n- Paddocks measured by walking the edge with GPS, or typed in; width along the wire by walking it.\n- Herd of beef cows, dairy cows, young cattle, ewes or goats, with count, weight and intake.\n- Grass growth learned from your own cover readings, or set by hand. Calibration table for a rising plate meter.\n- History of the last 60 grazings, all editable. Metric and imperial. Glance that counts down without opening the app.\nWHAT IT NEEDS\nA watch with GPS. Your own cover estimates or plate meter readings: the app is only as good as those numbers, so walk your paddocks and check with your own eyes. Everything stays on the watch.",
+  "nl": "Grazier zegt hoe lang de koppel nog op dit perceel mag staan, waar de draad vandaag heen moet en welk perceel daarna komt. Loop één keer met GPS langs de rand om elk perceel te meten, vul de grasbedekking en je koppel in, en het horloge toont bijvoorbeeld nog 14 u, Daarna P9 en Draad +38 m.\nDe getallen komen uit gepubliceerd beweidingsrekenwerk: opname als deel van het lichaamsgewicht (NCAT Grazier's Math), weide-indeling en strookgrootte (DairyNZ), de doelbedekking uit veebezetting, opname en rotatielengte, en rustdagen uit je eigen gemeten grasgroei. De graswig rangschikt elk perceel op bedekking, van weidegroen tot afgegraasd stro, en het hoogste is het volgende.\nWAT HET DOET\n- Uren of dagen die de koppel nog heeft, aftellend, met het gras dat groeit terwijl de koppel erin staat.\n- Stripgrazen in stroken van 12 of 24 uur: hoe ver de draad gaat, en uitlopen met GPS dat trilt op de plek.\n- Graswig met doellijn, gemiddelde bedekking en dagen voorraad.\n- Rotatie: wanneer elk perceel weer klaar is, en hoeveel percelen je nodig hebt.\n- Percelen meten door langs de rand te lopen met GPS, of invoeren; breedte langs de draad door hem af te lopen.\n- Koppel van vleeskoeien, melkkoeien, jongvee, ooien of geiten, met aantal, gewicht en opname.\n- Grasgroei geleerd uit je eigen metingen, of handmatig. Ijktabel voor een plaatmeter.\n- Historie van de laatste 60 beweidingen, alles te wijzigen. Metrisch en imperiaal. Glance die aftelt zonder de app te openen.\nWAT HET NODIG HEEFT\nEen horloge met GPS. Je eigen schattingen of plaatmeterwaarden: de app is zo goed als die getallen, dus loop je percelen en kijk zelf. Alles blijft op het horloge.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/grazier.png",
+  "shots": [],
+  "changed": 1796608445653,
   "whatsnew": "",
   "devices": 106,
   "updates": 1
