@@ -2443,6 +2443,28 @@
           "Walk it with GPS to the spot"
         ]
       ]
+    },
+    "jetline": {
+      "title": "Jetline",
+      "tag": "Carburetor jetting from air density",
+      "cat": "tools",
+      "id": "2c9c5294-7c43-4145-98e3-a6f4741e8d86",
+      "pending": true,
+      "accent": "#DFB456",
+      "screens": [
+        [
+          "Main jet for today's air",
+          "Same mixture as your best day"
+        ],
+        [
+          "Air density in the paddock",
+          "RAD and density altitude"
+        ],
+        [
+          "Compared with your best day",
+          "Jet, clip and air of that run"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2546,6 +2568,7 @@
     "holdfix",
     "windage",
     "skep",
-    "grazier"
+    "grazier",
+    "jetline"
   ]
 }

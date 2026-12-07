@@ -1743,7 +1743,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "247",
   "icon": "assets/icons/thirds.png",
   "shots": [
@@ -1751,10 +1751,10 @@
    "assets/shots/thirds-2.jpg",
    "assets/shots/thirds-3.jpg"
   ],
-  "changed": 1794175335000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796586828000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "bc9f7467-d2b9-47da-ae3c-8a9228c23eeb",
@@ -2019,7 +2019,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/coldhang.png",
   "shots": [
@@ -2027,10 +2027,10 @@
    "assets/shots/coldhang-2.jpg",
    "assets/shots/coldhang-3.jpg"
   ],
-  "changed": 1793949675000,
+  "changed": 1796586384000,
   "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 170,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "a4553834-4614-4415-9514-019ef5cc276f",
@@ -4129,7 +4129,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "210",
   "icon": "assets/icons/coil.png",
   "shots": [
@@ -4137,10 +4137,10 @@
    "assets/shots/coil-2.jpg",
    "assets/shots/coil-3.jpg"
   ],
-  "changed": 1793950287000,
+  "changed": 1796586514000,
   "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "303690e7-1f6e-4f1f-ad0b-841187866a1a",
@@ -5870,6 +5870,25 @@
   "icon": "assets/icons/grazier.png",
   "shots": [],
   "changed": 1796608445653,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
+  "id": "2c9c5294-7c43-4145-98e3-a6f4741e8d86",
+  "slug": "jetline",
+  "name": "Jetline - Carburetor Jetting Calculator",
+  "desc": "Jetline suggests which main jet and needle clip keep the mixture of your best day, from the air density in the paddock. Set your reference once: the jet and clip that ran best, with that day's air. From then on the watch compares today's air with that day and shows the jet size that keeps the same mixture, rounded to the sizes you own and to the richer side when in doubt.\nThe rule behind it is not a guess. Air density comes from pressure, temperature and humidity (Magnus vapour pressure), as RAD and density altitude. The jet scales with the density ratio to the power k: 0.34 for jets numbered by diameter, which matches all 25 cells of the Rotax 125 MAX jetting table within 2 jet numbers, and 0.68 for jets numbered by flow. With the hourly forecast the app also tells you when the day crosses a jet size, for example after 14:00 one size smaller.\nWHAT IT DOES\n- Main jet and needle clip for today from your own reference day, rounded to your jet step.\n- A brass jet with the size stamped in, on a thin density arc: your reference day as a tick, today as the red needle.\n- Air page: RAD, density altitude, temperature, humidity, pressure and where each value comes from.\n- Today: the jet per hour from the forecast as a line with dots, with the size boundaries, and when it changes.\n- Up to 6 engines, each with its own reference, jet numbering (diameter, flow or your own exponent), step and clip positions.\n- Best days log (up to 40): save today's setup, use any day as your reference, delete.\n- Manual air for your own weather station or air density gauge; track altitude when the watch has no barometer.\n- Glance with today's jet, worked out from the barometer without opening the app.\n- Units in C or F, hPa or inHg, metres or feet, in 16 languages.\nWHAT IT NEEDS\n- A reference: a day the engine ran well, with the jet, clip and air of that day. Without it the app asks for one first.\n- A barometer and Garmin Weather on the watch work best; without them enter the air yourself.\n- Advice only, no guarantee: check your spark plug and your engine maker's chart, and go one size richer when in doubt. Carburettors with main jets only.",
+  "nl": "Jetline stelt voor welke hoofdsproeier en naaldpositie de menging van je beste dag houden, uit de luchtdichtheid in de paddock. Je stelt één keer je referentie in: de sproeier en naald die het best liepen, met de lucht van die dag. Daarna vergelijkt het horloge de lucht van vandaag met die dag en toont het de maat die dezelfde menging houdt, afgerond op de maten die je hebt en bij twijfel naar rijk.\nDe regel erachter is geen gok. De luchtdichtheid komt uit druk, temperatuur en vocht (dampdruk volgens Magnus), als RAD en dichtheidshoogte. De sproeier schaalt met de dichtheidsverhouding tot de macht k: 0,34 voor sproeiers genummerd op diameter, wat alle 25 cellen van de Rotax 125 MAX-sproeiertabel binnen 2 sproeiernummers raakt, en 0,68 voor sproeiers genummerd op doorstroming. Met de uurverwachting zegt de app ook wanneer de dag een maatgrens passeert, bijvoorbeeld na 14:00 een maat kleiner.\nWAT HET DOET\n- Hoofdsproeier en naaldpositie voor vandaag vanaf je eigen referentiedag, afgerond op je stap.\n- Een messing sproeier met de maat erin geslagen, op een dunne dichtheidsboog: je referentiedag als tick, vandaag als de rode naald.\n- Luchtpagina: RAD, dichtheidshoogte, temperatuur, vocht, druk en waar elke waarde vandaan komt.\n- Vandaag: de sproeier per uur uit de verwachting als lijn met stippen, met de maatgrenzen, en wanneer hij verandert.\n- Tot 6 motoren, elk met eigen referentie, nummering (diameter, doorstroming of een eigen exponent), stap en naaldposities.\n- Logboek van beste dagen (tot 40): de afstelling van vandaag bewaren, elke dag als referentie gebruiken, verwijderen.\n- Handmatige lucht voor je eigen weerstation of luchtdichtheidsmeter; baanhoogte als het horloge geen barometer heeft.\n- Glance met de sproeier van vandaag, uitgerekend met de barometer zonder de app te openen.\n- Eenheden in C of F, hPa of inHg, meter of voet, in 16 talen.\nWAT HET NODIG HEEFT\n- Een referentie: een dag dat de motor goed liep, met de sproeier, naald en lucht van die dag. Zonder vraagt de app er eerst om.\n- Een barometer en Garmin Weather op het horloge werken het best; zonder voer je de lucht zelf in.\n- Alleen een advies, geen garantie: kijk naar je bougie en de tabel van je motorfabrikant, en ga bij twijfel een maat rijker. Alleen voor carburateurs met een hoofdsproeier.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/jetline.png",
+  "shots": [],
+  "changed": 1796609465005,
   "whatsnew": "",
   "devices": 106,
   "updates": 1
