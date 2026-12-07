@@ -8,7 +8,7 @@
   "type": "1",
   "rating": 5.0,
   "reviews": 1,
-  "downloads": 10,
+  "downloads": 100,
   "version": "1.0.0",
   "category": "172",
   "icon": "assets/icons/shiftwheel.png",
@@ -123,8 +123,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
-  "version": "1.0.0",
+  "downloads": 10,
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/cragday.png",
   "shots": [
@@ -132,10 +132,10 @@
    "assets/shots/cragday-2.jpg",
    "assets/shots/cragday-3.jpg"
   ],
-  "changed": 1796129872000,
-  "whatsnew": "",
+  "changed": 1796599505000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 152,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
@@ -146,7 +146,7 @@
   "type": "4",
   "rating": 0,
   "reviews": 0,
-  "downloads": 10,
+  "downloads": 100,
   "version": "1.0.0",
   "category": "183",
   "icon": "assets/icons/skipower.png",
@@ -193,7 +193,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/dancecard.png",
   "shots": [
@@ -201,10 +201,10 @@
    "assets/shots/dancecard-2.jpg",
    "assets/shots/dancecard-3.jpg"
   ],
-  "changed": 1796127781000,
-  "whatsnew": "",
+  "changed": 1796607746000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "f8a85fa9-fac7-454d-a33c-b0c0f3be0b86",
@@ -333,7 +333,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/delve.png",
   "shots": [
@@ -341,10 +341,10 @@
    "assets/shots/delve-2.jpg",
    "assets/shots/delve-3.jpg"
   ],
-  "changed": 1796124383000,
-  "whatsnew": "",
+  "changed": 1796607952000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "935fb30b-2ef8-4316-92b4-f1d34de58438",
@@ -980,7 +980,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/bender.png",
   "shots": [
@@ -988,10 +988,10 @@
    "assets/shots/bender-2.jpg",
    "assets/shots/bender-3.jpg"
   ],
-  "changed": 1795603573000,
-  "whatsnew": "",
+  "changed": 1796602853000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "432da6e6-76d4-42cd-815c-afbb00c81079",
@@ -1287,7 +1287,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/bagup.png",
   "shots": [
@@ -1295,10 +1295,10 @@
    "assets/shots/bagup-2.jpg",
    "assets/shots/bagup-3.jpg"
   ],
-  "changed": 1793945332000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605704000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 189,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "1aa2980d-4045-414d-a200-64587ad2801e",
@@ -1650,7 +1650,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/dicewise.png",
   "shots": [
@@ -1658,10 +1658,10 @@
    "assets/shots/dicewise-2.jpg",
    "assets/shots/dicewise-3.jpg"
   ],
-  "changed": 1793952508000,
+  "changed": 1796608046000,
   "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "b3a0b5d5-b0b0-448e-923d-c419a5ca263d",
@@ -1789,7 +1789,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "220",
   "icon": "assets/icons/brickwise.png",
   "shots": [
@@ -1797,10 +1797,10 @@
    "assets/shots/brickwise-2.jpg",
    "assets/shots/brickwise-3.jpg"
   ],
-  "changed": 1793947372000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796603290000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 188,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "9c8073f2-9b2b-4d7d-8493-980a0182bc0a",
@@ -2228,7 +2228,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "category": "213",
   "icon": "assets/icons/curetime.png",
   "shots": [
@@ -2238,10 +2238,10 @@
    "assets/shots/curetime-4.jpg",
    "assets/shots/curetime-5.jpg"
   ],
-  "changed": 1793948586000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796607630000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 140,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "1697aae3-8aa7-4a80-8a93-66d0e00869b2",
@@ -2253,7 +2253,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "216",
   "icon": "assets/icons/chainline.png",
   "shots": [
@@ -2263,10 +2263,10 @@
    "assets/shots/chainline-4.jpg",
    "assets/shots/chainline-5.jpg"
   ],
-  "changed": 1793946431000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796598760000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "e13ab4b1-5fdb-4994-88cb-d02b4f6f002e",
@@ -2278,7 +2278,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "212",
   "icon": "assets/icons/blueline.png",
   "shots": [
@@ -2288,10 +2288,10 @@
    "assets/shots/blueline-4.jpg",
    "assets/shots/blueline-5.jpg"
   ],
-  "changed": 1795345988000,
-  "whatsnew": "New look: bigger shift and bench clocks, redesigned pages and menus that work by touch, and your games and settings are kept.",
+  "changed": 1796603178000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "3505a472-7b3c-4db6-b511-a42f7b8a9692",
@@ -2478,7 +2478,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "216",
   "icon": "assets/icons/berm.png",
   "shots": [
@@ -2488,10 +2488,10 @@
    "assets/shots/berm-4.jpg",
    "assets/shots/berm-5.jpg"
   ],
-  "changed": 1793946616000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796602939000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 166,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "78236362-49af-4482-b721-3bdc2d3d394a",
@@ -2503,7 +2503,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/darkroom.png",
   "shots": [
@@ -2513,10 +2513,10 @@
    "assets/shots/darkroom-4.jpg",
    "assets/shots/darkroom-5.jpg"
   ],
-  "changed": 1793948985000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796607840000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "c026a053-19c4-4976-9f03-1bb8f1bae0d4",
@@ -2956,7 +2956,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "219",
   "icon": "assets/icons/agewise.png",
   "shots": [
@@ -2964,10 +2964,10 @@
    "assets/shots/agewise-2.jpg",
    "assets/shots/agewise-3.jpg"
   ],
-  "changed": 1793946871000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796604952000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "1362d0ac-78fb-4192-a1d4-e6f48a85b4cf",
@@ -3002,7 +3002,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "212",
   "icon": "assets/icons/codriver.png",
   "shots": [
@@ -3010,10 +3010,10 @@
    "assets/shots/codriver-2.jpg",
    "assets/shots/codriver-3.jpg"
   ],
-  "changed": 1793948004000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796599267000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "cb4f3814-039c-4fb7-ad01-98e20f74956e",
@@ -3048,7 +3048,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "205",
   "icon": "assets/icons/barkline.png",
   "shots": [
@@ -3056,10 +3056,10 @@
    "assets/shots/barkline-2.jpg",
    "assets/shots/barkline-3.jpg"
   ],
-  "changed": 1793945594000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605951000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "f5f61163-c766-43a5-89e8-410d71cf4aab",
@@ -3094,7 +3094,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "213",
   "icon": "assets/icons/axle.png",
   "shots": [
@@ -3102,10 +3102,10 @@
    "assets/shots/axle-2.jpg",
    "assets/shots/axle-3.jpg"
   ],
-  "changed": 1793943816000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796607399000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 189,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "3108f7d9-8050-4719-bdfa-1dcd5e6166fe",
@@ -3393,7 +3393,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "222",
   "icon": "assets/icons/aruki.png",
   "shots": [
@@ -3401,10 +3401,10 @@
    "assets/shots/aruki-2.jpg",
    "assets/shots/aruki-3.jpg"
   ],
-  "changed": 1793943593000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605582000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "c0f75d95-4a66-42b5-80a9-7a82589dd044",
@@ -3531,7 +3531,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "212",
   "icon": "assets/icons/cull.png",
   "shots": [
@@ -3539,10 +3539,10 @@
    "assets/shots/cull-2.jpg",
    "assets/shots/cull-3.jpg"
   ],
-  "changed": 1793950155000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796607530000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 186,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "7d5ab78f-706c-4b69-92af-e09e7c6e8846",
@@ -3807,7 +3807,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "212",
   "icon": "assets/icons/balk.png",
   "shots": [
@@ -3815,10 +3815,10 @@
    "assets/shots/balk-2.jpg",
    "assets/shots/balk-3.jpg"
   ],
-  "changed": 1793945451000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605825000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "302b820a-8d92-43da-a970-67e8a39ad759",
@@ -3876,7 +3876,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "219",
   "icon": "assets/icons/burnpoint.png",
   "shots": [
@@ -3884,10 +3884,10 @@
    "assets/shots/burnpoint-2.jpg",
    "assets/shots/burnpoint-3.jpg"
   ],
-  "changed": 1793946105000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796603377000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "0b2a7a49-a924-4583-8e5e-62668829d6dc",
@@ -4037,7 +4037,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "212",
   "icon": "assets/icons/canter.png",
   "shots": [
@@ -4045,10 +4045,10 @@
    "assets/shots/canter-2.jpg",
    "assets/shots/canter-3.jpg"
   ],
-  "changed": 1793948248000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796598510000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "32db9931-ba0c-4e4b-8b7b-9d5a11a2ba47",
@@ -4198,7 +4198,7 @@
   "rating": 3.5,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "219",
   "icon": "assets/icons/baseline.png",
   "shots": [
@@ -4206,10 +4206,10 @@
    "assets/shots/baseline-2.jpg",
    "assets/shots/baseline-3.jpg"
   ],
-  "changed": 1795383900000,
-  "whatsnew": "New look: a clearer day score, and every signal now says in plain words how it is doing or why it is still missing.",
+  "changed": 1796602565000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "0c2e5921-af6d-47e7-bf91-3a4899a2a752",
@@ -4221,7 +4221,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "212",
   "icon": "assets/icons/airtime.png",
   "shots": [
@@ -4229,10 +4229,10 @@
    "assets/shots/airtime-2.jpg",
    "assets/shots/airtime-3.jpg"
   ],
-  "changed": 1793947010000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605087000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 185,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "b3dc4fa0-011c-4988-97f1-8b4bcbe5b61d",
@@ -4359,7 +4359,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "213",
   "icon": "assets/icons/amp.png",
   "shots": [
@@ -4367,10 +4367,10 @@
    "assets/shots/amp-2.jpg",
    "assets/shots/amp-3.jpg"
   ],
-  "changed": 1793943337000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605326000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "e2268881-b058-40ed-bd72-024e12b4f49e",
@@ -4382,7 +4382,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "212",
   "icon": "assets/icons/chains.png",
   "shots": [
@@ -4390,10 +4390,10 @@
    "assets/shots/chains-2.jpg",
    "assets/shots/chains-3.jpg"
   ],
-  "changed": 1793947747000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796598893000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "012f9674-bb02-4adf-bc9d-74fdc4354805",
@@ -4428,7 +4428,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.3.1",
+  "version": "1.3.2",
   "category": "213",
   "icon": "assets/icons/beam.png",
   "shots": [
@@ -4436,10 +4436,10 @@
    "assets/shots/beam-2.jpg",
    "assets/shots/beam-3.jpg"
   ],
-  "changed": 1795291008000,
-  "whatsnew": "Fixed: the \"Limited to …\" message no longer covers the numbers, and long row labels on small screens stay readable.",
+  "changed": 1796602705000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 178,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "acb6e144-0df2-4a0a-9860-80536e1359d2",
@@ -4497,7 +4497,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "218",
   "icon": "assets/icons/altura.png",
   "shots": [
@@ -4505,10 +4505,10 @@
    "assets/shots/altura-2.jpg",
    "assets/shots/altura-3.jpg"
   ],
-  "changed": 1793947249000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796605203000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 158,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "1ce4573a-c932-43cb-97a6-554ffcc36740",
@@ -4543,7 +4543,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "category": "208",
   "icon": "assets/icons/bitewell.png",
   "shots": [
@@ -4551,10 +4551,10 @@
    "assets/shots/bitewell-2.jpg",
    "assets/shots/bitewell-3.jpg"
   ],
-  "changed": 1793946735000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796603056000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 175,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "b5ba81df-5b6d-4de8-b94f-3c26519b2730",
@@ -4729,7 +4729,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "254",
   "icon": "assets/icons/circada.png",
   "shots": [
@@ -4737,10 +4737,10 @@
    "assets/shots/circada-2.jpg",
    "assets/shots/circada-3.jpg"
   ],
-  "changed": 1793947876000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1796599143000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 167,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "c970f138-0014-4ef2-b479-8a1bfcb9bfbf",
@@ -5065,7 +5065,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "219",
   "icon": "assets/icons/adapt.png",
   "shots": [
@@ -5075,10 +5075,10 @@
    "assets/shots/adapt-4.jpg",
    "assets/shots/adapt-5.jpg"
   ],
-  "changed": 1795240648000,
-  "whatsnew": "Page dots now follow the screen edge and no longer overlap the ring or other content.",
+  "changed": 1796604817000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 178,
-  "updates": 14
+  "updates": 15
  },
  {
   "id": "cbbd7d39-09f9-4172-94c6-a981894fe065",
@@ -5361,7 +5361,7 @@
   "desc": "Isobar reads the barometer in your watch and turns it into a migraine risk score you can check for yourself.\n\nFalling barometric pressure is among the most frequently reported migraine triggers in the published literature. Isobar keeps its own 48-hour record of sea-level pressure, weighs how fast it is changing against your Body Battery and stress, and puts one number on your wrist — together with the figures behind it, so you can hold it up against the sky instead of trusting a score you cannot see into.\n\nEverything you log stays your own record. Isobar counts it and draws it — how many attack days this month, how intense your attacks usually are, how long they last, what time of day they tend to start — and leaves the reading of it to you and your doctor.\n\nWHAT IT DOES\n\n- Risk score from 0 to 100, with LOW, ELEVATED or HIGH, and the pressure change and body signals behind it\n- 48-hour pressure graph with your logged attacks marked underneath it, so you can see the shape of the day for yourself\n- Attack logging in one press: intensity, duration, medication\n- Attack Mode: deep red on a black screen with the elapsed time and your medication timer, for when a phone screen is unbearable\n- A count of your attack days and medication days this month, next to last month's\n- Insights: how intense your attacks usually are, how long they typically last, and which part of the day they tend to begin in\n- Optional alert when the risk steps up, silent during your sleep window\n- Glance with the current score, in English, Dutch, German, Spanish and French\n\nWHAT IT NEEDS\n\nA watch with a barometric altimeter. Body Battery and stress are used when your watch reports them, and quietly skipped when it does not. Nothing leaves the watch: no account, no server, no phone required.\n\nThis app is not intended to be used for the purposes of medical treatment and is intended for educational purposes only. Isobar is not a medical device. It does not diagnose, treat, cure or prevent any disease or condition, it does not identify the cause of your migraines, and it does not replace advice from your doctor.",
   "nl": "Isobar leest de barometer in je horloge uit en maakt daar een migrainerisico van dat je zelf kunt narekenen.\n\nDalende luchtdruk hoort tot de meest genoemde migrainetriggers in de literatuur. Isobar houdt zelf 48 uur zeeniveaudruk bij, weegt hoe snel die verandert tegen je Body Battery en stress, en zet er één getal van op je pols — met de cijfers eronder waar het vandaan komt, zodat je het tegen de lucht kunt houden in plaats van een score te moeten geloven waar je niet in kunt kijken.\n\nWat je logt blijft je eigen registratie. Isobar telt het en tekent het — hoeveel aanvalsdagen deze maand, hoe zwaar je aanvallen meestal zijn, hoe lang ze duren, op welk moment van de dag ze beginnen — en laat het lezen ervan aan jou en je arts.\n\nWAT HET DOET\n\n- Risicoscore van 0 tot 100, met LAAG, VERHOOGD of HOOG, en de drukverandering en lichaamssignalen die eronder liggen\n- Drukgrafiek van 48 uur met je gelogde aanvallen eronder gemarkeerd, zodat je de vorm van de dag zelf kunt zien\n- Aanval loggen met één druk op de knop: intensiteit, duur, medicatie\n- Attack Mode: dieprood op een zwart scherm met de verstreken tijd en je medicatietimer, voor als een telefoonscherm te fel is\n- Een telling van je aanvalsdagen en medicatiedagen deze maand, naast die van vorige maand\n- Inzichten: hoe zwaar je aanvallen meestal zijn, hoe lang ze doorgaans duren, en in welk deel van de dag ze beginnen\n- Optionele melding als het risico oploopt, stil tijdens je slaapvenster\n- Glance met de actuele score, in het Nederlands, Engels, Duits, Spaans en Frans\n\nWAT HET NODIG HEEFT\n\nEen horloge met barometrische hoogtemeter. Body Battery en stress worden gebruikt als je horloge ze levert, en anders stilletjes overgeslagen. Er gaat niets van je horloge af: geen account, geen server, geen telefoon nodig.\n\nDeze app is niet bedoeld voor medische behandeling en is uitsluitend bedoeld voor educatieve doeleinden. Isobar is geen medisch hulpmiddel. De app stelt geen diagnose, behandelt, geneest of voorkomt geen enkele aandoening, wijst geen oorzaak van je migraine aan, en vervangt het advies van je arts niet.",
   "type": "2",
-  "rating": 4.8,
+  "rating": 5.0,
   "reviews": 4,
   "downloads": 100,
   "version": "1.7.1",
@@ -5536,7 +5536,7 @@
   "rating": 4.4,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "category": "219",
   "icon": "assets/icons/breathgym.png",
   "shots": [
@@ -5546,10 +5546,10 @@
    "assets/shots/breathgym-4.jpg",
    "assets/shots/breathgym-5.jpg"
   ],
-  "changed": 1795171263000,
-  "whatsnew": "Times now follow your watch's 12/24-hour setting.",
+  "changed": 1796605461000,
+  "whatsnew": "New app icon that is easier to recognise in the app list.",
   "devices": 178,
-  "updates": 16
+  "updates": 17
  },
  {
   "id": "0d5c42f2-903c-4428-98c6-f7ffaf674555",
@@ -5610,7 +5610,7 @@
   "rating": 4.5,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.4.1",
+  "version": "1.4.2",
   "category": "213",
   "icon": "assets/icons/cardvault.png",
   "shots": [
@@ -5620,10 +5620,10 @@
    "assets/shots/cardvault-4.jpg",
    "assets/shots/cardvault-5.jpg"
   ],
-  "changed": 1795384822000,
-  "whatsnew": "The code screen stays on and bright again while it is open, also when you turn your wrist towards a scanner.",
+  "changed": 1796598637000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 64,
-  "updates": 14
+  "updates": 15
  },
  {
   "id": "2f0cb757-209f-4c24-bf73-c5ec56863d70",
@@ -5754,7 +5754,7 @@
   "rating": 4.8,
   "reviews": 9,
   "downloads": 100,
-  "version": "3.2.0",
+  "version": "3.2.1",
   "category": "219",
   "icon": "assets/icons/caffi.png",
   "shots": [
@@ -5764,10 +5764,10 @@
    "assets/shots/caffi-4.jpg",
    "assets/shots/caffi-5.jpg"
   ],
-  "changed": 1795951504000,
-  "whatsnew": "New drinks in the list: Java Monster and Java Monster 300, more Dunkin' drinks (cold brew, americano, iced macchiato, frozen coffee, corrected iced coffee) and Tim Hortons (Original Blend, Iced Capp, latte, americano, cold brew).",
+  "changed": 1796603538000,
+  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list.",
   "devices": 178,
-  "updates": 30
+  "updates": 31
  },
  {
   "id": "173e9d71-48e0-4ded-8515-27c3011032da",
