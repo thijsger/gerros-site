@@ -2483,8 +2483,8 @@
         ]
       ]
     },
-    "tryline": {
-      "title": "Tryline",
+    "refrugby": {
+      "title": "RefRugby",
       "tag": "Match clock for rugby union referees",
       "cat": "sport",
       "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
@@ -2619,6 +2619,6 @@
     "jetline",
     "blokwerk",
     "umpwise",
-    "tryline"
+    "refrugby"
   ]
 }
