@@ -2722,6 +2722,156 @@
           "IIHF, NIJB seniors and youth, USA Hockey"
         ]
       ]
+    },
+    "refflag": {
+      "title": "RefFlag",
+      "tag": "Game clock for flag football referees",
+      "cat": "sport",
+      "id": "25da9963-ba4e-49ad-8254-9f2ed4cd2368",
+      "pending": true,
+      "accent": "#6BF2C3",
+      "screens": [
+        [
+          "Flag football game clock",
+          "Score, down and time-outs in one view"
+        ],
+        [
+          "Play clock",
+          "Big countdown before every snap"
+        ],
+        [
+          "Pass clock",
+          "Seconds left to throw after the snap"
+        ],
+        [
+          "Two-minute warning",
+          "Clock stops on dead balls"
+        ],
+        [
+          "IFAF and NFL FLAG rules",
+          "Pick the competition, the clock follows"
+        ]
+      ]
+    },
+    "refgaelic": {
+      "title": "RefGaelic",
+      "tag": "Match clock for Gaelic football and hurling referees",
+      "cat": "sport",
+      "id": "e64361b4-4ac2-41a5-9ee4-a04bb7853e6d",
+      "pending": true,
+      "accent": "#F38436",
+      "screens": [
+        [
+          "Gaelic games match clock",
+          "Goals and points for both teams"
+        ],
+        [
+          "Black card sin bin",
+          "Ten-minute timer for each player"
+        ],
+        [
+          "Added time",
+          "The extra minutes count down on the ring"
+        ],
+        [
+          "Yellow and black cards",
+          "Pick the card, the timer starts"
+        ],
+        [
+          "Football and hurling",
+          "Inter-county, club and minor presets"
+        ]
+      ]
+    },
+    "reflacrosse": {
+      "title": "RefLacrosse",
+      "tag": "Game clock for lacrosse referees",
+      "cat": "sport",
+      "id": "661423d7-c91e-4ae9-bb34-f1559a394ddc",
+      "pending": true,
+      "accent": "#F58C7A",
+      "screens": [
+        [
+          "Lacrosse game clock",
+          "Quarter, score, shot clock and time-outs"
+        ],
+        [
+          "Penalty timers",
+          "Every player in the box at a glance"
+        ],
+        [
+          "Releasable penalties",
+          "See when a player may return"
+        ],
+        [
+          "Technical and personal fouls",
+          "Start the right penalty in one tap"
+        ],
+        [
+          "World Lacrosse presets",
+          "Men, women and Sixes built in"
+        ]
+      ]
+    },
+    "refwaterpolo": {
+      "title": "RefWaterpolo",
+      "tag": "Match clock for water polo referees",
+      "cat": "sport",
+      "id": "e1dc23d2-16e8-4755-b0fc-89769b6b3b85",
+      "pending": true,
+      "accent": "#21D4F3",
+      "screens": [
+        [
+          "Water polo match clock",
+          "Period, score, shot clock and exclusions"
+        ],
+        [
+          "Exclusion timers",
+          "Know when a player may return"
+        ],
+        [
+          "Three personal fouls",
+          "Player out, substitute may enter"
+        ],
+        [
+          "Time-outs",
+          "Countdown with time-outs left"
+        ],
+        [
+          "World Aquatics and KNZB",
+          "Pick the competition, the rules follow"
+        ]
+      ]
+    },
+    "refnetball": {
+      "title": "RefNetball",
+      "tag": "Match clock for netball umpires",
+      "cat": "sport",
+      "id": "00fc1197-cd2d-4b35-895e-31e72f33c50f",
+      "pending": true,
+      "accent": "#E666E7",
+      "screens": [
+        [
+          "Netball match clock",
+          "Quarter, score and centre pass"
+        ],
+        [
+          "Suspensions by position",
+          "Two-minute timer in the strip"
+        ],
+        [
+          "Injury stoppage",
+          "Countdown while the match clock stands still"
+        ],
+        [
+          "Power play",
+          "Fast5 and Super Netball scoring built in"
+        ],
+        [
+          "World Netball presets",
+          "Super Netball, Fast5 and junior rules"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2836,6 +2986,11 @@
     "refleague",
     "refvolley",
     "refbasket",
-    "reficehockey"
+    "reficehockey",
+    "refflag",
+    "refgaelic",
+    "reflacrosse",
+    "refwaterpolo",
+    "refnetball"
   ]
 }
