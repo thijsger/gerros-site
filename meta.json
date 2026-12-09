@@ -2542,6 +2542,96 @@
           "IHF, youth and beach handball"
         ]
       ]
+    },
+    "refkorfball": {
+      "title": "RefKorfball",
+      "tag": "Match clock for korfball referees",
+      "cat": "sport",
+      "id": "c69710e1-6cbf-4a7e-801d-c9024bd8dc9e",
+      "pending": true,
+      "accent": "#A65EF4",
+      "screens": [
+        [
+          "Korfball match clock",
+          "Half, time, score and zone change in one view"
+        ],
+        [
+          "Zone change",
+          "A buzz and a notice after every two goals"
+        ],
+        [
+          "25-second shot clock",
+          "Stops with the match clock, reset with one tap"
+        ],
+        [
+          "Technical time-out",
+          "One minute halfway each half, as IKF plays it"
+        ],
+        [
+          "Yellow card timers",
+          "Four minutes of playing time on the bench"
+        ]
+      ]
+    },
+    "reffutsal": {
+      "title": "RefFutsal",
+      "tag": "Match clock for futsal referees",
+      "cat": "sport",
+      "id": "7e3b1568-653b-45b8-a988-d6278f5963a4",
+      "pending": true,
+      "accent": "#9BEE12",
+      "screens": [
+        [
+          "Futsal match clock",
+          "Half, time, score and fouls in one view"
+        ],
+        [
+          "Accumulated fouls",
+          "A warning at five, the 10 m kick from six"
+        ],
+        [
+          "Team short after a red card",
+          "Two minutes, back in early after a goal"
+        ],
+        [
+          "Team time-out",
+          "One minute, one per half"
+        ],
+        [
+          "Competition presets",
+          "FIFA, KNVB and youth futsal"
+        ]
+      ]
+    },
+    "refleague": {
+      "title": "RefLeague",
+      "tag": "Match clock for rugby league referees",
+      "cat": "sport",
+      "id": "f31acf96-4491-44e2-b2c4-72c561a3a114",
+      "pending": true,
+      "accent": "#F22D90",
+      "screens": [
+        [
+          "Rugby league match clock",
+          "Half, time, score and sin bins in one view"
+        ],
+        [
+          "Tackle count",
+          "Last tackle, six again and handover"
+        ],
+        [
+          "Sin bins and send-offs",
+          "Every card per player, with the time left"
+        ],
+        [
+          "Captain's challenge",
+          "Successful or unsuccessful in one tap"
+        ],
+        [
+          "Competition presets",
+          "NRL, Super League, international and youth"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2650,6 +2740,9 @@
     "blokwerk",
     "refhockey",
     "refrugby",
-    "refhandball"
+    "refhandball",
+    "refkorfball",
+    "reffutsal",
+    "refleague"
   ]
 }
