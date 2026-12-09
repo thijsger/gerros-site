@@ -2512,6 +2512,36 @@
           "FIH, KNHB, England Hockey, DHB, indoor and Hockey5s"
         ]
       ]
+    },
+    "refhandball": {
+      "title": "RefHandball",
+      "tag": "Match clock for handball referees",
+      "cat": "sport",
+      "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
+      "pending": true,
+      "accent": "#22D3C5",
+      "screens": [
+        [
+          "Handball match clock",
+          "Half, time, score and suspensions in one view"
+        ],
+        [
+          "2-minute suspensions",
+          "Per player, several at once"
+        ],
+        [
+          "Team time-out",
+          "One minute, with the limits checked"
+        ],
+        [
+          "7 m shoot-out",
+          "After extra time, with sudden death"
+        ],
+        [
+          "Competition presets",
+          "IHF, youth and beach handball"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2619,6 +2649,7 @@
     "jetline",
     "blokwerk",
     "refhockey",
-    "refrugby"
+    "refrugby",
+    "refhandball"
   ]
 }

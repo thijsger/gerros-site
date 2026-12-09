@@ -6003,5 +6003,30 @@
   "whatsnew": "",
   "devices": 160,
   "updates": 1
+ },
+ {
+  "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
+  "slug": "refhandball",
+  "name": "RefHandball - Handball Referee Timer",
+  "desc": "RefHandball is a match clock built for handball referees. Pick your competition (IHF 16+, youth 12-16 or 8-12, HandbalNL D, E or F youth, or beach handball) and every time is right: halves, half-time, team time-outs and the 2-minute suspensions. The clock never ends a half by itself: it counts on past 0:00 so the last free throw or 7 m throw can be taken, and you end the half when you blow.\n\nEverything works with the buttons, with sweaty hands, and just as well on touch-only watches. START runs and stops the clock; one tap or BACK opens the actions: goal, penalty, team time-out and 7 m throw per team, undo. Ending a half or the match always asks first. The match runs on the wall clock, so a restart or a covered screen never loses a second, and it is recorded as an activity with the score, time-outs and penalties in Garmin Connect.\n\nWHAT IT DOES\n- Presets: IHF 2x30 (half-time 10), youth 12-16 (2x25), youth 8-12 (2x20), HandbalNL D youth with the 1-minute time-out halfway each half, E youth, F youth (2x15), beach handball (2 sets of 10, golden goal), custom\n- 2-minute suspensions per team and shirt number, several at once, that only run while the clock runs, carry over half-time and buzz when the player may return\n- The third suspension of a player asks for the red card; red and blue leave the team 2 minutes short with its own timer\n- Team time-out of 1 minute with a buzz at 50 s; the app checks the limits (3 per match, 2 per half, 1 in the last 5 minutes, none in extra time) and warns before you grant one too many\n- Yellow cards with a warning at a second one for a player or a fourth for the team\n- Extra time 2x5 with the 5 and 1 minute breaks, then a 7 m shoot-out with sudden death\n- Beach: sets scored separately, golden goal after the set time, 2-point goals, result in sets\n- Match report with timeline and score per half, history of 30 matches; buzz at the last minute and the last 30 seconds\n- Everything adjustable on the watch and in Garmin Connect; 16 languages: English, Dutch, German, French, Spanish, Polish, Italian, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Traditional Chinese\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off by default, for indoor halls)",
+  "nl": "RefHandball is een wedstrijdklok voor handbalscheidsrechters. Kies je competitie (senioren en A-jeugd, B/C-jeugd en midweek, jeugd 8-12, D-, E- of F-jeugd, of beachhandbal) en alle tijden kloppen: helften, rust, team-time-outs en de tijdstraffen van 2 minuten. De klok sluit een helft nooit zelf af: hij telt door na 0:00 zodat de laatste vrije worp of 7-meterworp genomen kan worden, en jij sluit af als je fluit.\n\nAlles werkt met de knoppen, ook met bezwete handen, en net zo goed op horloges met alleen touch. START laat de klok lopen en stopt hem; één tik of BACK opent de acties: doelpunt, straf, team-time-out en 7-meterworp per team, ongedaan maken. Een helft of de wedstrijd afsluiten vraagt altijd eerst. De wedstrijd loopt op de echte klok, dus een herstart of een afgedekt scherm kost geen seconde, en hij wordt opgeslagen als activiteit met stand, time-outs en straffen in Garmin Connect.\n\nWAT HET DOET\n- Presets: IHF 2x30 (rust 10), B/C-jeugd en midweek (2x25), jeugd 8-12 (2x20), HandbalNL D-jeugd met de time-out van 1 minuut halverwege elke helft, E-jeugd, F-jeugd (2x15), beachhandbal (2 sets van 10, golden goal), eigen\n- Tijdstraffen van 2 minuten per team en rugnummer, meerdere tegelijk: lopen alleen als de klok loopt, gaan door de rust heen en trillen als de speler erin mag\n- De derde tijdstraf van een speler vraagt om rood; bij rood en blauw speelt het team 2 minuten met een minder, met een eigen timer\n- Team-time-out van 1 minuut met trillen na 50 s; de app bewaakt de regels (3 per wedstrijd, 2 per helft, 1 in de laatste 5 minuten, geen in de verlenging) en waarschuwt voordat je er een te veel geeft\n- Gele kaarten met een waarschuwing bij een tweede voor een speler of een vierde voor het team\n- Verlenging 2x5 met de pauzes van 5 en 1 minuut, daarna een 7-meterserie met sudden death\n- Beach: sets apart geteld, golden goal na de settijd, doelpunten van 2 punten, uitslag in sets\n- Wedstrijdrapport met tijdlijn en stand per helft, geschiedenis van 30 wedstrijden; trillen bij de laatste minuut en de laatste 30 seconden\n- Alles in te stellen op het horloge en in Garmin Connect; 16 talen, waaronder Nederlands, Engels, Duits, Frans en Spaans\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (standaard uit, voor in de zaal)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/refhandball.png",
+  "shots": [
+   "assets/shots/refhandball-1.jpg",
+   "assets/shots/refhandball-2.jpg",
+   "assets/shots/refhandball-3.jpg",
+   "assets/shots/refhandball-4.jpg",
+   "assets/shots/refhandball-5.jpg"
+  ],
+  "changed": 1796831279016,
+  "whatsnew": "",
+  "devices": 160,
+  "updates": 1
  }
 ]
