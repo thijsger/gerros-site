@@ -2453,36 +2453,6 @@
         ]
       ]
     },
-    "umpwise": {
-      "title": "Umpwise",
-      "tag": "Match clock for field hockey umpires",
-      "cat": "sport",
-      "id": "765241c5-abf4-4a9f-b6e2-ee4645c3292f",
-      "pending": true,
-      "accent": "#14AFF2",
-      "screens": [
-        [
-          "Field hockey match clock",
-          "Quarter, time and score in one view"
-        ],
-        [
-          "Penalty corner countdown",
-          "40 seconds with buzzes at 20, 10 and 5"
-        ],
-        [
-          "Card timers per player",
-          "Green, yellow and red cards by shirt number"
-        ],
-        [
-          "Shoot-out timer",
-          "8 seconds per attempt, score per team"
-        ],
-        [
-          "Presets for every competition",
-          "FIH, KNHB, England Hockey, DHB, indoor and Hockey5s"
-        ]
-      ]
-    },
     "refrugby": {
       "title": "RefRugby",
       "tag": "Match clock for rugby union referees",
@@ -2510,6 +2480,36 @@
         [
           "Competition presets",
           "15s, 7s, 10s and youth rugby"
+        ]
+      ]
+    },
+    "refhockey": {
+      "title": "RefHockey",
+      "tag": "Match clock for field hockey umpires",
+      "cat": "sport",
+      "id": "765241c5-abf4-4a9f-b6e2-ee4645c3292f",
+      "pending": true,
+      "accent": "#14AFF2",
+      "screens": [
+        [
+          "Field hockey match clock",
+          "Quarter, time and score in one view"
+        ],
+        [
+          "Penalty corner countdown",
+          "40 seconds with buzzes at 20, 10 and 5"
+        ],
+        [
+          "Card timers per player",
+          "Green, yellow and red cards by shirt number"
+        ],
+        [
+          "Shoot-out timer",
+          "8 seconds per attempt, score per team"
+        ],
+        [
+          "Presets for every competition",
+          "FIH, KNHB, England Hockey, DHB, indoor and Hockey5s"
         ]
       ]
     }
@@ -2618,7 +2618,7 @@
     "grazier",
     "jetline",
     "blokwerk",
-    "umpwise",
+    "refhockey",
     "refrugby"
   ]
 }

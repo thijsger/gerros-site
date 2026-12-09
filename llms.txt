@@ -120,7 +120,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Grazier](https://gerros.app/apps/grazier.html): Rotational grazing planner. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/bdaf3929-13f6-4377-96f2-66dfa9458258. Status: in review.
 - [Jetline](https://gerros.app/apps/jetline.html): Carburetor jetting from air density. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/2c9c5294-7c43-4145-98e3-a6f4741e8d86. Status: in review.
 - [Blokwerk](https://gerros.app/apps/blokwerk.html): Block puzzle with an adviser. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/31ad2dc5-83ea-4c32-8310-9c6b30970e7a. Status: in review.
-- [Umpwise](https://gerros.app/apps/umpwise.html): Match clock for field hockey umpires. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/765241c5-abf4-4a9f-b6e2-ee4645c3292f. Status: in review.
+- [RefHockey](https://gerros.app/apps/refhockey.html): Match clock for field hockey umpires. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/765241c5-abf4-4a9f-b6e2-ee4645c3292f. Status: in review.
 - [RefRugby](https://gerros.app/apps/refrugby.html): Match clock for rugby union referees. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/7cf10205-20ff-4e5b-bee8-8b197fb96712. Status: in review.
 
 ## Pages
