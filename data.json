@@ -5964,7 +5964,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refhockey.png",
   "shots": [
@@ -5975,9 +5975,9 @@
    "assets/shots/refhockey-5.jpg"
   ],
   "changed": 1796820600000,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
@@ -5989,7 +5989,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/refrugby.png",
   "shots": [
@@ -6000,9 +6000,9 @@
    "assets/shots/refrugby-5.jpg"
   ],
   "changed": 1796828091542,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
@@ -6014,7 +6014,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refhandball.png",
   "shots": [
@@ -6025,9 +6025,9 @@
    "assets/shots/refhandball-5.jpg"
   ],
   "changed": 1796831279016,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "c69710e1-6cbf-4a7e-801d-c9024bd8dc9e",
@@ -6039,7 +6039,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refkorfball.png",
   "shots": [
@@ -6050,9 +6050,9 @@
    "assets/shots/refkorfball-5.jpg"
   ],
   "changed": 1796835128825,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "7e3b1568-653b-45b8-a988-d6278f5963a4",
@@ -6064,7 +6064,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/reffutsal.png",
   "shots": [
@@ -6075,9 +6075,9 @@
    "assets/shots/reffutsal-5.jpg"
   ],
   "changed": 1796835128834,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "f31acf96-4491-44e2-b2c4-72c561a3a114",
@@ -6089,7 +6089,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refleague.png",
   "shots": [
@@ -6100,9 +6100,9 @@
    "assets/shots/refleague-5.jpg"
   ],
   "changed": 1796835128843,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
@@ -6114,7 +6114,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refvolley.png",
   "shots": [
@@ -6125,9 +6125,9 @@
    "assets/shots/refvolley-5.jpg"
   ],
   "changed": 1796840000000,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "727d868e-a2c9-4143-8d51-d415471af45c",
@@ -6139,7 +6139,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refbasket.png",
   "shots": [
@@ -6150,9 +6150,9 @@
    "assets/shots/refbasket-5.jpg"
   ],
   "changed": 1796840000000,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
@@ -6164,7 +6164,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/reficehockey.png",
   "shots": [
@@ -6175,8 +6175,8 @@
    "assets/shots/reficehockey-5.jpg"
   ],
   "changed": 1796840000000,
-  "whatsnew": "",
+  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  }
 ]
