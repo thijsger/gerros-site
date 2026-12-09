@@ -5978,5 +5978,30 @@
   "whatsnew": "",
   "devices": 160,
   "updates": 1
+ },
+ {
+  "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
+  "slug": "tryline",
+  "name": "Tryline - Rugby Referee Timer",
+  "desc": "Tryline is a match clock built for rugby union referees, because under Law 5 the referee keeps the time. Pick your competition (World Rugby 15s, 15s elite with the 20-minute red card, 7s, 7s final, 10s, RFU U16-U18, Rugby NL Colts, Juniors or Cubs) and every time is right: halves, half-time, sin bin length and the kick clocks. The clock never ends a half by itself: it counts on past 40:00 until the ball is dead and you end the half.\n\nEverything works with the buttons, in rain and with gloves, and just as well on touch-only watches. START is time off and time on; one tap or BACK opens the actions: try, conversion, penalty goal, drop goal, penalty try, card and HIA per team, time off with a reason, undo. The match runs on the wall clock, so a restart or a covered screen never loses a second, and it records as a rugby activity over both halves.\n\nWHAT IT DOES\n- Presets: World Rugby 15s (2x40, half-time 15), 15s elite with 20-minute red, 7s (2x7, sin bin 2 min), 7s final (2x10), 10s (2x10), RFU U16-U18 (2x35, sin bin 7 min), Rugby NL Colts (2x35), Juniors (2x30), Cubs (2x25), custom\n- Sin bin timers per team and shirt number that only run in playing time, freeze at time off and at half-time, buzz one minute before the end and when the player can come on\n- 20-minute red card: a separate timer until the replacement can come on; a yellow can be upgraded after review\n- Second yellow for the same player becomes a red card (or a 20-minute red where that rule is on)\n- Conversion clock starts at the try (60 s, 7s and 10s 30 s), penalty kick clock, scrum and line-out clock (30 s)\n- Time off with a reason: injury (1 min countdown), TMO, scrum reset, card, water break (2 min countdown), other\n- HIA timer of 12 minutes on real time\n- Score with try 5, conversion 2, penalty goal 3, drop goal 3, penalty try 7, all adjustable; undo knows the points\n- Extra time: 2x10 then sudden death, or 7s sudden death periods of 5 min; kicking contest\n- Match report with timeline, score per half, tries, cards and total time off; history of 30 matches\n- Everything adjustable on the watch and in Garmin Connect; vibration strength up to extra long\n- 16 languages: English, Dutch, German, French, Spanish, Polish, Italian, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Traditional Chinese\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off by default)",
+  "nl": "Tryline is een wedstrijdklok voor rugby union-scheidsrechters, want volgens Law 5 houdt de scheidsrechter de tijd. Kies je competitie (World Rugby 15s, 15s elite met 20-minuten-rood, 7s, 7s finale, 10s, RFU O16-O18, Rugby NL Colts, Junioren of Cubs) en elke tijd klopt: helften, rust, de duur van de sin bin en de trapklokken. De klok sluit nooit zelf een helft af: hij telt door na 40:00 tot de bal dood is en jij de helft afsluit.\n\nAlles werkt met de knoppen, ook in de regen en met handschoenen, en net zo goed op horloges met alleen aanraking. START is time off en time on; één tik of BACK opent de acties: try, conversie, strafschop, dropgoal, strafpoging, kaart en HIA per team, time off met een reden, ongedaan maken. De wedstrijd loopt op de wandklok, dus een herstart of een afgedekt scherm kost nooit een seconde, en hij wordt opgeslagen als rugbyactiviteit over beide helften.\n\nWAT HET DOET\n- Presets: World Rugby 15s (2x40, rust 15), 15s elite met 20-minuten-rood, 7s (2x7, sin bin 2 min), 7s finale (2x10), 10s (2x10), RFU O16-O18 (2x35, sin bin 7 min), Rugby NL Colts (2x35), Junioren (2x30), Cubs (2x25), eigen\n- Sin-bin-timers per team en rugnummer die alleen in speeltijd lopen, stilstaan bij time off en in de rust, en trillen een minuut voor het einde en als de speler erin mag\n- 20-minuten-rood: een aparte timer tot de vervanger erin mag; een gele kaart kan na review worden opgewaardeerd\n- Tweede gele kaart voor dezelfde speler wordt rood (of 20-minuten-rood waar die regel geldt)\n- Conversieklok start bij de try (60 s, 7s en 10s 30 s), strafschopklok, scrum- en line-outklok (30 s)\n- Time off met reden: blessure (1 min aftellen), TMO, scrum opnieuw, kaart, waterpauze (2 min aftellen), anders\n- HIA-timer van 12 minuten echte tijd\n- Score met try 5, conversie 2, strafschop 3, dropgoal 3, strafpoging 7, alles instelbaar; ongedaan maken kent de punten\n- Verlenging: 2x10 en dan sudden death, of 7s sudden-death-periodes van 5 min; doeltrapserie\n- Wedstrijdrapport met tijdlijn, stand per helft, tries, kaarten en totale time off; geschiedenis van 30 wedstrijden\n- Alles instelbaar op het horloge en in Garmin Connect; trilsterkte tot extra lang\n- 16 talen, waaronder Nederlands, Engels, Duits, Frans en Spaans\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (standaard uit)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/tryline.png",
+  "shots": [
+   "assets/shots/tryline-1.jpg",
+   "assets/shots/tryline-2.jpg",
+   "assets/shots/tryline-3.jpg",
+   "assets/shots/tryline-4.jpg",
+   "assets/shots/tryline-5.jpg"
+  ],
+  "changed": 1796828091542,
+  "whatsnew": "",
+  "devices": 160,
+  "updates": 1
  }
 ]

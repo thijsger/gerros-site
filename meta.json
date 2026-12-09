@@ -2482,6 +2482,36 @@
           "FIH, KNHB, England Hockey, DHB, indoor and Hockey5s"
         ]
       ]
+    },
+    "tryline": {
+      "title": "Tryline",
+      "tag": "Match clock for rugby union referees",
+      "cat": "sport",
+      "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
+      "pending": true,
+      "accent": "#20E48A",
+      "screens": [
+        [
+          "Rugby match clock",
+          "Half, time, score and sin bins in one view"
+        ],
+        [
+          "Sin bin timers",
+          "Per player, frozen while time is off"
+        ],
+        [
+          "Conversion clock",
+          "Starts at the try, the match clock keeps running"
+        ],
+        [
+          "Time off with a reason",
+          "Injury, TMO, scrum reset or water break"
+        ],
+        [
+          "Competition presets",
+          "15s, 7s, 10s and youth rugby"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2588,6 +2618,7 @@
     "grazier",
     "jetline",
     "blokwerk",
-    "umpwise"
+    "umpwise",
+    "tryline"
   ]
 }
