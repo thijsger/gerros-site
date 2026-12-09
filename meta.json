@@ -2632,6 +2632,96 @@
           "NRL, Super League, international and youth"
         ]
       ]
+    },
+    "refvolley": {
+      "title": "RefVolley",
+      "tag": "Scorer for volleyball referees",
+      "cat": "sport",
+      "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
+      "pending": true,
+      "accent": "#7989F0",
+      "screens": [
+        [
+          "Volleyball scorer",
+          "Sets, points and who serves"
+        ],
+        [
+          "Change of courts",
+          "Buzzes at every switch, beach and deciding set"
+        ],
+        [
+          "Technical time-out",
+          "Counted down at 21 points on the beach"
+        ],
+        [
+          "Sanction scale",
+          "Suggests the next step for a repeat offence"
+        ],
+        [
+          "Competition presets",
+          "FIVB indoor and beach, Nevobo, VNL and youth"
+        ]
+      ]
+    },
+    "refbasket": {
+      "title": "RefBasket",
+      "tag": "Game clock for basketball referees",
+      "cat": "sport",
+      "id": "727d868e-a2c9-4143-8d51-d415471af45c",
+      "pending": true,
+      "accent": "#EF621A",
+      "screens": [
+        [
+          "Basketball game clock",
+          "Clock, score and shot clock in one view"
+        ],
+        [
+          "Team fouls and bonus",
+          "Free throws called from the fifth team foul"
+        ],
+        [
+          "Player out at five fouls",
+          "Personal fouls counted per shirt number"
+        ],
+        [
+          "Time-outs",
+          "One minute counted down, limits checked"
+        ],
+        [
+          "FIBA 3x3 included",
+          "Plus FIBA 5x5, NBB youth and recreational presets"
+        ]
+      ]
+    },
+    "reficehockey": {
+      "title": "RefIceHockey",
+      "tag": "Game clock for ice hockey referees",
+      "cat": "sport",
+      "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
+      "pending": true,
+      "accent": "#83E2F4",
+      "screens": [
+        [
+          "Ice hockey game clock",
+          "Period, score and power play strength"
+        ],
+        [
+          "Penalty box with a queue",
+          "A third penalty waits until a spot frees up"
+        ],
+        [
+          "Back after a power play goal",
+          "Tells you when a minor penalty ends early"
+        ],
+        [
+          "Time-outs",
+          "30 seconds counted down, one per team"
+        ],
+        [
+          "Competition presets",
+          "IIHF, NIJB seniors and youth, USA Hockey"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -2743,6 +2833,9 @@
     "refhandball",
     "refkorfball",
     "reffutsal",
-    "refleague"
+    "refleague",
+    "refvolley",
+    "refbasket",
+    "reficehockey"
   ]
 }

@@ -230,29 +230,6 @@
   "updates": 2
  },
  {
-  "id": "e4d23157-aad0-4457-a24c-a9938584a1a4",
-  "slug": "shiftwheel",
-  "name": "Shiftwheel - Shift Schedule Watch Face",
-  "desc": "Shiftwheel turns your shift pattern into a calendar wheel. Fourteen day tiles run around the edge of the dial: the last three days, today at twelve o'clock, and the next ten days. Each tile has the colour of that day's shift, amber for day, coral for late, deep blue with a crescent moon for night, and dark for a day off, with the date and a small sun, setting sun or moon next to it. So one look tells you which shift you have today and tomorrow, and how the coming two weeks fall, whatever the weekday.\n\nIn the middle you see the time in large figures and two lines that count for you. While you are on shift it says how long you still have (\"NIGHT · 2:45 LEFT\"); before a shift it counts down to the start (\"DAY IN 13:30\"), or names the day and start time when it is further away. The second line says when you are off: \"OFF IN 3 DAYS\", \"OFF TOMORROW\", or on a day off \"OFF FOR 3 DAYS\". Night shifts that run past midnight are counted correctly. Turn your wrist and the wheel turns from yesterday to today in under a second.\n\nWHAT IT DOES\n\n- Your own repeating pattern of any length (up to 60 days): D day, L late, N night, O off, for example DDNNOOOO or a 2-2-3 rotation\n- The start date of the pattern and the hours of each shift type, also night shifts across midnight and 24-hour shifts\n- Today at twelve o'clock, the last three days as dark tiles with a coloured edge, the next ten days in colour\n- Countdown to the end of the current shift or the start of the next one, and the number of days until you are off\n- The wheel turns into place on every wrist turn; a thin seconds arc runs along the inside\n- Two looks: dark and paper; automatic picks dark on AMOLED and paper on MIP\n- Always-on display on AMOLED: thin dim arcs for the days, the time and the shift line, shifted every minute\n- MIP watches: colours chosen for the 64-colour screen, seconds arc in low power\n- 12 and 24 hour clock as set on your watch, 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Enter your pattern, its start date and your shift hours in the Connect IQ app on your phone; without settings the face shows a 2 days, 2 nights, 4 off example. Everything is calculated on the watch, no phone connection or data is needed. Changes to your rota (swaps, overtime, leave) are not known to the face; it follows the pattern you set.",
-  "nl": "Shiftwheel maakt van je ploegenrooster een kalenderwiel. Veertien dagvakken lopen langs de rand: de afgelopen drie dagen, vandaag op twaalf uur en de komende tien dagen. Elk vak heeft de kleur van de dienst van die dag, amber voor dag, koraal voor laat, diepblauw met een maansikkel voor nacht en donker voor vrij, met de datum en een zonnetje, een ondergaande zon of een maan ernaast. Zo zie je in één blik welke dienst je vandaag en morgen hebt en hoe de komende twee weken vallen, welke weekdag het ook is.\n\nIn het midden staat de tijd in grote cijfers, met twee regels die voor je tellen. Tijdens een dienst staat er hoe lang je nog moet (\"NACHT · NOG 2:45\"); vóór een dienst telt hij af naar het begin (\"DAG OVER 13:30\"), of noemt hij de dag en de begintijd als het verder weg is. De tweede regel zegt wanneer je vrij bent: \"VRIJ OVER 3 DAGEN\", \"MORGEN VRIJ\", of op een vrije dag \"NOG 3 DAGEN VRIJ\". Nachtdiensten over middernacht tellen goed mee. Draai je pols en het wiel draait in minder dan een seconde van gisteren naar vandaag.\n\nWAT HET DOET\n\n- Je eigen herhalende rooster van elke lengte (tot 60 dagen): D dag, L laat, N nacht, O vrij, bijvoorbeeld DDNNOOOO of een 2-2-3-rooster\n- De begindatum van het rooster en de tijden per dienst, ook nachtdiensten over middernacht en diensten van 24 uur\n- Vandaag op twaalf uur, de afgelopen drie dagen als donkere vakken met een gekleurde rand, de komende tien dagen in kleur\n- Aftellen naar het einde van de lopende dienst of het begin van de volgende, en het aantal dagen tot je vrij bent\n- Het wiel draait bij elke polsdraai op zijn plek; een dunne secondeboog loopt langs de binnenkant\n- Twee uitvoeringen: donker en papier; automatisch kiest donker op AMOLED en papier op MIP\n- Always-on op AMOLED: dunne gedimde boogjes voor de dagen, de tijd en de dienstregel, elke minuut verschoven\n- MIP-horloges: kleuren gekozen voor het scherm met 64 kleuren, secondeboog in low power\n- 12- en 24-uursklok zoals op je horloge, 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Vul je rooster, de begindatum en je diensttijden in via de Connect IQ-app op je telefoon; zonder instellingen toont de wijzerplaat een voorbeeld van 2 dagen, 2 nachten en 4 vrij. Alles wordt op het horloge berekend, er is geen telefoonverbinding of data nodig. Wijzigingen in je rooster (ruilen, overwerk, verlof) kent de wijzerplaat niet; hij volgt het patroon dat je instelt.",
-  "type": "1",
-  "rating": 5.0,
-  "reviews": 1,
-  "downloads": 100,
-  "version": "1.0.0",
-  "category": "172",
-  "icon": "assets/icons/shiftwheel.png",
-  "shots": [
-   "assets/shots/shiftwheel-1.jpg",
-   "assets/shots/shiftwheel-2.jpg",
-   "assets/shots/shiftwheel-3.jpg"
-  ],
-  "changed": 1796134001000,
-  "whatsnew": "",
-  "devices": 114,
-  "updates": 1
- },
- {
   "id": "1a9082ee-5828-451e-8c3b-e9aa519a5636",
   "slug": "sternlight",
   "name": "Sternlight - COLREGs lights and rules trainer",
@@ -368,29 +345,6 @@
   "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
   "devices": 152,
   "updates": 2
- },
- {
-  "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
-  "slug": "skipower",
-  "name": "Skipower - Estimated XC Ski Power",
-  "desc": "Skipower shows an estimated power for cross-country skiing and roller skiing, live in watts or W/kg, without a power sensor or HRM-Pro. It works on watches where Garmin ski power is missing or not recorded, and with any chest strap or none at all.\nThe number comes from a physical model: gravity on the slope, snow friction, air drag and acceleration, using speed, altitude, barometer and the weather. Descents count as 0 W. The snow friction calibrates itself on your glides, and the field shows how far that calibration is.\nWHAT IT DOES\nLarge watt number in every field size (1, 2, 3 or 4 fields and full screen), 1, 3, 10 or 30 s smoothing, power zone in colour (7 zones from your ski FTP), normalized power, W/kg, snow type automatic from the weather or chosen by you (new, fine-grained, old coarse, icy, wet, roller ski), self-calibration of snow friction on descents, estimated power, NP and max saved to the activity so Garmin Connect shows a chart, lap and summary values.\nWHAT IT NEEDS\nA watch with GPS; a barometer and phone weather help. Set your weight, ski FTP and technique in Garmin Connect (data field settings). How to add: in the XC ski activity open Settings, Data Screens, choose a field and pick Skipower under Connect IQ. This is an estimate, not a measurement: wind and technique are not measured.",
-  "nl": "Skipower toont een geschat vermogen voor langlaufen en rolskiën, live in watt of W/kg, zonder vermogensmeter of HRM-Pro. Het werkt op horloges waar Garmins skivermogen ontbreekt of niet wordt opgeslagen, met elke borstband of zonder.\nHet getal komt uit een natuurkundig model: zwaartekracht op de helling, sneeuwwrijving, luchtweerstand en versnelling, uit snelheid, hoogte, barometer en het weer. Afdalingen tellen als 0 W. De sneeuwwrijving kalibreert zichzelf in je afdalingen, en het veld laat zien hoe ver die kalibratie is.\nWAT HET DOET\nGroot wattgetal in elke veldmaat (1, 2, 3 of 4 velden en volledig scherm), gemiddelde over 1, 3, 10 of 30 s, vermogenszone in kleur (7 zones vanuit je ski-FTP), genormaliseerd vermogen, W/kg, sneeuwtype automatisch uit het weer of zelf gekozen (vers, fijnkorrelig, oud grof, ijzig, nat, rolski), zelfkalibratie van de sneeuwwrijving in afdalingen, geschat vermogen, NP en maximum in de activiteit zodat Garmin Connect een grafiek, ronde- en overzichtswaarden toont.\nWAT HET NODIG HEEFT\nEen horloge met GPS; barometer en weer van de telefoon helpen. Stel gewicht, ski-FTP en techniek in via Garmin Connect (instellingen van het gegevensveld). Toevoegen: open in de langlaufactiviteit Instellingen, Gegevensschermen, kies een veld en kies Skipower onder Connect IQ. Dit is een schatting, geen meting: wind en techniek worden niet gemeten.",
-  "type": "4",
-  "rating": 0,
-  "reviews": 0,
-  "downloads": 100,
-  "version": "1.0.0",
-  "category": "183",
-  "icon": "assets/icons/skipower.png",
-  "shots": [
-   "assets/shots/skipower-1.jpg",
-   "assets/shots/skipower-2.jpg",
-   "assets/shots/skipower-3.jpg"
-  ],
-  "changed": 1796129138000,
-  "whatsnew": "",
-  "devices": 205,
-  "updates": 1
  },
  {
   "id": "b797fe44-977b-4d36-bb6f-c1af3734d255",
@@ -671,29 +625,6 @@
   "updates": 1
  },
  {
-  "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
-  "slug": "summitline",
-  "name": "Summitline - Topo Map Watch Face",
-  "desc": "Summitline fills your watch with a topographic map: fine contour lines with a thicker index line every fifth, lit from the north-west so the mountain stands out in relief, with lakes, side peaks and valleys running off the edge. At the summit sits the time, as the spot height of the mountain, with a halo so the lines make way for it. Every week brings a new mountain.\n\nA dotted trail climbs from the valley to the summit. The walker on it stands at the height you have climbed this week, as a share of your weekly ascent goal, so the contour lines are your metres: the index lines carry the values of your goal. A small open circle on the trail shows where you should be by tonight to reach the summit by the end of the week. Turn your wrist and the trail draws itself up to where you are; reach the goal and a flag goes up on the summit. Below the time you see the metres this week against the goal, and your current altitude.\n\nWHAT IT DOES\n\n- Elevation gain this week (since the first day of the week set on your watch) against a weekly goal, in metres or feet as set on your watch\n- The walker on the trail at your share of the goal, with a pace marker for tonight\n- Weekly goal: automatic (7 x your daily floors goal, 3 m per floor) or 250 to 5000 m\n- Your current altitude from the barometric altimeter\n- The time as the spot height on the summit, the date at the top\n- A new mountain every week (four mountains), or keep your favourite\n- Two maps: night (dark, lines tinted by height) and paper; automatic picks night on AMOLED and paper on MIP\n- Always-on display on AMOLED: only the index lines, the trail and the time, dimmed and shifted every minute\n- MIP watches: a map designed for 64 colours; the walker's beacon blinks every second in low power\n- 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch with a barometric altimeter from the supported list. The weekly ascent comes from the floors climbed your watch records (Garmin counts a floor as 3 m / 10 ft of ascent), so the first week after installing may start part-way. Without ascent data the face simply shows the map, the summit and the time, never dashes. Settings are in the Connect IQ app on your phone.",
-  "nl": "Summitline vult je horloge met een topografische kaart: fijne hoogtelijnen met om de vijf een dikkere indexlijn, belicht vanuit het noordwesten zodat de berg in reliëf staat, met meren, bijtoppen en dalen die over de rand lopen. Op de top staat de tijd, als hoogtegetal van de berg, met een halo zodat de lijnen ervoor wijken. Elke week komt er een nieuwe berg.\n\nEen gestippeld pad klimt van het dal naar de top. De wandelaar erop staat op de hoogte die je deze week geklommen hebt, als deel van je weekdoel; de hoogtelijnen zijn dus je meters, en de indexlijnen dragen de waarden van je doel. Een klein open rondje op het pad laat zien waar je vanavond moet staan om aan het eind van de week de top te halen. Draai je pols en het pad tekent zich naar boven tot waar je bent; haal je het doel, dan gaat er een vlag op de top. Onder de tijd staan de meters van deze week tegen het doel, en je hoogte nu.\n\nWAT HET DOET\n\n- Hoogtemeters deze week (vanaf de eerste dag van de week die op je horloge staat) tegen een weekdoel, in meters of voet zoals op je horloge\n- De wandelaar op het pad op jouw deel van het doel, met een schemapunt voor vanavond\n- Weekdoel: automatisch (7 x je dagdoel verdiepingen, 3 m per verdieping) of 250 tot 5000 m\n- Je hoogte nu uit de barometrische hoogtemeter\n- De tijd als hoogtegetal op de top, bovenaan de datum\n- Elke week een nieuwe berg (vier bergen), of houd je favoriet\n- Twee kaarten: nacht (donker, lijnen getint naar hoogte) en papier; automatisch kiest nacht op AMOLED en papier op MIP\n- Always-on op AMOLED: alleen de indexlijnen, het pad en de tijd, gedimd en elke minuut verschoven\n- MIP-horloges: een kaart ontworpen voor 64 kleuren; het baken van de wandelaar knippert elke seconde in low power\n- 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge met barometrische hoogtemeter uit de lijst. De weekhoogte komt uit de verdiepingen die je horloge telt (Garmin rekent een verdieping als 3 m / 10 ft stijging), dus de eerste week na installatie kan halverwege beginnen. Zonder hoogtedata toont de wijzerplaat gewoon de kaart, de top en de tijd, nooit streepjes. Instellingen staan in de Connect IQ-app op je telefoon.",
-  "type": "1",
-  "rating": 5.0,
-  "reviews": 1,
-  "downloads": 100,
-  "version": "1.0.0",
-  "category": "270",
-  "icon": "assets/icons/summitline.png",
-  "shots": [
-   "assets/shots/summitline-1.jpg",
-   "assets/shots/summitline-2.jpg",
-   "assets/shots/summitline-3.jpg"
-  ],
-  "changed": 1796120901000,
-  "whatsnew": "",
-  "devices": 111,
-  "updates": 1
- },
- {
   "id": "d83a7d39-7d78-46d5-98b3-8509a9235762",
   "slug": "portolan",
   "name": "Portolan - Sea Chart Wind Watch Face",
@@ -760,6 +691,75 @@
   "changed": 1796118670000,
   "whatsnew": "",
   "devices": 114,
+  "updates": 1
+ },
+ {
+  "id": "e4d23157-aad0-4457-a24c-a9938584a1a4",
+  "slug": "shiftwheel",
+  "name": "Shiftwheel - Shift Schedule Watch Face",
+  "desc": "Shiftwheel turns your shift pattern into a calendar wheel. Fourteen day tiles run around the edge of the dial: the last three days, today at twelve o'clock, and the next ten days. Each tile has the colour of that day's shift, amber for day, coral for late, deep blue with a crescent moon for night, and dark for a day off, with the date and a small sun, setting sun or moon next to it. So one look tells you which shift you have today and tomorrow, and how the coming two weeks fall, whatever the weekday.\n\nIn the middle you see the time in large figures and two lines that count for you. While you are on shift it says how long you still have (\"NIGHT · 2:45 LEFT\"); before a shift it counts down to the start (\"DAY IN 13:30\"), or names the day and start time when it is further away. The second line says when you are off: \"OFF IN 3 DAYS\", \"OFF TOMORROW\", or on a day off \"OFF FOR 3 DAYS\". Night shifts that run past midnight are counted correctly. Turn your wrist and the wheel turns from yesterday to today in under a second.\n\nWHAT IT DOES\n\n- Your own repeating pattern of any length (up to 60 days): D day, L late, N night, O off, for example DDNNOOOO or a 2-2-3 rotation\n- The start date of the pattern and the hours of each shift type, also night shifts across midnight and 24-hour shifts\n- Today at twelve o'clock, the last three days as dark tiles with a coloured edge, the next ten days in colour\n- Countdown to the end of the current shift or the start of the next one, and the number of days until you are off\n- The wheel turns into place on every wrist turn; a thin seconds arc runs along the inside\n- Two looks: dark and paper; automatic picks dark on AMOLED and paper on MIP\n- Always-on display on AMOLED: thin dim arcs for the days, the time and the shift line, shifted every minute\n- MIP watches: colours chosen for the 64-colour screen, seconds arc in low power\n- 12 and 24 hour clock as set on your watch, 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Enter your pattern, its start date and your shift hours in the Connect IQ app on your phone; without settings the face shows a 2 days, 2 nights, 4 off example. Everything is calculated on the watch, no phone connection or data is needed. Changes to your rota (swaps, overtime, leave) are not known to the face; it follows the pattern you set.",
+  "nl": "Shiftwheel maakt van je ploegenrooster een kalenderwiel. Veertien dagvakken lopen langs de rand: de afgelopen drie dagen, vandaag op twaalf uur en de komende tien dagen. Elk vak heeft de kleur van de dienst van die dag, amber voor dag, koraal voor laat, diepblauw met een maansikkel voor nacht en donker voor vrij, met de datum en een zonnetje, een ondergaande zon of een maan ernaast. Zo zie je in één blik welke dienst je vandaag en morgen hebt en hoe de komende twee weken vallen, welke weekdag het ook is.\n\nIn het midden staat de tijd in grote cijfers, met twee regels die voor je tellen. Tijdens een dienst staat er hoe lang je nog moet (\"NACHT · NOG 2:45\"); vóór een dienst telt hij af naar het begin (\"DAG OVER 13:30\"), of noemt hij de dag en de begintijd als het verder weg is. De tweede regel zegt wanneer je vrij bent: \"VRIJ OVER 3 DAGEN\", \"MORGEN VRIJ\", of op een vrije dag \"NOG 3 DAGEN VRIJ\". Nachtdiensten over middernacht tellen goed mee. Draai je pols en het wiel draait in minder dan een seconde van gisteren naar vandaag.\n\nWAT HET DOET\n\n- Je eigen herhalende rooster van elke lengte (tot 60 dagen): D dag, L laat, N nacht, O vrij, bijvoorbeeld DDNNOOOO of een 2-2-3-rooster\n- De begindatum van het rooster en de tijden per dienst, ook nachtdiensten over middernacht en diensten van 24 uur\n- Vandaag op twaalf uur, de afgelopen drie dagen als donkere vakken met een gekleurde rand, de komende tien dagen in kleur\n- Aftellen naar het einde van de lopende dienst of het begin van de volgende, en het aantal dagen tot je vrij bent\n- Het wiel draait bij elke polsdraai op zijn plek; een dunne secondeboog loopt langs de binnenkant\n- Twee uitvoeringen: donker en papier; automatisch kiest donker op AMOLED en papier op MIP\n- Always-on op AMOLED: dunne gedimde boogjes voor de dagen, de tijd en de dienstregel, elke minuut verschoven\n- MIP-horloges: kleuren gekozen voor het scherm met 64 kleuren, secondeboog in low power\n- 12- en 24-uursklok zoals op je horloge, 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Vul je rooster, de begindatum en je diensttijden in via de Connect IQ-app op je telefoon; zonder instellingen toont de wijzerplaat een voorbeeld van 2 dagen, 2 nachten en 4 vrij. Alles wordt op het horloge berekend, er is geen telefoonverbinding of data nodig. Wijzigingen in je rooster (ruilen, overwerk, verlof) kent de wijzerplaat niet; hij volgt het patroon dat je instelt.",
+  "type": "1",
+  "rating": 5.0,
+  "reviews": 1,
+  "downloads": 100,
+  "version": "1.0.0",
+  "category": "172",
+  "icon": "assets/icons/shiftwheel.png",
+  "shots": [
+   "assets/shots/shiftwheel-1.jpg",
+   "assets/shots/shiftwheel-2.jpg",
+   "assets/shots/shiftwheel-3.jpg"
+  ],
+  "changed": 1796134001000,
+  "whatsnew": "",
+  "devices": 114,
+  "updates": 1
+ },
+ {
+  "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
+  "slug": "skipower",
+  "name": "Skipower - Estimated XC Ski Power",
+  "desc": "Skipower shows an estimated power for cross-country skiing and roller skiing, live in watts or W/kg, without a power sensor or HRM-Pro. It works on watches where Garmin ski power is missing or not recorded, and with any chest strap or none at all.\nThe number comes from a physical model: gravity on the slope, snow friction, air drag and acceleration, using speed, altitude, barometer and the weather. Descents count as 0 W. The snow friction calibrates itself on your glides, and the field shows how far that calibration is.\nWHAT IT DOES\nLarge watt number in every field size (1, 2, 3 or 4 fields and full screen), 1, 3, 10 or 30 s smoothing, power zone in colour (7 zones from your ski FTP), normalized power, W/kg, snow type automatic from the weather or chosen by you (new, fine-grained, old coarse, icy, wet, roller ski), self-calibration of snow friction on descents, estimated power, NP and max saved to the activity so Garmin Connect shows a chart, lap and summary values.\nWHAT IT NEEDS\nA watch with GPS; a barometer and phone weather help. Set your weight, ski FTP and technique in Garmin Connect (data field settings). How to add: in the XC ski activity open Settings, Data Screens, choose a field and pick Skipower under Connect IQ. This is an estimate, not a measurement: wind and technique are not measured.",
+  "nl": "Skipower toont een geschat vermogen voor langlaufen en rolskiën, live in watt of W/kg, zonder vermogensmeter of HRM-Pro. Het werkt op horloges waar Garmins skivermogen ontbreekt of niet wordt opgeslagen, met elke borstband of zonder.\nHet getal komt uit een natuurkundig model: zwaartekracht op de helling, sneeuwwrijving, luchtweerstand en versnelling, uit snelheid, hoogte, barometer en het weer. Afdalingen tellen als 0 W. De sneeuwwrijving kalibreert zichzelf in je afdalingen, en het veld laat zien hoe ver die kalibratie is.\nWAT HET DOET\nGroot wattgetal in elke veldmaat (1, 2, 3 of 4 velden en volledig scherm), gemiddelde over 1, 3, 10 of 30 s, vermogenszone in kleur (7 zones vanuit je ski-FTP), genormaliseerd vermogen, W/kg, sneeuwtype automatisch uit het weer of zelf gekozen (vers, fijnkorrelig, oud grof, ijzig, nat, rolski), zelfkalibratie van de sneeuwwrijving in afdalingen, geschat vermogen, NP en maximum in de activiteit zodat Garmin Connect een grafiek, ronde- en overzichtswaarden toont.\nWAT HET NODIG HEEFT\nEen horloge met GPS; barometer en weer van de telefoon helpen. Stel gewicht, ski-FTP en techniek in via Garmin Connect (instellingen van het gegevensveld). Toevoegen: open in de langlaufactiviteit Instellingen, Gegevensschermen, kies een veld en kies Skipower onder Connect IQ. Dit is een schatting, geen meting: wind en techniek worden niet gemeten.",
+  "type": "4",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 100,
+  "version": "1.0.0",
+  "category": "183",
+  "icon": "assets/icons/skipower.png",
+  "shots": [
+   "assets/shots/skipower-1.jpg",
+   "assets/shots/skipower-2.jpg",
+   "assets/shots/skipower-3.jpg"
+  ],
+  "changed": 1796129138000,
+  "whatsnew": "",
+  "devices": 205,
+  "updates": 1
+ },
+ {
+  "id": "9db490bb-4215-46ea-aaf2-0d8ee563905c",
+  "slug": "summitline",
+  "name": "Summitline - Topo Map Watch Face",
+  "desc": "Summitline fills your watch with a topographic map: fine contour lines with a thicker index line every fifth, lit from the north-west so the mountain stands out in relief, with lakes, side peaks and valleys running off the edge. At the summit sits the time, as the spot height of the mountain, with a halo so the lines make way for it. Every week brings a new mountain.\n\nA dotted trail climbs from the valley to the summit. The walker on it stands at the height you have climbed this week, as a share of your weekly ascent goal, so the contour lines are your metres: the index lines carry the values of your goal. A small open circle on the trail shows where you should be by tonight to reach the summit by the end of the week. Turn your wrist and the trail draws itself up to where you are; reach the goal and a flag goes up on the summit. Below the time you see the metres this week against the goal, and your current altitude.\n\nWHAT IT DOES\n\n- Elevation gain this week (since the first day of the week set on your watch) against a weekly goal, in metres or feet as set on your watch\n- The walker on the trail at your share of the goal, with a pace marker for tonight\n- Weekly goal: automatic (7 x your daily floors goal, 3 m per floor) or 250 to 5000 m\n- Your current altitude from the barometric altimeter\n- The time as the spot height on the summit, the date at the top\n- A new mountain every week (four mountains), or keep your favourite\n- Two maps: night (dark, lines tinted by height) and paper; automatic picks night on AMOLED and paper on MIP\n- Always-on display on AMOLED: only the index lines, the trail and the time, dimmed and shifted every minute\n- MIP watches: a map designed for 64 colours; the walker's beacon blinks every second in low power\n- 16 languages, free, no account needed\n\nWHAT IT NEEDS\n\nA Garmin watch with a barometric altimeter from the supported list. The weekly ascent comes from the floors climbed your watch records (Garmin counts a floor as 3 m / 10 ft of ascent), so the first week after installing may start part-way. Without ascent data the face simply shows the map, the summit and the time, never dashes. Settings are in the Connect IQ app on your phone.",
+  "nl": "Summitline vult je horloge met een topografische kaart: fijne hoogtelijnen met om de vijf een dikkere indexlijn, belicht vanuit het noordwesten zodat de berg in reliëf staat, met meren, bijtoppen en dalen die over de rand lopen. Op de top staat de tijd, als hoogtegetal van de berg, met een halo zodat de lijnen ervoor wijken. Elke week komt er een nieuwe berg.\n\nEen gestippeld pad klimt van het dal naar de top. De wandelaar erop staat op de hoogte die je deze week geklommen hebt, als deel van je weekdoel; de hoogtelijnen zijn dus je meters, en de indexlijnen dragen de waarden van je doel. Een klein open rondje op het pad laat zien waar je vanavond moet staan om aan het eind van de week de top te halen. Draai je pols en het pad tekent zich naar boven tot waar je bent; haal je het doel, dan gaat er een vlag op de top. Onder de tijd staan de meters van deze week tegen het doel, en je hoogte nu.\n\nWAT HET DOET\n\n- Hoogtemeters deze week (vanaf de eerste dag van de week die op je horloge staat) tegen een weekdoel, in meters of voet zoals op je horloge\n- De wandelaar op het pad op jouw deel van het doel, met een schemapunt voor vanavond\n- Weekdoel: automatisch (7 x je dagdoel verdiepingen, 3 m per verdieping) of 250 tot 5000 m\n- Je hoogte nu uit de barometrische hoogtemeter\n- De tijd als hoogtegetal op de top, bovenaan de datum\n- Elke week een nieuwe berg (vier bergen), of houd je favoriet\n- Twee kaarten: nacht (donker, lijnen getint naar hoogte) en papier; automatisch kiest nacht op AMOLED en papier op MIP\n- Always-on op AMOLED: alleen de indexlijnen, het pad en de tijd, gedimd en elke minuut verschoven\n- MIP-horloges: een kaart ontworpen voor 64 kleuren; het baken van de wandelaar knippert elke seconde in low power\n- 16 talen, gratis, geen account nodig\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge met barometrische hoogtemeter uit de lijst. De weekhoogte komt uit de verdiepingen die je horloge telt (Garmin rekent een verdieping als 3 m / 10 ft stijging), dus de eerste week na installatie kan halverwege beginnen. Zonder hoogtedata toont de wijzerplaat gewoon de kaart, de top en de tijd, nooit streepjes. Instellingen staan in de Connect IQ-app op je telefoon.",
+  "type": "1",
+  "rating": 5.0,
+  "reviews": 1,
+  "downloads": 100,
+  "version": "1.0.0",
+  "category": "270",
+  "icon": "assets/icons/summitline.png",
+  "shots": [
+   "assets/shots/summitline-1.jpg",
+   "assets/shots/summitline-2.jpg",
+   "assets/shots/summitline-3.jpg"
+  ],
+  "changed": 1796120901000,
+  "whatsnew": "",
+  "devices": 111,
   "updates": 1
  },
  {
@@ -2317,7 +2317,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "277",
   "icon": "assets/icons/fivefold.png",
   "shots": [
@@ -2325,10 +2325,10 @@
    "assets/shots/fivefold-2.jpg",
    "assets/shots/fivefold-3.jpg"
   ],
-  "changed": 1796730593000,
-  "whatsnew": "Bigger hints and labels on large-screen watches such as the fenix 8, fenix 9, Venu 3 and Forerunner 965 (smaller screens stay the same), a new app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "changed": 1796787077000,
+  "whatsnew": "Larger text and a roomier layout on large watches such as the fenix 9 51 mm, fenix 8, Venu 3 and Forerunner 965: bigger weight, reps and rest timer, bigger titles and hints on every screen, spread over the whole display (smaller screens stay the same).",
   "devices": 186,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "55e57328-7c11-4472-b372-f567af8799c0",
@@ -2884,7 +2884,7 @@
   "nl": "Nappr telt je dutje vanaf het moment dat je echt in slaap valt, niet vanaf het moment dat je gaat liggen. Het ziet je hartslag onder je rustniveau zakken en je pols stil worden, onthoudt de minuut waarop je wegzakte en wekt je na de gekozen duur — 10, 20, 26 of 90 minuten — met een zachte trilling die aanzwelt, met een harde bovengrens zodat een dutje nooit je hele middag opslokt.\n\nNa elk dutje zie je hoe lang inslapen duurde, hoe lang je sliep, hoeveel je hartslag daalde en of je waarschijnlijk suf wakker wordt, plus een strookje per minuut. De historie toont je gemiddelde inslaaptijd en je dutjes deze week, en het startscherm gebruikt dat gemiddelde om te zeggen hoe laat je ongeveer weer op bent.\n\nWAT HET DOET\n- Herkent inslapen aan hartslagdaling plus stilliggen, met een terugval op alleen beweging\n- Vier lengtes: kort 10, power 20, NASA 26 en een hele cyclus van 90 minuten\n- Slim wekken in cyclusmodus: bij de eerste beweging in de laatste 10 minuten\n- Een maximumtijd die het dutje altijd beëindigt, ook als je niet in slaap viel\n- Zachte wekker in drie aanzwellende trappen, instelbare sterkte, optionele toon, snooze van 5 minuten\n- Samenvatting van het laatste dutje met slaapstrook, sufheid-inschatting en hartslagdaling\n- Historie, gemiddelden, vijf talen en een glance met de wektijd\n\nWAT HET NODIG HEEFT\n- Een horloge met polshartslag voor de beste herkenning; zonder hartslag telt alleen stilliggen\n- Houd de app open tijdens het dutje: het horloge stopt app-timers als je hem verlaat",
   "type": "2",
   "rating": 5.0,
-  "reviews": 2,
+  "reviews": 3,
   "downloads": 100,
   "version": "2.0.4",
   "category": "219",
@@ -5571,8 +5571,8 @@
   "desc": "Smokeless turns quitting into something you can see: how long you have been smoke-free, what you have saved, what your body is repairing right now, and what to do when the craving hits.\n\nSet your quit moment and the app starts counting. Quit last week, last month or years ago? Pick the date and everything is calculated from there. Works for cigarettes, vaping and nicotine pouches.\n\nEIGHT SCREENS, ONE SWIPE APART\n• Dashboard — a ring filling toward your next health milestone, your smoke-free time down to the second, and the money saved so far\n• Body recovery — 16 milestones from 20 minutes to 15 years, each with what is actually happening: heart rate settling, carbon monoxide clearing, circulation and lungs improving, risk dropping\n• Money and goal — what you have saved, what it buys in everyday terms, and your own savings goal with the days left until you reach it\n• Cravings, seven days — resisted against slipped as stacked bars, with your win rate\n• Triggers — your top triggers ranked, your toughest hour of the day, and a 24-hour picture of when cravings hit\n• Badges — sixteen to unlock, for time clean, cravings resisted, money saved and breathing sessions done\n• Why I quit — your own reasons, in your words, plus a rotating line of encouragement when you have not written any\n\nWHEN A CRAVING HITS\nOpen the craving flow and breathe through it. Choose 4-7-8, box breathing or a calm 4-6 rhythm; your heart rate is shown live and the app tells you how many beats per minute you have come down. A three-minute urge ring runs alongside, because that is roughly how long a craving lasts.\nAfterwards you log what happened — resisted or slipped — and which trigger it was: stress, coffee, alcohol, boredom, after a meal, other people, and more. If you slipped, you decide yourself whether the streak stands or the clock restarts; your best streak is banked either way, so you never lose what you already did.\n\nIT KEEPS UP WITH YOU\nMilestone alerts when your body reaches the next stage, a nudge when a badge unlocks, a daily check-in at an hour you choose, and — once the app knows your pattern — a heads-up one hour before your personal danger hour. The glance on your watch face shows your smoke-free time, your savings and the next milestone without opening the app at all.\n\nMAKE IT YOURS\nIn Garmin Connect you set your product (cigarettes, vape, pouches), how much you used per day, pack size, price and currency, nicotine strength, your savings goal, up to three personal reasons, your breathing pattern, the reminder hour and the language.\n\nInterface in English, Dutch, German, French and Spanish. Everything stays on the watch: no account, no internet connection, no data sent anywhere.\n\nSmokeless is not medical advice. If you need help quitting, talk to your doctor about the options.",
   "nl": "Smokeless maakt stoppen zichtbaar: hoe lang je rookvrij bent, wat je hebt bespaard, wat je lichaam op dit moment aan het herstellen is, en wat je kunt doen als de trek komt.\n\nZet je stopmoment en de app begint te tellen. Vorige week gestopt, vorige maand of jaren geleden? Kies de datum en alles wordt daarvandaan berekend. Werkt voor sigaretten, vapen en nicotinezakjes.\n\nACHT SCHERMEN, ÉÉN VEEG UIT ELKAAR\n• Dashboard — een ring die naar je volgende herstelmoment toe loopt, je rookvrije tijd tot op de seconde, en het geld dat je tot nu toe bespaarde\n• Herstel van je lichaam — 16 momenten van 20 minuten tot 15 jaar, elk met wat er werkelijk gebeurt: hartslag die zakt, koolmonoxide die verdwijnt, betere doorbloeding en longen, dalend risico\n• Geld en doel — wat je bespaarde, wat dat in dagelijkse dingen betekent, en je eigen spaardoel met de dagen die je nog nodig hebt\n• Trek, zeven dagen — weerstaan tegenover gerookt als gestapelde staven, met je slagingspercentage\n• Triggers — je grootste triggers op volgorde, het zwaarste uur van je dag, en een 24-uursbeeld van wanneer de trek toeslaat\n• Badges — zestien om vrij te spelen, voor rookvrije tijd, weerstane trek, bespaard geld en gedane ademsessies\n• Waarom ik stop — je eigen redenen, in je eigen woorden, en anders een wisselende aanmoediging\n\nALS DE TREK KOMT\nOpen de trek-modus en adem er doorheen. Kies 4-7-8, box-ademhaling of een rustig 4-6-ritme; je hartslag staat live in beeld en de app laat zien hoeveel slagen per minuut je gezakt bent. Daarnaast loopt een ring van drie minuten, want zo lang duurt een golf van trek ongeveer.\nDaarna leg je vast wat er gebeurde — weerstaan of toch gerookt — en welke trigger het was: stress, koffie, alcohol, verveling, na het eten, andere mensen, en meer. Bij een misstap bepaal je zelf of je reeks blijft staan of de klok opnieuw begint; je beste reeks wordt hoe dan ook bewaard, dus je raakt nooit kwijt wat je al deed.\n\nHET DENKT MET JE MEE\nEen melding als je lichaam een volgend herstelmoment haalt, een seintje bij een nieuwe badge, een dagelijkse check op een uur dat jij kiest, en — zodra de app je patroon kent — een waarschuwing een uur vóór jouw persoonlijke gevaarlijke uur. De glance op je horloge toont je rookvrije tijd, je besparing en het volgende herstelmoment zonder dat je de app hoeft te openen.\n\nMAAK HEM VAN JOU\nIn Garmin Connect stel je je product in (sigaretten, vape, zakjes), hoeveel je per dag gebruikte, pakgrootte, prijs en munteenheid, nicotinesterkte, je spaardoel, maximaal drie persoonlijke redenen, je ademhalingspatroon, het herinneringsuur en de taal.\n\nInterface in het Nederlands, Engels, Duits, Frans en Spaans. Alles blijft op je horloge: geen account, geen internetverbinding, geen data die ergens heen gaat.\n\nSmokeless is geen medisch advies. Heb je hulp nodig bij het stoppen, bespreek de mogelijkheden dan met je arts.",
   "type": "2",
-  "rating": 3.0,
-  "reviews": 6,
+  "rating": 3.3,
+  "reviews": 7,
   "downloads": 100,
   "version": "2.0.2",
   "category": "254",
@@ -6100,6 +6100,81 @@
    "assets/shots/refleague-5.jpg"
   ],
   "changed": 1796835128843,
+  "whatsnew": "",
+  "devices": 160,
+  "updates": 1
+ },
+ {
+  "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
+  "slug": "refvolley",
+  "name": "RefVolley - Volleyball Referee Scorer",
+  "desc": "RefVolley is a scorer built for volleyball and beach volleyball referees. Pick your competition (FIVB indoor 2025-2028, Nevobo with always 4 sets, FIVB beach 2025-2028, VNL 2026, youth/recreational or your own) and every rule is right: sets to 25 with a 2-point lead, the deciding set to 15, time-outs, substitutions, intervals, changes of court and the technical time-out in beach.\n\nTap the left or right half of the screen to give the point to the team on that side (on button watches: UP and DOWN). The watch knows who serves, shows the server position, ends the set when the score says so and asks you to confirm, buzzes at every change of court and counts down every time-out. BACK takes the last action back, even across a set end. The app runs as an activity, so it stays open during the whole match.\n\nWHAT IT DOES\n- Presets: FIVB indoor (best of 5, 25/15, 2 time-outs of 30 s per set, 6 substitutions, 3 min intervals, change of courts at 8 in set 5), Nevobo (always 4 sets, a 5th set to 15 at 2-2), FIVB beach (best of 3, 21/15, 1 time-out, technical time-out at 21 points, switch every 7 points and every 5 in set 3, 1 min intervals), VNL 2026 (8 substitutions, 5 min after set 2), youth/recreational and custom\n- Points with one tap, serve indicator and server position (indoor I-VI from the line-up sheet, beach serving order), automatic side-out\n- Set end and match end by the rules (2-point lead, optional point cap), always with a confirmation and an undo point option\n- Time-outs per team per set with a limit and a 30 s countdown that buzzes at 10 s and 0; the technical time-out in beach\n- Substitution counter per set with a notice at 5 and at the limit\n- Sanctions by the FIVB sanction scale: warning, penalty (point and serve to the opponent), expulsion, disqualification, delay warning and delay penalty; the app suggests the next step when a member was sanctioned before\n- Interval timer between sets, then the next set with the proposed serving team and sides\n- Undo of points, time-outs, substitutions and sanctions, also across a set end\n- Match report with every set score and set length, history of 30 matches, glance with the live score\n- Everything adjustable on the watch and in Garmin Connect; 16 languages: English, Dutch, German, French, Spanish, Polish, Italian, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Traditional Chinese\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off by default, for indoor halls)",
+  "nl": "RefVolley is een scorer voor scheidsrechters in volleybal en beachvolleybal. Kies je competitie (FIVB zaal 2025-2028, Nevobo met altijd 4 sets, FIVB beach 2025-2028, VNL 2026, jeugd/recreatief of eigen) en elke regel klopt: sets tot 25 met 2 punten verschil, de beslissende set tot 15, time-outs, wissels, pauzes, wisselen van speelhelft en de technische time-out in het beach.\n\nTik op de linker- of rechterhelft van het scherm om het punt te geven aan het team aan die kant (op horloges met knoppen: UP en DOWN). Het horloge weet wie opslaat, toont de opslagpositie, sluit de set af als de stand dat zegt en vraagt om bevestiging, trilt bij elke kantwissel en telt elke time-out af. BACK maakt de laatste actie ongedaan, ook over een set-einde heen. De app draait als activiteit en blijft dus de hele wedstrijd open.\n\nWAT HET DOET\n- Presets: FIVB zaal (best of 5, 25/15, 2 time-outs van 30 s per set, 6 wissels, 3 min pauze, kantwissel bij 8 in set 5), Nevobo (altijd 4 sets, bij 2-2 een 5e set tot 15), FIVB beach (best of 3, 21/15, 1 time-out, technische time-out bij 21 punten, wissel elke 7 punten en elke 5 in set 3, 1 min pauze), VNL 2026 (8 wissels, 5 min na set 2), jeugd/recreatief en eigen\n- Punten met één tik, opslagindicator en opslagpositie (zaal I-VI van het opstellingsbriefje, beach opslagvolgorde), automatische side-out\n- Set- en wedstrijdeinde volgens de regels (2 punten verschil, optioneel puntenplafond), altijd met bevestiging en de keuze punt terug\n- Time-outs per team per set met limiet en een aftelling van 30 s die trilt bij 10 s en 0; de technische time-out in het beach\n- Wisselteller per set met een melding bij 5 en bij de limiet\n- Sancties volgens de FIVB-sanctieschaal: waarschuwing, bestraffing (punt en opslag naar de tegenstander), uitsluiting, diskwalificatie, waarschuwing en bestraffing voor vertraging; de app stelt de volgende stap voor als een teamlid al eerder een sanctie kreeg\n- Pauzetimer tussen de sets, daarna de volgende set met voorgestelde opslag en speelhelften\n- Ongedaan maken van punten, time-outs, wissels en sancties, ook over een set-einde\n- Wedstrijdrapport met elke setstand en setduur, geschiedenis van 30 wedstrijden, glance met de actuele stand\n- Alles instelbaar op het horloge en in Garmin Connect; 16 talen\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (standaard uit, voor sporthallen)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/refvolley.png",
+  "shots": [
+   "assets/shots/refvolley-1.jpg",
+   "assets/shots/refvolley-2.jpg",
+   "assets/shots/refvolley-3.jpg",
+   "assets/shots/refvolley-4.jpg",
+   "assets/shots/refvolley-5.jpg"
+  ],
+  "changed": 1796840000000,
+  "whatsnew": "",
+  "devices": 160,
+  "updates": 1
+ },
+ {
+  "id": "727d868e-a2c9-4143-8d51-d415471af45c",
+  "slug": "refbasket",
+  "name": "RefBasket - Basketball Referee Timer",
+  "desc": "RefBasket is a match clock built for basketball referees who keep the time themselves or want a second clock beside the table. Pick your competition (FIBA 5x5 2026, NBB seniors, NBB youth 8x4, FIBA 3x3 or recreational) and every time is right: quarters, breaks, half-time, time-outs, extra time and the shot clock. START runs and stops the clock instantly; the clock never ends a period by itself, you do.\n\nOne tap or BACK opens the actions: shot clock 24 or 14, +2 / +3 / +1 per team, foul with shirt number, other fouls, time-out, held ball, undo. The watch counts the team fouls per quarter and buzzes from the 5th (free throws), tells you when a player has 5 fouls or is disqualified under the FIBA 2026 rules, and refuses the third time-out in the last two minutes. The match runs on the wall clock, so a restart never loses a second, and it is saved as an activity with points, team fouls, time-outs and technicals in Garmin Connect.\n\nWHAT IT DOES\n- Presets: FIBA 5x5 2026 (4x10 stop clock, breaks 2 / 15 / 2, extra time 5 min after 2 min), NBB seniors (old foul table: 2 U, 2 T or T + U), NBB youth U8-U12 (8x4, breaks 1 / 2 / 1 / 10, score frozen at 50 apart), FIBA 3x3 (10 min or 21 points, extra time first to 2), recreational (2x20 running clock), custom\n- Team fouls per quarter with free throws from the 5th, extra time counts as the 4th quarter; 3x3: free throws from the 7th and the ball from the 10th, an unsportsmanlike foul counts twice\n- Personal fouls per shirt number, player out at 5; technical cat. 1 and 2, disruptive, flagrant, unsportsmanlike and disqualifying fouls, coach (C) and bench (B) technicals, with the disqualification rule of your preset\n- Time-outs 2 in the first half and 3 in the second, at most 2 when the 4th quarter shows 2:00 or less, 1 per extra period; 1-minute timer with a buzz at 50 s (3x3: 30 s)\n- Shot clock 24 / 14 (3x3: 12) as a small second clock that stops with the game clock and switches off when the game clock shows less\n- The clock stops after a basket in the last 2 minutes; possession arrow that turns every quarter and at every held ball\n- Report with fouls per player and per quarter, history of 30 matches; everything adjustable on the watch and in Garmin Connect; 16 languages\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off by default, for indoor courts)",
+  "nl": "RefBasket is een wedstrijdklok voor basketbalscheidsrechters die zelf de tijd houden of een tweede klok naast de tafel willen. Kies je competitie (FIBA 5x5 2026, NBB senioren, NBB jeugd 8x4, FIBA 3x3 of recreatief) en elke tijd klopt: kwarten, pauzes, rust, time-outs, verlenging en schotklok. START laat de klok direct lopen en stoppen; de klok sluit nooit zelf een periode af, dat doe jij.\n\nEén tik of BACK opent de acties: schotklok 24 of 14, +2 / +3 / +1 per team, fout met rugnummer, andere fouten, time-out, sprongbal, ongedaan maken. Het horloge telt de teamfouten per kwart en trilt vanaf de 5e (vrije worpen), meldt wanneer een speler 5 fouten heeft of gediskwalificeerd is volgens de FIBA-regels van 2026, en weigert de derde time-out in de laatste twee minuten. De wedstrijd loopt op de wandklok, dus een herstart kost geen seconde, en hij wordt opgeslagen als activiteit met punten, teamfouten, time-outs en technische fouten in Garmin Connect.\n\nWAT HET DOET\n- Presets: FIBA 5x5 2026 (4x10 stopklok, pauzes 2 / 15 / 2, verlenging 5 min na 2 min), NBB senioren (oude foutentabel: 2 U, 2 T of T + U), NBB jeugd U8-U12 (8x4, pauzes 1 / 2 / 1 / 10, stand bevroren bij 50 verschil), FIBA 3x3 (10 min of 21 punten, verlenging eerst 2 punten), recreatief (2x20 lopende klok), eigen\n- Teamfouten per kwart met vrije worpen vanaf de 5e, de verlenging telt als 4e kwart; 3x3: vrije worpen vanaf de 7e en balbezit vanaf de 10e, een onsportieve fout telt dubbel\n- Persoonlijke fouten per rugnummer, speler uit bij 5; technische fout cat. 1 en 2, disruptieve, flagrante, onsportieve en diskwalificerende fout, technische fout coach (C) en bank (B), met de diskwalificatieregel van je preset\n- Time-outs 2 in de eerste helft en 3 in de tweede, maximaal 2 als het 4e kwart 2:00 of minder aangeeft, 1 per verlenging; timer van 1 minuut met trilsignaal na 50 s (3x3: 30 s)\n- Schotklok 24 / 14 (3x3: 12) als kleine tweede klok die stilstaat met de wedstrijdklok en uitgaat als de wedstrijdklok minder aangeeft\n- De klok stopt na een score in de laatste 2 minuten; balbezitpijl die elk kwart en bij elke sprongbal omdraait\n- Rapport met fouten per speler en per kwart, geschiedenis van 30 wedstrijden; alles instelbaar op het horloge en in Garmin Connect; 16 talen\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (standaard uit, voor de zaal)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/refbasket.png",
+  "shots": [
+   "assets/shots/refbasket-1.jpg",
+   "assets/shots/refbasket-2.jpg",
+   "assets/shots/refbasket-3.jpg",
+   "assets/shots/refbasket-4.jpg",
+   "assets/shots/refbasket-5.jpg"
+  ],
+  "changed": 1796840000000,
+  "whatsnew": "",
+  "devices": 160,
+  "updates": 1
+ },
+ {
+  "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
+  "slug": "reficehockey",
+  "name": "RefIceHockey - Ice Hockey Referee Timer",
+  "desc": "RefIceHockey is a game clock and penalty box for ice hockey referees. Pick your competition (IIHF, NIJB seniors, NIJB youth 3-on-3, USA Hockey youth, rec or beer league) and every time is right: periods of stop time or running time, an intermission per break, minors, double minors, majors, misconducts, time-outs, 3-on-3 overtime and the shoot-out. The clock never ends a period by itself: it counts on past 0:00 and you end the period.\n\nSTART stops and restarts the clock in one press. One tap or BACK opens the actions: goal, penalty, delayed penalty and time-out per team, coincidentals, penalty shot, undo. The penalty box follows the rules for you: at most two penalties per team on the clock, the next one waits and starts the moment a place comes free, a power-play goal ends the right minor (of a double minor only the running part) and a major never. The strength (5v4, 5v3, 4v4, 4v3 in overtime) stays on the main screen and the watch buzzes when a player may return. The game runs on the wall clock, so a restart or a covered screen never loses a second, and it is recorded as an ice hockey activity.\n\nWHAT IT DOES\n- Presets: IIHF 2026/27 (3x20 stop time, intermissions 15, one 30 s time-out, 5 min 3-on-3 overtime after a 3 min break, shoot-out with 5), NIJB seniors (intermissions 3 and 15), NIJB youth U13 3-on-3 (16 min running time, shift signal every 60 s, penalty shot instead of the box), USA Hockey youth (minors pro rata to the period: 1:00, 1:30 or 2:00, 4 on 4 for single coincidental minors, major plus game misconduct, 60 s time-out), rec / beer league (running time), custom\n- Penalty box per team with shirt numbers: minor, double minor, major, misconduct, game misconduct, match penalty, coincidentals\n- Penalty queue: two on the clock, the rest waits and starts by itself; misconducts and coincidentals do not count for the strength\n- A goal against a short team ends the minor with the least time left (IIHF) or the first one (USA Hockey); a shorthanded goal or a penalty shot ends nothing\n- Same player: the box times add up, a misconduct starts after his other penalties, a second major or misconduct gives a game misconduct\n- Delayed penalty: mark it while play goes on, it is given at the stoppage; a goal by the other team cancels a delayed minor\n- Running time with stop time in the last minutes, or running time at a goal lead in the last period\n- Buzz 10 s before a player may return, at the last minute and at every shift\n- Game report with timeline, penalty minutes and power-play goals; history of 30 games\n- Everything adjustable on the watch and in Garmin Connect; 16 languages\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off by default, for indoor rinks)",
+  "nl": "RefIceHockey is een wedstrijdklok en strafbank voor ijshockeyscheidsrechters. Kies je competitie (IIHF, NIJB senioren, NIJB jeugd 3-tegen-3, USA Hockey jeugd, recreatief) en elke tijd klopt: periodes effectieve of doorlopende tijd, een pauze per overgang, kleine straffen, dubbele kleine straffen, grote straffen, misconducts, time-outs, 3-tegen-3-verlenging en de shoot-out. De klok sluit nooit zelf een periode af: hij telt door na 0:00 en jij sluit af.\n\nSTART zet de klok in één druk stil en weer aan. Eén tik of BACK opent de acties: doelpunt, straf, uitgestelde straf en time-out per team, gelijktijdige straffen, penalty shot, ongedaan maken. De strafbank volgt de regels voor je: maximaal twee straffen per team op de klok, de volgende wacht en start op het moment dat er plek vrijkomt, een powerplay-doelpunt beëindigt de juiste kleine straf (van een dubbele alleen het lopende deel) en een grote straf nooit. De sterkte (5v4, 5v3, 4v4, 4v3 in de verlenging) staat op het hoofdscherm en het horloge trilt als een speler erin mag. De wedstrijd loopt op de wandklok, dus een herstart of een afgedekt scherm kost geen seconde, en hij wordt vastgelegd als ijshockeyactiviteit.\n\nWAT HET DOET\n- Presets: IIHF 2026/27 (3x20 effectief, pauzes 15, één time-out van 30 s, 5 min 3-tegen-3-verlenging na 3 min pauze, shoot-out met 5), NIJB senioren (pauzes 3 en 15), NIJB jeugd U13 3-tegen-3 (16 min doorlopend, wisselsignaal elke 60 s, penalty shot in plaats van de strafbank), USA Hockey jeugd (kleine straffen naar rato van de periode: 1:00, 1:30 of 2:00, 4 tegen 4 bij enkele gelijktijdige kleine straffen, grote straf plus game misconduct, time-out 60 s), recreatief (doorlopende tijd), eigen\n- Strafbank per team met rugnummers: kleine straf, dubbele kleine straf, grote straf, misconduct, game misconduct, matchstraf, gelijktijdige straffen\n- Strafwachtrij: twee op de klok, de rest wacht en start vanzelf; misconducts en gelijktijdige straffen tellen niet mee voor de sterkte\n- Een doelpunt tegen een team met een man minder beëindigt de kleine straf met de minste resttijd (IIHF) of de eerste (USA Hockey); een doelpunt in ondertal of uit een penalty shot beëindigt niets\n- Dezelfde speler: de straftijden tellen op, een misconduct begint na zijn andere straffen, een tweede grote straf of misconduct geeft een game misconduct\n- Uitgestelde straf: markeren terwijl het spel doorgaat, hij wordt gegeven bij de onderbreking; een doelpunt van de tegenstander laat een uitgestelde kleine straf vervallen\n- Doorlopende tijd met effectieve tijd in de laatste minuten, of doorlopende tijd bij een grote voorsprong in de laatste periode\n- Trilsignaal 10 s voordat een speler erin mag, bij de laatste minuut en bij elke wissel\n- Wedstrijdrapport met tijdlijn, strafminuten en powerplay-doelpunten; geschiedenis van 30 wedstrijden\n- Alles instelbaar op het horloge en in Garmin Connect; 16 talen\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (standaard uit, voor overdekte ijsbanen)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/reficehockey.png",
+  "shots": [
+   "assets/shots/reficehockey-1.jpg",
+   "assets/shots/reficehockey-2.jpg",
+   "assets/shots/reficehockey-3.jpg",
+   "assets/shots/reficehockey-4.jpg",
+   "assets/shots/reficehockey-5.jpg"
+  ],
+  "changed": 1796840000000,
   "whatsnew": "",
   "devices": 160,
   "updates": 1
