@@ -2900,6 +2900,36 @@
           "Super Netball, Fast5 and junior rules"
         ]
       ]
+    },
+    "plateful": {
+      "title": "Plateful",
+      "tag": "Calorie and protein tracker",
+      "cat": "health",
+      "id": "1c3df7a3-4057-4c34-b52c-9f26e8187e0d",
+      "pending": true,
+      "accent": "#F88C44",
+      "screens": [
+        [
+          "Calories and protein left today",
+          "With a forecast for the end of the day"
+        ],
+        [
+          "Log food in a few presses",
+          "Favorites, recent food and 129 common foods"
+        ],
+        [
+          "Portions from a quarter to ten",
+          "Calories, protein, carbs and fat for every portion"
+        ],
+        [
+          "A daily budget that grows with activity",
+          "Your base goal plus a share of your active calories"
+        ],
+        [
+          "Trend and history",
+          "30-day trend, weekly averages and 60 days of meals"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3020,6 +3050,7 @@
     "refgaelic",
     "reflacrosse",
     "refwaterpolo",
-    "refnetball"
+    "refnetball",
+    "plateful"
   ]
 }

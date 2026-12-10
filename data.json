@@ -6328,5 +6328,30 @@
   "whatsnew": "",
   "devices": 160,
   "updates": 1
+ },
+ {
+  "id": "1c3df7a3-4057-4c34-b52c-9f26e8187e0d",
+  "slug": "plateful",
+  "name": "Plateful - Calorie & Protein Tracker",
+  "desc": "Plateful is a calorie and protein tracker that works on your watch alone: no phone, no account, no subscription. The big number is what you have left today and the ring shows how much of your budget you have eaten.\nYour budget grows with the active calories your watch measures, your protein goal follows your body weight, and a forecast based on how you usually eat shows how the day will likely end. Log food in a few presses from the built-in library, your favorites or your own meals.\n\nWHAT IT DOES\n- Calories left today in a ring, protein in grams against your goal, carbs and fat if you want them\n- Daily budget: your base goal plus a share (0-100 %) of the active calories your watch measures\n- Protein goal from body weight × grams per kg, or a fixed amount\n- End-of-day forecast from your eating pattern of the last 7 days\n- Library of 129 common foods in 10 categories with portion, calories, protein, carbs and fat\n- Favorites and recent food on top, portions from ¼ to 10, undo and delete\n- Quick add: keypad on touch screens, hundreds, tens and units on buttons, corrections too\n- Your own meals typed in Garmin Connect (name; kcal; protein; carbs; fat)\n- Breakfast, lunch, dinner and snack from the time of day\n- 30-day trend, 7- and 30-day averages, 60 days of history with the meals of each day\n- Glance with calories left and protein, optional evening protein reminder\n- kcal or kJ, kg or lb, 16 languages\n\nWHAT IT NEEDS\n- Your Garmin profile (weight, height, age) for the active calories and the protein goal, or a weight you enter\n- Food values are typical values; the label of your product may differ",
+  "nl": "Plateful is een calorie- en eiwittracker die helemaal op je horloge werkt: geen telefoon, geen account, geen abonnement. Het grote getal is wat je vandaag nog over hebt en de ring laat zien hoeveel van je budget je al hebt gegeten.\nJe budget groeit mee met de actieve calorieën die je horloge meet, je eiwitdoel volgt je lichaamsgewicht en een prognose op basis van hoe je normaal eet laat zien hoe de dag waarschijnlijk eindigt. Log eten in een paar drukken uit de ingebouwde lijst, je favorieten of je eigen maaltijden.\n\nWAT HET DOET\n- Calorieën over vandaag in een ring, eiwit in grammen tegen je doel, koolhydraten en vet als je wilt\n- Dagbudget: je basisdoel plus een deel (0-100 %) van de actieve calorieën die je horloge meet\n- Eiwitdoel uit lichaamsgewicht × gram per kg, of een vaste hoeveelheid\n- Prognose voor het eind van de dag uit je eetpatroon van de laatste 7 dagen\n- Lijst van 129 gangbare producten in 10 categorieën met portie, calorieën, eiwit, koolhydraten en vet\n- Favorieten en recent gegeten bovenaan, porties van ¼ tot 10, ongedaan maken en verwijderen\n- Snel toevoegen: toetsenblok op touchscreens, honderdtallen, tientallen en eenheden op knoppen, ook correcties\n- Eigen maaltijden ingevoerd in Garmin Connect (naam; kcal; eiwit; koolhydraten; vet)\n- Ontbijt, lunch, avondeten en tussendoor op basis van het tijdstip\n- Trend over 30 dagen, gemiddelden over 7 en 30 dagen, 60 dagen geschiedenis met de maaltijden per dag\n- Glance met calorieën over en eiwit, optionele eiwitherinnering 's avonds\n- kcal of kJ, kg of lb, 16 talen\n\nWAT HET NODIG HEEFT\n- Je Garmin-profiel (gewicht, lengte, leeftijd) voor de actieve calorieën en het eiwitdoel, of een gewicht dat je zelf invult\n- Voedingswaarden zijn gangbare waarden; het etiket van jouw product kan afwijken",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "219",
+  "icon": "assets/icons/plateful.png",
+  "shots": [
+   "assets/shots/plateful-1.jpg",
+   "assets/shots/plateful-2.jpg",
+   "assets/shots/plateful-3.jpg",
+   "assets/shots/plateful-4.jpg",
+   "assets/shots/plateful-5.jpg"
+  ],
+  "changed": 1796910557453,
+  "whatsnew": "",
+  "devices": 164,
+  "updates": 1
  }
 ]
