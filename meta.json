@@ -933,6 +933,34 @@
         ]
       ]
     },
+    "mooring": {
+      "title": "Mooring",
+      "tag": "Trigger reset and feelings check-in",
+      "cat": "health",
+      "accent": "#A874EB",
+      "screens": [
+        [
+          "Your day in one ring",
+          "A mark for every check-in, reset and anchor"
+        ],
+        [
+          "Body reset with live heart rate",
+          "A buzz at the start, the middle and the end"
+        ],
+        [
+          "Check in, body first",
+          "Or name the feeling with a feelings wheel"
+        ],
+        [
+          "5-4-3-2-1 grounding",
+          "Count what you can see, touch and hear"
+        ],
+        [
+          "Your last 7 days",
+          "Check-ins, resets and anchors per day"
+        ]
+      ]
+    },
     "stepwise": {
       "title": "Stepwise",
       "tag": "Everyday steps without the workouts",
@@ -2893,6 +2921,7 @@
     "domora",
     "habitless",
     "vagal",
+    "mooring",
     "isobar",
     "cardvault",
     "racecast",
