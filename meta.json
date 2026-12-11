@@ -2288,7 +2288,6 @@
       "tag": "Ham radio license exam trainer",
       "cat": "tools",
       "id": "ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d",
-      "pending": true,
       "accent": "#FFB000",
       "screens": [
         [
@@ -2310,7 +2309,6 @@
       "tag": "Daily queens logic puzzle",
       "cat": "games",
       "id": "f656c417-a4f5-40e5-8ef7-25879d92c52e",
-      "pending": true,
       "accent": "#4F7CFF",
       "screens": [
         [
@@ -2332,7 +2330,6 @@
       "tag": "Decathlon and heptathlon points calculator",
       "cat": "sport",
       "id": "8185f92c-b808-4758-954c-7edb2579df40",
-      "pending": true,
       "accent": "#FF7A45",
       "screens": [
         [
@@ -2354,7 +2351,6 @@
       "tag": "Holding pattern entry and leg timer",
       "cat": "tools",
       "id": "7a90ce1e-8091-4426-9902-f8522debfd88",
-      "pending": true,
       "accent": "#E040FB",
       "screens": [
         [
@@ -2376,7 +2372,6 @@
       "tag": "Golf plays-like distance and where to aim",
       "cat": "sport",
       "id": "5bab4ffd-96c7-4bfd-b5fb-a8c9953d3e51",
-      "pending": true,
       "accent": "#73E98C",
       "screens": [
         [
@@ -2398,7 +2393,6 @@
       "tag": "Beekeeping and varroa planner",
       "cat": "tools",
       "id": "2ef733f1-39bd-4d85-bcde-9684c1119ee3",
-      "pending": true,
       "accent": "#FFB238",
       "screens": [
         [
@@ -2420,7 +2414,6 @@
       "tag": "Rotational grazing planner",
       "cat": "tools",
       "id": "bdaf3929-13f6-4377-96f2-66dfa9458258",
-      "pending": true,
       "accent": "#C3E269",
       "screens": [
         [
@@ -2442,7 +2435,6 @@
       "tag": "Carburetor jetting from air density",
       "cat": "tools",
       "id": "2c9c5294-7c43-4145-98e3-a6f4741e8d86",
-      "pending": true,
       "accent": "#DFB456",
       "screens": [
         [
@@ -2464,7 +2456,6 @@
       "tag": "Block puzzle with an adviser",
       "cat": "games",
       "id": "31ad2dc5-83ea-4c32-8310-9c6b30970e7a",
-      "pending": true,
       "accent": "#2353A7",
       "screens": [
         [
@@ -2486,7 +2477,6 @@
       "tag": "Match clock for rugby union referees",
       "cat": "sport",
       "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
-      "pending": true,
       "accent": "#20E48A",
       "screens": [
         [
@@ -2516,7 +2506,6 @@
       "tag": "Match clock for field hockey umpires",
       "cat": "sport",
       "id": "765241c5-abf4-4a9f-b6e2-ee4645c3292f",
-      "pending": true,
       "accent": "#14AFF2",
       "screens": [
         [
@@ -2546,7 +2535,6 @@
       "tag": "Match clock for handball referees",
       "cat": "sport",
       "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
-      "pending": true,
       "accent": "#22D3C5",
       "screens": [
         [
@@ -2576,7 +2564,6 @@
       "tag": "Match clock for korfball referees",
       "cat": "sport",
       "id": "c69710e1-6cbf-4a7e-801d-c9024bd8dc9e",
-      "pending": true,
       "accent": "#A65EF4",
       "screens": [
         [
@@ -2606,7 +2593,6 @@
       "tag": "Match clock for futsal referees",
       "cat": "sport",
       "id": "7e3b1568-653b-45b8-a988-d6278f5963a4",
-      "pending": true,
       "accent": "#9BEE12",
       "screens": [
         [
@@ -2636,7 +2622,6 @@
       "tag": "Match clock for rugby league referees",
       "cat": "sport",
       "id": "f31acf96-4491-44e2-b2c4-72c561a3a114",
-      "pending": true,
       "accent": "#F22D90",
       "screens": [
         [
@@ -2666,7 +2651,6 @@
       "tag": "Scorer for volleyball referees",
       "cat": "sport",
       "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
-      "pending": true,
       "accent": "#7989F0",
       "screens": [
         [
@@ -2696,7 +2680,6 @@
       "tag": "Game clock for basketball referees",
       "cat": "sport",
       "id": "727d868e-a2c9-4143-8d51-d415471af45c",
-      "pending": true,
       "accent": "#EF621A",
       "screens": [
         [
@@ -2726,7 +2709,6 @@
       "tag": "Game clock for ice hockey referees",
       "cat": "sport",
       "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
-      "pending": true,
       "accent": "#83E2F4",
       "screens": [
         [
@@ -2756,7 +2738,6 @@
       "tag": "Game clock for flag football referees",
       "cat": "sport",
       "id": "25da9963-ba4e-49ad-8254-9f2ed4cd2368",
-      "pending": true,
       "accent": "#6BF2C3",
       "screens": [
         [
@@ -2786,7 +2767,6 @@
       "tag": "Match clock for Gaelic football and hurling referees",
       "cat": "sport",
       "id": "e64361b4-4ac2-41a5-9ee4-a04bb7853e6d",
-      "pending": true,
       "accent": "#F38436",
       "screens": [
         [
@@ -2816,7 +2796,6 @@
       "tag": "Game clock for lacrosse referees",
       "cat": "sport",
       "id": "661423d7-c91e-4ae9-bb34-f1559a394ddc",
-      "pending": true,
       "accent": "#F58C7A",
       "screens": [
         [
@@ -2846,7 +2825,6 @@
       "tag": "Match clock for water polo referees",
       "cat": "sport",
       "id": "e1dc23d2-16e8-4755-b0fc-89769b6b3b85",
-      "pending": true,
       "accent": "#21D4F3",
       "screens": [
         [
@@ -2876,7 +2854,6 @@
       "tag": "Match clock for netball umpires",
       "cat": "sport",
       "id": "00fc1197-cd2d-4b35-895e-31e72f33c50f",
-      "pending": true,
       "accent": "#E666E7",
       "screens": [
         [
@@ -2906,7 +2883,6 @@
       "tag": "Calorie and protein tracker",
       "cat": "health",
       "id": "1c3df7a3-4057-4c34-b52c-9f26e8187e0d",
-      "pending": true,
       "accent": "#F88C44",
       "screens": [
         [
