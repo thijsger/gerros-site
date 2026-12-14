@@ -3386,6 +3386,36 @@
           "Every puzzle is made and checked on the watch"
         ]
       ]
+    },
+    "dirtcast": {
+      "title": "Dirtcast",
+      "tag": "MTB trail conditions",
+      "cat": "sport",
+      "id": "aba2a185-4c92-48a1-8f38-273fa4b0ce1e",
+      "pending": true,
+      "accent": "#FF8A3D",
+      "screens": [
+        [
+          "How wet is your trail?",
+          "A condition estimate from the weather"
+        ],
+        [
+          "Hero dirt or mud",
+          "And when it will be rideable again"
+        ],
+        [
+          "The next three days",
+          "In three-hour steps, frost marked"
+        ],
+        [
+          "Rate your ride",
+          "Wetter, spot on or drier tunes your trail"
+        ],
+        [
+          "Rain and drying in detail",
+          "With soil and cover for every trail"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3523,6 +3553,7 @@
     "threadle",
     "bugcast",
     "offday",
-    "binaro"
+    "binaro",
+    "dirtcast"
   ]
 }

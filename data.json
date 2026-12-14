@@ -6753,5 +6753,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "aba2a185-4c92-48a1-8f38-273fa4b0ce1e",
+  "slug": "dirtcast",
+  "name": "Dirtcast - MTB Trail Conditions",
+  "desc": "Dirtcast estimates whether your local trail is muddy, sticky, hero dirt or dry and dusty right now, and when it will be rideable again. The big number is how wet the trail surface is; the ring and the colour show the class at a glance.\nFor every trail it keeps a small soil bucket: rain from the last 72 hours goes in, evaporation (reference ET0 times a sun and canopy factor) and drainage for sand, loam or clay take it out. Frost and thaw are flagged, and after a ride you can say whether it was wetter or drier than shown, so the estimate learns your trail. It is a condition estimate from weather data, nothing more.\n\nWHAT IT DOES\n- Wetness in %, class (muddy, sticky, hero dirt, dry and dusty) and \"rideable ~15:00\" for the next 3 days\n- Next 3 days as dots in 3-hour steps, past hours hollow, frost marked\n- Up to 6 trails: add one here with GPS, or type a name and place in Garmin Connect\n- Soil (sand, loam, clay) and cover (open, mixed, forest) per trail\n- Rate your ride: wetter, spot on or drier tunes that trail\n- Frozen ground, thaw and frost tonight warnings\n- Details: rain and drying of the last 72 hours, soil, cover, last update\n- Glance with your trail, its class and the next 24 hours, refreshed in the background\n- mm or inch, 12 and 24 hour clock, 16 languages\n\nWHAT IT NEEDS\n- A phone connection for the weather (Open-Meteo, free, no account)\n- GPS once per trail, or a place name in the settings\n- Weather data: Open-Meteo.com (CC BY 4.0)",
+  "nl": "Dirtcast schat of je lokale trail nu modderig, plakkerig, ideaal of droog en stoffig is, en wanneer hij weer rijdbaar is. Het grote getal is hoe nat de bovenlaag is; de ring en de kleur tonen de klasse in één oogopslag.\nVoor elke trail houdt hij een kleine bodememmer bij: regen van de laatste 72 uur gaat erin, verdamping (referentie-ET0 maal een zon- en bladerdakfactor) en drainage voor zand, leem of klei halen het eruit. Vorst en dooi worden gemeld, en na een rit geef je aan of het natter of droger was dan getoond, zodat de schatting je trail leert kennen. Het is een conditie-inschatting uit weerdata, meer niet.\n\nWAT HET DOET\n- Natheid in %, klasse (modderig, plakkerig, ideaal, droog en stoffig) en \"rijdbaar ±15:00\" voor de komende 3 dagen\n- Komende 3 dagen als stippen per 3 uur, voorbije uren hol, vorst gemarkeerd\n- Tot 6 trails: voeg er een toe met GPS, of typ een naam en plaats in Garmin Connect\n- Bodem (zand, leem, klei) en begroeiing (open, gemengd, bos) per trail\n- Beoordeel je rit: natter, klopt of droger stelt die trail bij\n- Meldingen voor bevroren grond, dooi en vorst vannacht\n- Details: regen en opdrogen van de laatste 72 uur, bodem, begroeiing, laatste update\n- Glance met je trail, de klasse en de komende 24 uur, op de achtergrond ververst\n- mm of inch, 12- en 24-uursklok, 16 talen\n\nWAT HET NODIG HEEFT\n- Een telefoonverbinding voor het weer (Open-Meteo, gratis, geen account)\n- Eén keer GPS per trail, of een plaatsnaam in de instellingen\n- Weerdata: Open-Meteo.com (CC BY 4.0)",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/dirtcast.png",
+  "shots": [
+   "assets/shots/dirtcast-1.jpg",
+   "assets/shots/dirtcast-2.jpg",
+   "assets/shots/dirtcast-3.jpg",
+   "assets/shots/dirtcast-4.jpg",
+   "assets/shots/dirtcast-5.jpg"
+  ],
+  "changed": 1797237177321,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
