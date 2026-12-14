@@ -3446,6 +3446,66 @@
           "Every puzzle is made and checked on the watch"
         ]
       ]
+    },
+    "perkilo": {
+      "title": "Perkilo",
+      "tag": "Unit price calculator",
+      "cat": "tools",
+      "id": "a12aa806-a7cd-49c7-84ef-58385cffb1d5",
+      "pending": true,
+      "accent": "#F5C84A",
+      "screens": [
+        [
+          "Which pack is really cheaper?",
+          "Price per kilo for up to four products"
+        ],
+        [
+          "Every product ranked",
+          "With how much more each one costs"
+        ],
+        [
+          "Deals counted in",
+          "1+1 free, 2 for 3, percent off and more"
+        ],
+        [
+          "Too much for the big pack?",
+          "Your usage per week can change the winner"
+        ],
+        [
+          "Type it in at the shelf",
+          "Price and size in a few taps"
+        ]
+      ]
+    },
+    "roadrest": {
+      "title": "Roadrest",
+      "tag": "Break planner for long drives",
+      "cat": "tools",
+      "id": "715c7a8d-3467-4c16-a097-b6f94166a559",
+      "pending": true,
+      "accent": "#3DA9FF",
+      "screens": [
+        [
+          "Plan the breaks of a long drive",
+          "From when you woke up and how you slept"
+        ],
+        [
+          "Your trip at a glance",
+          "Arrival, breaks and the afternoon dip"
+        ],
+        [
+          "Find a better departure time",
+          "The lowest estimated sleepiness in 24 hours"
+        ],
+        [
+          "A reminder for every break",
+          "At least every two hours, earlier when needed"
+        ],
+        [
+          "Stop and rest at a high estimate",
+          "Planning aid. Always stop when you are tired."
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3585,6 +3645,8 @@
     "offday",
     "binaro",
     "dirtcast",
-    "archipel"
+    "archipel",
+    "perkilo",
+    "roadrest"
   ]
 }

@@ -6803,5 +6803,55 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "a12aa806-a7cd-49c7-84ef-58385cffb1d5",
+  "slug": "perkilo",
+  "name": "Perkilo - Unit Price Calculator",
+  "desc": "Perkilo tells you in the shop which pack is really the cheapest. Type the price and size of two to four products and it works out the price per kilo, litre, piece, wash or 100 sheets, ranks them and shows how much cheaper the best one is.\nIt also counts the deals the shelf labels hide, such as 2 for 3, 1+1 free, second half price, percent off, extra content or money off, and with your usage per week and how long a product keeps once opened it shows whether the big pack is still cheaper when you cannot finish it.\n\nWHAT IT DOES\n- Compare 2 to 4 products: price per kg or l, per 100 g or 100 ml, or per oz and fl oz, per piece, per wash and per 100 sheets\n- Sizes in g, kg, oz, lb, ml, cl, l, fl oz, pieces, washes or sheets; multipacks such as 6 x 330 ml; unlike units are flagged, not mixed\n- Deals: multi-buy price, buy x get y free (1+1, 2+1), second item discount, percent off, extra content free, money off\n- Waste model: usage per week, shelf life after opening and unopened, usable amount and effective price per product\n- Ranking with percent dearer than the best, the price up to which the best stays best, savings per year or per purchase\n- Fast entry: keypad on touch watches, digit picker with the buttons; the unit price updates while you type\n- Recent comparisons, a glance with the last result, currency from the watch or your own choice, 16 languages\n\nWHAT IT NEEDS\n- Nothing but the shelf labels: no phone, no account and no internet; everything stays on the watch",
+  "nl": "Perkilo zegt je in de winkel welke verpakking echt het goedkoopst is. Tik prijs en inhoud van twee tot vier producten in en hij rekent de prijs per kilo, liter, stuk, wasbeurt of 100 vel uit, zet ze op volgorde en laat zien hoeveel goedkoper de beste is.\nHij rekent ook de acties mee die het schapkaartje verstopt, zoals 2 voor 3, 1+1 gratis, 2e halve prijs, procent korting, extra inhoud of bedrag korting, en met je verbruik per week en hoe lang iets houdbaar is na openen zie je of de grote verpakking nog goedkoper is als je hem niet op krijgt.\n\nWAT HET DOET\n- Vergelijk 2 tot 4 producten: prijs per kg of l, per 100 g of 100 ml, of per oz en fl oz, per stuk, per wasbeurt en per 100 vel\n- Inhoud in g, kg, oz, lb, ml, cl, l, fl oz, stuks, wasbeurten of vellen; multipakken zoals 6 x 330 ml; verschillende eenheden worden gemeld, niet gemengd\n- Acties: meerdere voor één prijs, x kopen y gratis (1+1, 2+1), korting op de 2e, procent korting, extra inhoud gratis, bedrag korting\n- Verspillingsmodel: verbruik per week, houdbaarheid na openen en dicht, bruikbare hoeveelheid en echte prijs per product\n- Ranglijst met procent duurder dan de beste, de prijs tot waar de beste de beste blijft, besparing per jaar of per aankoop\n- Snel invoeren: toetsenblok op touch-horloges, cijferkiezer met de knoppen; de prijs per eenheid loopt mee terwijl je tikt\n- Recente vergelijkingen, een glance met de laatste uitkomst, valuta van het horloge of zelf gekozen, 16 talen\n\nWAT HET NODIG HEEFT\n- Alleen de schapkaartjes: geen telefoon, geen account en geen internet; alles blijft op het horloge",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/perkilo.png",
+  "shots": [
+   "assets/shots/perkilo-1.jpg",
+   "assets/shots/perkilo-2.jpg",
+   "assets/shots/perkilo-3.jpg",
+   "assets/shots/perkilo-4.jpg",
+   "assets/shots/perkilo-5.jpg"
+  ],
+  "changed": 1797243720434,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
+  "id": "715c7a8d-3467-4c16-a097-b6f94166a559",
+  "slug": "roadrest",
+  "name": "Roadrest - Road Trip Break Planner",
+  "desc": "Roadrest plans the breaks of a long drive from how long you have been awake, how you slept last night and your body clock. Enter your departure, the driving time and when you woke up, and the watch shows a timeline with a break at least every two hours, or earlier when the estimated sleepiness gets high. Planning aid. Always stop when you are tired.\n\nThe estimate comes from the three-process model of alertness by Åkerstedt and Folkard (time awake, body clock and sleep inertia), expressed on the Karolinska Sleepiness Scale from 1 to 9. It is an estimate from times you enter, it measures nothing and it does not tell you that you can drive. During the drive the screen needs no input: a countdown to the next break and a vibration when it is due. At a high estimate it shows Stop and rest with a short nap tip.\n\nWHAT IT DOES\n- Trip plan from departure time, driving time, wake-up time and last night's sleep\n- Break at least every 60 to 120 minutes (your choice), earlier when the estimated KSS reaches 7\n- Sleepiness curve along the trip with the KSS 7 line, flags for the night (02-06) and the afternoon dip (14-16)\n- Best departure time: searches the next 24 hours for the lowest estimated peak\n- Second driver: own wake-up and sleep, swap at every break\n- Drive screen without buttons: countdown, arrival time, vibration when a break is due\n- Break timer with a nap tip of 15-20 minutes at a high estimate\n- Glance: time to the next break, or your planned departure\n- 16 languages\n\nWHAT IT NEEDS\n- No sensors and no phone connection\n- Your usual night comes from the Garmin profile or the settings",
+  "nl": "Roadrest plant de pauzes van een lange rit uit hoe lang je wakker bent, hoe je vannacht sliep en je biologische klok. Vul je vertrektijd, de rijduur en je wektijd in, en het horloge toont een tijdlijn met minstens elke twee uur een pauze, of eerder als de geschatte slaperigheid hoog wordt. Planningshulp. Stop altijd als je moe bent.\n\nDe schatting komt uit het drieprocesmodel van alertheid van Åkerstedt en Folkard (tijd wakker, biologische klok en slaapinertie), uitgedrukt op de Karolinska-slaperigheidsschaal van 1 tot 9. Het is een schatting uit tijden die jij invult, het meet niets en het zegt niet dat je kunt rijden. Tijdens het rijden vraagt het scherm geen bediening: een aftelling tot de volgende pauze en een trilling als die nodig is. Bij een hoge schatting toont het Stop en rust met een tip voor een kort dutje.\n\nWAT HET DOET\n- Ritplan uit vertrektijd, rijduur, wektijd en de slaap van vannacht\n- Pauze minstens elke 60 tot 120 minuten (naar keuze), eerder als de geschatte KSS 7 bereikt\n- Slaperigheidscurve langs de rit met de KSS 7-lijn, vlaggen voor de nacht (02-06) en de middagdip (14-16)\n- Beste vertrektijd: zoekt in de komende 24 uur de laagste geschatte piek\n- Tweede bestuurder: eigen wektijd en slaap, wisselen bij elke pauze\n- Rijscherm zonder knoppen: aftelling, aankomsttijd, trilling als een pauze nodig is\n- Pauzetimer met een tip voor een dutje van 15-20 minuten bij een hoge schatting\n- Glance: tijd tot de volgende pauze, of je geplande vertrek\n- 16 talen\n\nWAT HET NODIG HEEFT\n- Geen sensoren en geen telefoonverbinding\n- Je gewone nacht komt uit het Garmin-profiel of de instellingen",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "214",
+  "icon": "assets/icons/roadrest.png",
+  "shots": [
+   "assets/shots/roadrest-1.jpg",
+   "assets/shots/roadrest-2.jpg",
+   "assets/shots/roadrest-3.jpg",
+   "assets/shots/roadrest-4.jpg",
+   "assets/shots/roadrest-5.jpg"
+  ],
+  "changed": 1797243723325,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
