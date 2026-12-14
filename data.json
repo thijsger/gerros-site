@@ -6528,5 +6528,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "817d2770-08ed-4b81-87ff-8a96e8845c96",
+  "slug": "paddlecast",
+  "name": "Paddlecast - SUP & Kayak Wind Window",
+  "desc": "Paddlecast tells you, hour by hour, how flat the water at your spot is likely to be for your board, kayak or canoe. It turns the wind forecast into a condition estimate for your shore: the wind's share that blows from land to water, the waves that wind can build over your fetch, and your own limits per craft and level.\nThe big number is the score of this hour, the ring shows the next twelve hours in green, orange and red, and a clear hint appears when the wind blows offshore. On the water, Live shows your distance to the shore, whether you are drifting out and how long the way back takes against the wind. It is a planning aid, not a safety guarantee: always look at the water yourself.\n\nWHAT IT DOES\n- Score per hour (0-100) with the reason: wind, gusts, waves, offshore wind, darkness or too little wind\n- Offshore check: the offshore part of the gusts against your shore line, shown as a hint\n- Waves from wind and fetch (SMB/CEM fetch-limited growth), Open-Meteo Marine where the sea model reaches\n- Limits per craft (SUP, kayak, canoe, light-wind wingfoil) and level, each one adjustable\n- Best window of today and tomorrow, sunset and the time you want to be back\n- Wind, gusts and waves for the next 24 hours against your limits\n- Spots with water direction (compass or by hand) and fetch, up to 8\n- Live: distance to the shore, drift trend, time back with headwind, vibration when you drift away, a FIT field with the distance to the shore\n- Glance with the best window left today, kn, Bft, km/h or m/s, 16 languages\n\nWHAT IT NEEDS\n- A phone connection for the forecast (Open-Meteo, no account); without it the watch's own Garmin weather is used\n- GPS for spots and Live; a compass is optional\n- The estimate uses forecasts and simple models; local effects, currents, tides and traffic are not included\n\nWeather data: Open-Meteo.com",
+  "nl": "Paddlecast vertelt je per uur hoe vlak het water op je spot waarschijnlijk is voor je plank, kajak of kano. De app maakt van de windverwachting een conditie-inschatting voor jouw oever: het deel van de wind dat van het land naar het water waait, de golven die die wind over je strijklengte kan opbouwen, en je eigen grenzen per vaartuig en niveau.\nHet grote getal is de score van dit uur, de ring toont de komende twaalf uur in groen, oranje en rood, en er verschijnt een duidelijke hint als de wind aflandig staat. Op het water laat Live je afstand tot de kust zien, of je afdrijft en hoe lang de weg terug tegen de wind duurt. Het is een planningshulp, geen veiligheidsgarantie: kijk altijd zelf naar het water.\n\nWAT HET DOET\n- Score per uur (0-100) met de reden: wind, vlagen, golven, aflandige wind, donker of te weinig wind\n- Aflandig-check: het aflandige deel van de vlagen tegen je kustlijn, als hint\n- Golven uit wind en strijklengte (SMB/CEM), Open-Meteo Marine waar het zeemodel reikt\n- Grenzen per vaartuig (SUP, kajak, kano, wingfoil bij weinig wind) en niveau, elk aan te passen\n- Beste venster van vandaag en morgen, zonsondergang en het tijdstip waarop je terug wilt zijn\n- Wind, vlagen en golven voor de komende 24 uur tegen je grenzen\n- Spots met richting van het water (kompas of met de hand) en strijklengte, tot 8\n- Live: afstand tot de kust, drifttrend, tijd terug met tegenwind, trilling als je afdrijft, een FIT-veld met de afstand tot de kust\n- Glance met het beste venster dat vandaag nog over is, kn, Bft, km/u of m/s, 16 talen\n\nWAT HET NODIG HEEFT\n- Een telefoonverbinding voor de verwachting (Open-Meteo, geen account); zonder verbinding gebruikt de app het Garmin-weer van je horloge\n- GPS voor spots en Live; een kompas is handig maar niet nodig\n- De inschatting gebruikt verwachtingen en eenvoudige modellen; lokale effecten, stroming, getij en verkeer zitten er niet in\n\nWeerdata: Open-Meteo.com",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/paddlecast.png",
+  "shots": [
+   "assets/shots/paddlecast-1.jpg",
+   "assets/shots/paddlecast-2.jpg",
+   "assets/shots/paddlecast-3.jpg",
+   "assets/shots/paddlecast-4.jpg",
+   "assets/shots/paddlecast-5.jpg"
+  ],
+  "changed": 1797219174094,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

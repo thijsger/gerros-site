@@ -3116,6 +3116,36 @@
           "Week by week, within your own limits"
         ]
       ]
+    },
+    "paddlecast": {
+      "title": "Paddlecast",
+      "tag": "SUP and kayak wind window for your spot",
+      "cat": "sport",
+      "id": "817d2770-08ed-4b81-87ff-8a96e8845c96",
+      "pending": true,
+      "accent": "#36E84F",
+      "screens": [
+        [
+          "Wind window for SUP and kayak",
+          "A score for every hour at your spot"
+        ],
+        [
+          "The best hours of the day",
+          "And back on shore before sunset"
+        ],
+        [
+          "Wind, gusts and waves",
+          "Against the limit for your craft and level"
+        ],
+        [
+          "Onshore or offshore",
+          "Wind direction against your shore"
+        ],
+        [
+          "Live on the water",
+          "Distance to shore, drift and the way back"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3244,6 +3274,7 @@
     "restride",
     "queuewise",
     "sendcast",
-    "spellwise"
+    "spellwise",
+    "paddlecast"
   ]
 }
