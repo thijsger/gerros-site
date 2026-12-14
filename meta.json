@@ -3026,6 +3026,36 @@
           "No symptoms: on. Any symptom: stop and consult"
         ]
       ]
+    },
+    "queuewise": {
+      "title": "Queuewise",
+      "tag": "Theme park wait planner with live wait times",
+      "cat": "tools",
+      "id": "806637f3-b6ed-4fdd-ae3b-6b13a51c6ccd",
+      "pending": true,
+      "accent": "#BE5DFA",
+      "screens": [
+        [
+          "The next ride with the shortest wait",
+          "Live wait times and your list in order"
+        ],
+        [
+          "The shortest queues right now",
+          "Live wait times, refreshed every 5 minutes"
+        ],
+        [
+          "Your whole day, planned",
+          "When your list is done, with steps and distance"
+        ],
+        [
+          "Know when to come back",
+          "Rides that get shorter later in the day"
+        ],
+        [
+          "An alert when the queue drops",
+          "Set your own limit for each ride"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3151,6 +3181,7 @@
     "stackwise",
     "gaiwan",
     "offbook",
-    "restride"
+    "restride",
+    "queuewise"
   ]
 }

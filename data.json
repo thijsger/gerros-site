@@ -6453,5 +6453,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "806637f3-b6ed-4fdd-ae3b-6b13a51c6ccd",
+  "slug": "queuewise",
+  "name": "Queuewise - Theme Park Wait Planner",
+  "desc": "Queuewise tells you in the park which ride to do next. It takes the live wait times, the way waits usually rise and fall over the day, and your walk to the next ride, and puts the best next step big on the screen with the reason: shorter than usual, close by, or simply the shortest total time.\nMark the rides you really want as Must do and the ones you would rather skip. Queuewise plans your list two steps ahead, says whether everything fits before closing time, which rides will be clearly shorter later this evening, and buzzes when a ride you watch drops under your limit. It learns the usual waits of each ride over your visits. Powered by Queue-Times.com.\n\nWHAT IT DOES\n- Best next ride with its wait, the walk and the reason, plus a Done button\n- Must do and Rather not per ride; planner with two steps look-ahead over your list\n- Live list of the smartest queues right now, green when shorter than usual\n- Rest of the day: finish time of your list or how many rides still fit before closing\n- Better later: when a ride is predicted to be clearly shorter, for example back at 19:40\n- Alert: vibration when a ride you watch drops under your limit (5-90 min)\n- Down detection: a ride that was open today and stops is shown as down\n- Pause for lunch or a show: the plan starts again at the end of the pause\n- Pin a ride entrance with GPS for better walking times; otherwise the park areas are used\n- Rides done today, steps and distance; glance with the next ride and its wait\n- About 140 parks worldwide, nearest park by GPS, favorites, 16 languages\n\nWHAT IT NEEDS\n- A phone connected via Garmin Connect for the live wait times (refreshed every 5 minutes); without it the app shows the last data and its age\n- GPS only for the nearest park and ride pins\n- Wait times come from Queue-Times.com; predictions are estimates and parks can change times at any moment",
+  "nl": "Queuewise zegt je in het park welke attractie je nu moet doen. De app neemt de live wachttijden, het gebruikelijke verloop over de dag en je looptijd naar de volgende attractie, en zet de beste volgende stap groot op het scherm met de reden: korter dan normaal, dichtbij of gewoon de kortste totale tijd.\nMarkeer de attracties die je echt wilt als Moet en die je liever overslaat als Liever niet. Queuewise plant je lijst twee stappen vooruit, zegt of alles past vóór sluitingstijd, welke attracties later op de avond duidelijk korter zijn en trilt als een attractie die je volgt onder je grens zakt. De app leert de gebruikelijke wachttijd van elke attractie over je bezoeken heen. Powered by Queue-Times.com.\n\nWAT HET DOET\n- Beste volgende attractie met wachttijd, looptijd en reden, plus een knop Gedaan\n- Moet en Liever niet per attractie; planner die twee stappen vooruitkijkt over je lijst\n- Live lijst van de slimste wachtrijen van dit moment, groen als ze korter zijn dan normaal\n- Rest van de dag: eindtijd van je lijst of hoeveel attracties nog passen vóór sluiting\n- Beter later: wanneer een attractie naar verwachting duidelijk korter is, bijvoorbeeld terug om 19:40\n- Melding: trillen als een attractie die je volgt onder je grens zakt (5-90 min)\n- Storingsdetectie: een attractie die vandaag open was en stopt, staat op storing\n- Pauze voor lunch of een show: de planning begint weer aan het eind van de pauze\n- Zet de ingang van een attractie vast met gps voor betere looptijden; anders gebruikt de app de themagebieden\n- Gedane attracties, stappen en afstand van vandaag; glance met de volgende attractie en de wachttijd\n- Zo'n 140 parken wereldwijd, dichtstbijzijnde park via gps, favorieten, 16 talen\n\nWAT HET NODIG HEEFT\n- Een telefoon verbonden via Garmin Connect voor de live wachttijden (elke 5 minuten ververst); zonder telefoon toont de app de laatste gegevens en hun leeftijd\n- Gps alleen voor het dichtstbijzijnde park en vastgezette attracties\n- Wachttijden komen van Queue-Times.com; voorspellingen zijn schattingen en parken kunnen tijden op elk moment wijzigen",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "214",
+  "icon": "assets/icons/queuewise.png",
+  "shots": [
+   "assets/shots/queuewise-1.jpg",
+   "assets/shots/queuewise-2.jpg",
+   "assets/shots/queuewise-3.jpg",
+   "assets/shots/queuewise-4.jpg",
+   "assets/shots/queuewise-5.jpg"
+  ],
+  "changed": 1797213348243,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
