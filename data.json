@@ -6428,5 +6428,30 @@
   "whatsnew": "",
   "devices": 78,
   "updates": 1
+ },
+ {
+  "id": "f60aa5d9-630e-4ccc-b0c6-b184ce59a09e",
+  "slug": "restride",
+  "name": "Restride - Postpartum Return to Running",
+  "desc": "Restride guides your way back from walking to running after giving birth. It follows the phases of the public return-to-running guideline (Goom, Donnelly & Brockwell 2019): walking and pelvic floor first, then low impact, strength, a load test from about week 12, and only then a gentle run-walk build-up to 30 minutes of running.\nAfter every session and again the next morning you check for heaviness, leaking, pain and bleeding. No symptoms: the session counts. Any symptom: the app says stop and consult, sets the plan one step back and, when symptoms are clear or come back, pauses it until you have talked to someone. Not medical advice. Talk to your midwife or pelvic floor physio, especially if you have symptoms.\n\nWHAT IT DOES\n- Birth date and delivery type (vaginal or caesarean, which starts the phases later) give your week and phase\n- Today's plan: walk minutes with pelvic floor, strength days, the load test, run-walk or a rest day\n- Guided sessions with a buzz at every change: run-walk intervals, a pelvic floor timer, a strength round\n- The load test as a guided session: 30 min walk, single-leg stand, single-leg squat, jogging on the spot, bounds, hops and running man, with repetitions counted by the accelerometer\n- 22 run-walk levels from 5 × 1 min to 30 min without a break, each at most 10 % more running\n- Weekly limit: the last 7 days stay within +10 % of the 7 days before\n- Symptom check after each session and the morning after: on, repeat or one step back\n- Breastfeeding or broken sleep: a slower build-up is suggested\n- Pram hint before runs, history of every session, glance with week, phase and today\n- Sessions saved as Garmin activities with laps, 16 languages\n\nWHAT IT NEEDS\n- A watch with an accelerometer; heart rate is recorded by the watch during sessions\n- Your own judgement and the advice of your midwife or pelvic floor physio: the app does not replace them",
+  "nl": "Restride begeleidt je na de bevalling van wandelen terug naar hardlopen. De app volgt de fases uit de openbare return-to-running-richtlijn (Goom, Donnelly & Brockwell 2019): eerst wandelen en bekkenbodem, dan lage impact, kracht, een belastingstest vanaf ongeveer week 12 en pas daarna een rustige run-walk-opbouw naar 30 minuten hardlopen.\nNa elke sessie en de ochtend erna check je op een zwaar gevoel, lekken, pijn en bloedverlies. Geen klachten: de sessie telt. Bij een klacht zegt de app stop en overleg, zet het plan een stap terug en pauzeert het bij duidelijke of terugkerende klachten tot je hebt overlegd. Geen medisch advies. Overleg met je verloskundige of bekkenbodemfysio, zeker bij klachten.\n\nWAT HET DOET\n- Bevallingsdatum en soort bevalling (vaginaal of keizersnede, dan starten de fases later) geven je week en fase\n- Plan voor vandaag: wandelminuten met bekkenbodem, krachtdagen, de belastingstest, run-walk of een rustdag\n- Begeleide sessies met een tril bij elke wissel: run-walk-intervallen, bekkenbodemtimer, krachtronde\n- De belastingstest als begeleide sessie: 30 min wandelen, eenbeensstand, eenbeens squat, joggen op de plaats, sprongen, hoppen en running man, met herhalingen geteld door de versnellingsmeter\n- 22 run-walk-levels van 5 × 1 min tot 30 min aaneen, elk hooguit 10 % meer hardlopen\n- Weeklimiet: de laatste 7 dagen blijven binnen +10 % van de 7 dagen ervoor\n- Klachtencheck na elke sessie en de ochtend erna: vooruit, herhalen of een stap terug\n- Borstvoeding of onderbroken slaap: een rustiger opbouw wordt voorgesteld\n- Kinderwagentip voor het lopen, geschiedenis van elke sessie, glance met week, fase en vandaag\n- Sessies opgeslagen als Garmin-activiteit met rondes, 16 talen\n\nWAT HET NODIG HEEFT\n- Een horloge met versnellingsmeter; je hartslag legt het horloge tijdens sessies vast\n- Je eigen gevoel en het advies van je verloskundige of bekkenbodemfysio: de app vervangt die niet",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "207",
+  "icon": "assets/icons/restride.png",
+  "shots": [
+   "assets/shots/restride-1.jpg",
+   "assets/shots/restride-2.jpg",
+   "assets/shots/restride-3.jpg",
+   "assets/shots/restride-4.jpg",
+   "assets/shots/restride-5.jpg"
+  ],
+  "changed": 1797211832558,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

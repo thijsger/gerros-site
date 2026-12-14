@@ -2996,6 +2996,36 @@
           "How much you know and the run time"
         ]
       ]
+    },
+    "restride": {
+      "title": "Restride",
+      "tag": "Postpartum return to running in phases",
+      "cat": "health",
+      "id": "f60aa5d9-630e-4ccc-b0c6-b184ce59a09e",
+      "pending": true,
+      "accent": "#FA678D",
+      "screens": [
+        [
+          "Back to running after birth",
+          "Today's step in a phased plan"
+        ],
+        [
+          "Run-walk with a buzz at every change",
+          "Intervals, a pelvic floor timer and strength rounds"
+        ],
+        [
+          "Six phases, from walking to running",
+          "Following a public return-to-running guideline"
+        ],
+        [
+          "Build up to 30 minutes of running",
+          "22 levels, each at most 10 % more running"
+        ],
+        [
+          "A check after every session",
+          "No symptoms: on. Any symptom: stop and consult"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3120,6 +3150,7 @@
     "plateful",
     "stackwise",
     "gaiwan",
-    "offbook"
+    "offbook",
+    "restride"
   ]
 }

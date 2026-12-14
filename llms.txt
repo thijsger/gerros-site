@@ -21,7 +21,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 **How is the price built up?** From the hours the brief needs: screens, features, devices and languages. You get one fixed price for the whole scope before anything is built, so the risk of overrun is mine, not yours.
 **Do you do NDAs and invoices?** Yes. GerrOS is a registered Dutch company; you get a proper invoice, VAT reverse-charged for EU businesses.
 
-## Apps (116, all run on the watch without a phone, account or subscription)
+## Apps (117, all run on the watch without a phone, account or subscription)
 
 - [Caffi](https://gerros.app/apps/caffi.html): Caffeine in your body, hour by hour. Health & habits, version 3.2.2, store: https://apps.garmin.com/apps/67e8316b-2d74-46fe-abda-86ba4e7a4188. Rating 4.8/5 from 9 reviews.
 - [Sobr](https://gerros.app/apps/sobr.html): Blood-alcohol estimate with the time you drop under your limit. Health & habits, version 3.6.2, store: https://apps.garmin.com/apps/b20b6df0-5943-48bb-be5e-73b3441253d7. Rating 5.0/5 from 10 reviews.
@@ -139,6 +139,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Stackwise](https://gerros.app/apps/stackwise.html): Memorized deck trainer and calculator for magicians. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/a8d5479e-72f7-4371-99a8-504403b3813e. Status: in review.
 - [Gaiwan](https://gerros.app/apps/gaiwan.html): Tea timer and brew guide for gongfu and western brewing. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/787ea43c-225d-4648-ab41-2fb71cb371ef. Status: in review.
 - [Offbook](https://gerros.app/apps/offbook.html): Line learner for actors with a plan to be off book on time. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/4df6c0b5-85ff-4078-8103-68be53003924. Status: in review.
+- [Restride](https://gerros.app/apps/restride.html): Postpartum return to running in phases. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/f60aa5d9-630e-4ccc-b0c6-b184ce59a09e. Status: in review.
 
 ## Pages
 
