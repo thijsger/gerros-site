@@ -6478,5 +6478,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "a79c32b5-108c-40a8-b24c-c98690b8c672",
+  "slug": "sendcast",
+  "name": "Sendcast - Climbing Conditions & Friction",
+  "desc": "Sendcast estimates how the rock will feel for climbing: hour by hour it scores friction from 0 to 100 and shows whether the wall is likely dry, drying or still wet. Save your sectors with GPS, the direction the wall faces and the rock type, and see the best three hours for today and tomorrow.\nThe score combines rock temperature (air plus sun on the wall), humidity, the gap to the dew point and wind. A drying model follows the rain of the last 72 hours and the evaporation per rock type, with a waiting rule for wet sandstone. It is a condition estimate from weather data, not safety advice: always check the rock yourself and follow local rules.\n\nWHAT IT DOES\n- Friction score 0-100 for this hour in a ring, with dry, drying or wet above it\n- Next 24 hours as a thin line with dots, plus a dry/wet band and sun-on-the-wall dots\n- Best 3-hour window today and tomorrow\n- Sun on the wall: today's times from the position of the sun and the wall direction\n- Drying model from the rain of the last 72 hours and evaporation (ET0) per rock type: sandstone, granite, limestone, other\n- Sandstone rule: after 1 mm of rain or more it counts as wet for at least 24 to 48 hours (\"wet until about 14:00\")\n- Condensation warning when the rock comes close to the dew point\n- Up to 8 sectors: GPS position, wall direction by compass (or by hand), rock type, names in Garmin Connect\n- Glance with your main sector, the score now and the next 12 hours as dots\n- Button to start a Cragday session\n- °C, km/h, mm or °F, mph, in; 16 languages\n\nWHAT IT NEEDS\n- A phone connected through Garmin Connect for the forecast (Open-Meteo, no account)\n- GPS to save a sector; a compass is optional\n- The estimate comes from weather models and cannot see seepage, overhangs or local shade\n\nWeather data: Open-Meteo.com",
+  "nl": "Sendcast schat in hoe de rots aanvoelt om te klimmen: per uur een frictiescore van 0 tot 100 en of de wand waarschijnlijk droog is, opdroogt of nog nat is. Sla je sectoren op met GPS, de richting waar de wand naartoe kijkt en de rotssoort, en zie de beste drie uur van vandaag en morgen.\nDe score combineert de rotstemperatuur (lucht plus zon op de wand), de luchtvochtigheid, de marge tot het dauwpunt en de wind. Een droogmodel volgt de regen van de laatste 72 uur en de verdamping per rotssoort, met een wachtregel voor nat zandsteen. Het is een inschatting van de condities uit weerdata, geen veiligheidsadvies: bekijk de rots altijd zelf en volg de lokale regels.\n\nWAT HET DOET\n- Frictiescore 0-100 voor dit uur in een ring, met droog, droogt op of nat erboven\n- Komende 24 uur als dunne lijn met stippen, plus een droog/nat-band en stippen voor zon op de wand\n- Beste venster van 3 uur vandaag en morgen\n- Zon op de wand: de tijden van vandaag uit de zonnestand en de wandrichting\n- Droogmodel uit de regen van de laatste 72 uur en de verdamping (ET0) per rotssoort: zandsteen, graniet, kalksteen, overig\n- Zandsteenregel: na 1 mm regen of meer telt hij minstens 24 tot 48 uur als nat (\"nat tot ±14:00\")\n- Condenswaarschuwing als de rots dicht bij het dauwpunt komt\n- Tot 8 sectoren: GPS-positie, wandrichting met het kompas (of met de hand), rotssoort, namen in Garmin Connect\n- Glance met je hoofdsector, de score van nu en de komende 12 uur als stippen\n- Knop om een Cragday-sessie te starten\n- °C, km/h, mm of °F, mph, in; 16 talen\n\nWAT HET NODIG HEEFT\n- Een telefoon die via Garmin Connect verbonden is voor de verwachting (Open-Meteo, geen account)\n- GPS om een sector op te slaan; een kompas is optioneel\n- De inschatting komt uit weermodellen en ziet geen sijpelwater, overhangen of lokale schaduw\n\nWeerdata: Open-Meteo.com",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/sendcast.png",
+  "shots": [
+   "assets/shots/sendcast-1.jpg",
+   "assets/shots/sendcast-2.jpg",
+   "assets/shots/sendcast-3.jpg",
+   "assets/shots/sendcast-4.jpg",
+   "assets/shots/sendcast-5.jpg"
+  ],
+  "changed": 1797214723406,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

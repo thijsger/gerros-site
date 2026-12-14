@@ -3056,6 +3056,36 @@
           "Set your own limit for each ride"
         ]
       ]
+    },
+    "sendcast": {
+      "title": "Sendcast",
+      "tag": "Climbing conditions and friction score per sector",
+      "cat": "sport",
+      "id": "a79c32b5-108c-40a8-b24c-c98690b8c672",
+      "pending": true,
+      "accent": "#32E765",
+      "screens": [
+        [
+          "Friction score for your crag",
+          "Hour by hour, from 0 to 100"
+        ],
+        [
+          "The next 24 hours at a glance",
+          "Friction, dry or wet, and sun on the wall"
+        ],
+        [
+          "The best three hours",
+          "For today and tomorrow, per sector"
+        ],
+        [
+          "Wet sandstone gets its own wait",
+          "An estimate of when the rock is dry again"
+        ],
+        [
+          "The numbers behind the score",
+          "Rock and air, humidity, dew point, wind and rain"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3182,6 +3212,7 @@
     "gaiwan",
     "offbook",
     "restride",
-    "queuewise"
+    "queuewise",
+    "sendcast"
   ]
 }
