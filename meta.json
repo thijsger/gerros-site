@@ -2936,6 +2936,36 @@
           "For 2 to 10 hands, plus the next card"
         ]
       ]
+    },
+    "gaiwan": {
+      "title": "Gaiwan",
+      "tag": "Tea timer and brew guide for gongfu and western brewing",
+      "cat": "tools",
+      "id": "787ea43c-225d-4648-ab41-2fb71cb371ef",
+      "pending": true,
+      "accent": "#F6BF4B",
+      "screens": [
+        [
+          "Tea timer for every infusion",
+          "Gongfu and western, infusion by infusion"
+        ],
+        [
+          "It keeps buzzing until you pour",
+          "Also when the app is closed"
+        ],
+        [
+          "Water at the right temperature",
+          "A countdown while the kettle cools to 80 °C"
+        ],
+        [
+          "Boiling point from your altitude",
+          "Wait times for the water at 1600 m"
+        ],
+        [
+          "Brew guide for every kind of tea",
+          "Temperature, time and the step per infusion"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3058,6 +3088,7 @@
     "refwaterpolo",
     "refnetball",
     "plateful",
-    "stackwise"
+    "stackwise",
+    "gaiwan"
   ]
 }
