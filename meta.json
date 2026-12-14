@@ -3146,6 +3146,36 @@
           "Distance to shore, drift and the way back"
         ]
       ]
+    },
+    "kerbside": {
+      "title": "Kerbside",
+      "tag": "Bin day watch face with your collection schedule",
+      "cat": "faces",
+      "id": "a6073afc-4df5-4d2a-944c-2bcbebd7ee20",
+      "pending": true,
+      "accent": "#397FD3",
+      "screens": [
+        [
+          "Which bin goes out tonight",
+          "Your bins on the kerb, in their lid colours"
+        ],
+        [
+          "Still out in the morning",
+          "Until the collection hour you set"
+        ],
+        [
+          "Holidays move the collection",
+          "New Year moves the organic bin to Saturday"
+        ],
+        [
+          "Light, dark and dusk themes",
+          "With heart rate, calories and more"
+        ],
+        [
+          "Your own collection schedule",
+          "Each bin with its own interval, set in Garmin Connect"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3275,6 +3305,7 @@
     "queuewise",
     "sendcast",
     "spellwise",
-    "paddlecast"
+    "paddlecast",
+    "kerbside"
   ]
 }

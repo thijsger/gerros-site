@@ -6553,5 +6553,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "a6073afc-4df5-4d2a-944c-2bcbebd7ee20",
+  "slug": "kerbside",
+  "name": "Kerbside - Bin Day Watch Face",
+  "desc": "Kerbside shows which bin goes out tonight. Under the large time your bins stand on the kerb in their lid colours, with the day of their next collection written on the pavement. From the evening hour you choose, tomorrow's bin rolls to the front and lights up, and the line below says \"TONIGHT: PAPER\". Until the morning collection hour it stays out, so a late night or an early start is covered too.\n\nThe schedule is calculated on the watch. Each bin has its own interval in weeks and one known collection date, with an optional winter interval for schedules such as organic waste every week in summer and every two weeks in winter. When a collection day falls on a public holiday, Kerbside moves it the way your council does: next working day, previous day, the rest of the week one day later, the Saturday after, or cancelled. Your own exceptions from the council calendar can be added as dates.\n\nWHAT IT DOES\n\n- Up to 6 bins: general waste, organic, paper, plastic, glass, garden, recycling and textile, each with its own name and lid colour\n- Interval of 1 to 8 weeks from one known collection date, plus a separate winter interval and the summer months\n- Built-in public holidays for the Netherlands, Belgium, Germany, England and Wales, the United States (6 major holidays), Australia and France, with Easter calculated on the watch\n- Holiday rule: next working day, previous working day, rest of the week one day later, the Saturday after, cancelled or no change\n- Exceptions such as 24-12 → 27-12 (moved), 1-1 (no collection) or 6-1 → x (cancelled)\n- Evening mode from your chosen hour, morning reminder until the collection hour, otherwise the next collection with its weekday\n- Two data fields at the bottom: steps, battery, heart rate, calories, intensity minutes or floors; a field without data is hidden\n- Looks: night, black, dusk and paper; always-on display on AMOLED with only the bin that goes out; 12 or 24 hour clock as set on your watch\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Set up your bins in the Connect IQ app on your phone: type, a known collection date and the interval. Everything is calculated on the watch, without a phone connection, account or internet. Check your council calendar for local changes and add them as exceptions.",
+  "nl": "Kerbside laat zien welke container vanavond buiten moet. Onder de grote tijd staan je containers op de stoep in hun dekselkleur, met op de stoep de dag van hun volgende ophaling. Vanaf het avonduur dat jij kiest rolt de container van morgen naar voren en licht op, en de regel eronder zegt \"VANAVOND: PAPIER\". Tot het ophaaluur 's ochtends blijft hij staan, dus ook een late avond of een vroege start is gedekt.\n\nHet schema wordt op het horloge berekend. Elke container heeft een eigen interval in weken en één bekende ophaaldatum, met een winterinterval voor schema's zoals GFT wekelijks in de zomer en om de twee weken in de winter. Valt een ophaaldag op een feestdag, dan verschuift Kerbside hem zoals je gemeente dat doet: volgende werkdag, de dag ervoor, de rest van de week een dag later, de zaterdag erna of vervallen. Eigen uitzonderingen uit de afvalkalender voeg je toe als datums.\n\nWAT HET DOET\n\n- Tot 6 containers: rest, GFT, papier, PMD, glas, groen, recycling en textiel, elk met een eigen naam en dekselkleur\n- Interval van 1 tot 8 weken vanaf één bekende ophaaldatum, plus een apart winterinterval en de zomermaanden\n- Ingebouwde feestdagen voor Nederland, België, Duitsland, Engeland en Wales, de Verenigde Staten (6 grote feestdagen), Australië en Frankrijk; Pasen wordt op het horloge berekend\n- Feestdagregel: volgende werkdag, vorige werkdag, rest van de week een dag later, de zaterdag erna, vervalt of geen verschuiving\n- Uitzonderingen zoals 24-12 → 27-12 (verplaatst), 1-1 (geen ophaling) of 6-1 → x (vervalt)\n- Avondmodus vanaf het gekozen uur, ochtendherinnering tot het ophaaluur, anders de volgende ophaling met de weekdag\n- Twee gegevens onderaan: stappen, batterij, hartslag, calorieën, intensiteitsminuten of verdiepingen; een gegeven zonder waarde verdwijnt\n- Uiterlijk: nacht, zwart, schemer en papier; always-on op AMOLED met alleen de container die buiten moet; 12 of 24 uur zoals op je horloge\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Stel je containers in via de Connect IQ-app op je telefoon: soort, een bekende ophaaldatum en het interval. Alles wordt op het horloge berekend, zonder telefoonverbinding, account of internet. Kijk in de afvalkalender van je gemeente voor lokale wijzigingen en voeg ze toe als uitzondering.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "172",
+  "icon": "assets/icons/kerbside.png",
+  "shots": [
+   "assets/shots/kerbside-1.jpg",
+   "assets/shots/kerbside-2.jpg",
+   "assets/shots/kerbside-3.jpg",
+   "assets/shots/kerbside-4.jpg",
+   "assets/shots/kerbside-5.jpg"
+  ],
+  "changed": 1797220565725,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
  }
 ]
