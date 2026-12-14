@@ -3356,6 +3356,36 @@
           "Dimmed time and countdown on AMOLED"
         ]
       ]
+    },
+    "binaro": {
+      "title": "Binaro",
+      "tag": "Daily binary puzzle",
+      "cat": "games",
+      "id": "2c2488ba-4600-4c74-ae8c-36bca0d5a110",
+      "pending": true,
+      "accent": "#FFB23F",
+      "screens": [
+        [
+          "A new binary puzzle every day",
+          "Dots and rings, the same for everyone"
+        ],
+        [
+          "Fill every cell",
+          "Never three of the same in a row"
+        ],
+        [
+          "A hint that names the rule",
+          "Learn the logic step by step"
+        ],
+        [
+          "Keep your streak going",
+          "Days in a row, best times and an archive"
+        ],
+        [
+          "Exactly one solution",
+          "Every puzzle is made and checked on the watch"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3492,6 +3522,7 @@
     "lyewise",
     "threadle",
     "bugcast",
-    "offday"
+    "offday",
+    "binaro"
   ]
 }

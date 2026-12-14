@@ -6728,5 +6728,30 @@
   "whatsnew": "",
   "devices": 77,
   "updates": 1
+ },
+ {
+  "id": "2c2488ba-4600-4c74-ae8c-36bca0d5a110",
+  "slug": "binaro",
+  "name": "Binaro - Binary Puzzle (Takuzu, Binairo)",
+  "desc": "Binaro is a daily binary logic puzzle for your watch. Fill the grid with dots and rings: never three of the same in a row, as many of each in every line, and in the Signs mode follow the = and × signs between cells. Every day there is a new puzzle, the same for everyone, and every puzzle has exactly one solution that you can reach without guessing.\nThe watch makes each puzzle itself from the date and proves it is unique before you play. Stuck? A hint names the rule that works right now and points at the cell; ask again and it fills it in. Your streak, best times and error-free solves are kept on the watch.\n\nWHAT IT DOES\n- Daily puzzle: Signs 6×6 (with = and ×) or classic 6×6 and 8×8, easier on Monday, harder towards the weekend\n- Archive of the last five weeks: catch up a missed day or look at a solved one\n- Free play: Signs 6×6, classic 6×6, 8×8 and 10×10 (10×10 on screens from 390 px), easy, medium or hard (10×10 easy or medium)\n- Hints from your own board: the wrong cell first, then pair, gap, count, sign, line logic, sign chain or twin lines\n- Rule breaks in red (optional), undo, start over, skip\n- Streak, best time per mode, error-free badge (no hint, no rule broken)\n- Tap to play on touch screens; row and cell cursor with the buttons\n- Dots and rings or 1 and 0, glance with today's puzzle or your time, 16 languages\n\nWHAT IT NEEDS\n- Nothing: no phone, no account, no internet",
+  "nl": "Binaro is een dagelijkse binaire logische puzzel voor je horloge. Vul het raster met stippen en ringen: nooit drie dezelfde op een rij, evenveel van elk in elke rij en kolom, en in de Tekens-variant volg je de tekens = en × tussen de vakjes. Elke dag is er een nieuwe puzzel, voor iedereen dezelfde, en elke puzzel heeft precies één oplossing die je zonder gokken vindt.\nHet horloge maakt elke puzzel zelf uit de datum en bewijst dat hij uniek is voordat je speelt. Vast? Een hint noemt de regel die nu werkt en wijst het vakje aan; vraag nog eens en hij vult het in. Je reeks, beste tijden en foutloze oplossingen blijven op je horloge.\n\nWAT HET DOET\n- Dagpuzzel: Tekens 6×6 met tekens = en × of klassiek 6×6 en 8×8, makkelijker op maandag, lastiger richting het weekend\n- Archief van de laatste vijf weken: een gemiste dag inhalen of een opgeloste bekijken\n- Vrij spelen: Tekens 6×6, klassiek 6×6, 8×8 en 10×10 (10×10 op schermen vanaf 390 px), makkelijk, gemiddeld of lastig (10×10 makkelijk of gemiddeld)\n- Hints vanaf je eigen bord: eerst het foute vakje, dan paar, gat, tellen, teken, rijlogica, tekenketen of dubbele rij\n- Regelbreuken in rood (instelbaar), ongedaan maken, opnieuw beginnen, overslaan\n- Reeks, beste tijd per variant, foutloos-badge (geen hint, geen regel gebroken)\n- Tikken op aanraakschermen; rij- en vakjescursor met de knoppen\n- Stippen en ringen of 1 en 0, glance met de puzzel van vandaag of je tijd, 16 talen\n\nWAT HET NODIG HEEFT\n- Niets: geen telefoon, geen account, geen internet",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/binaro.png",
+  "shots": [
+   "assets/shots/binaro-1.jpg",
+   "assets/shots/binaro-2.jpg",
+   "assets/shots/binaro-3.jpg",
+   "assets/shots/binaro-4.jpg",
+   "assets/shots/binaro-5.jpg"
+  ],
+  "changed": 1797232994366,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
