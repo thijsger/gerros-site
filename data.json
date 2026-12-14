@@ -6403,5 +6403,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "4df6c0b5-85ff-4078-8103-68be53003924",
+  "slug": "offbook",
+  "name": "Offbook - Line Learner for Actors",
+  "desc": "Offbook helps you learn your lines for a play, musical, speech or poem. Paste your script in Garmin Connect, pick your character, and the watch shows each cue: you say your line in your head, turn it over and grade yourself. Lines you know come back less often, lines you miss come back soon.\nSet your off-book date and Offbook plans the rest: how many new lines a day, how many reviews that brings, and whether it still fits in your day. The hint fades with you: first the whole line, then the first letter of every word, then only the start, then nothing.\n\nWHAT IT DOES\n- Cue on screen, your line hidden: Got it, Shaky or Missed\n- Spaced repetition (FSRS) per line with a recall goal of 80 to 95 %\n- Cue ladder per line: whole line, first letters, first three letters, blank\n- Off-book planner: new lines a day, reviews a day, minutes a day, recall on the day, warning when it no longer fits\n- Premiere countdown after the off-book date\n- Modes: Today, Learn new, Review, Run the scene, First letters, 2-minute sprint\n- Up to 8 scenes; your character found by name, also several roles\n- Scene info: lines, speeches, playing time from your speaking speed, what arrived from the phone\n- Weakest scenes first, progress, streak and right answers over 30 days\n- Glance: lines to do today and days to off book\n- Optional: a quick wrist flick shows the line, a buzz marks your turn when running a scene\n- 16 languages, works without phone after the text is on the watch\n\nWHAT IT NEEDS\n- The Garmin Connect app on your phone to paste the script: per scene a name and three text parts of up to 1000 characters each\n- Script as ANNA: line | BOB: line (names in capitals also work without |), or cue || your line pairs, or plain text for a speech or poem",
+  "nl": "Offbook helpt je je tekst te leren voor toneel, musical, een speech of een gedicht. Plak je script in Garmin Connect, kies je personage, en het horloge toont elke cue: jij zegt je regel in je hoofd, draait om en beoordeelt jezelf. Regels die je kent komen minder vaak terug, regels die je mist komen snel terug.\nKies je off-bookdatum en Offbook plant de rest: hoeveel nieuwe regels per dag, hoeveel herhalingen dat oplevert en of het nog in je dag past. De hint verdwijnt mee: eerst de hele regel, dan de eerste letter van elk woord, dan alleen het begin, dan niets.\n\nWAT HET DOET\n- Cue op het scherm, je regel verborgen: Goed, Twijfel of Gemist\n- Gespreide herhaling (FSRS) per regel met een kennisdoel van 80 tot 95 %\n- Cue-ladder per regel: hele regel, eerste letters, drie beginletters, leeg\n- Off-bookplanner: nieuwe regels per dag, herhalingen per dag, minuten per dag, kennis op de dag, waarschuwing als het niet meer past\n- Aftellen naar de première na de off-bookdatum\n- Modi: Vandaag, Nieuwe leren, Herhalen, Scène doorlopen, Eerste letters, sprint van 2 minuten\n- Tot 8 scènes; je personage gevonden op naam, ook meerdere rollen\n- Scène-info: regels, beurten, speelduur uit je spreektempo, wat er van de telefoon is aangekomen\n- Zwakste scènes eerst, voortgang, reeks en goede antwoorden over 30 dagen\n- Glance: regels te doen vandaag en dagen tot off book\n- Optioneel: een polsdraai toont de regel, een tril markeert jouw beurt bij doorlopen\n- 16 talen, werkt zonder telefoon zodra de tekst op het horloge staat\n\nWAT HET NODIG HEEFT\n- De Garmin Connect-app op je telefoon om het script te plakken: per scène een naam en drie tekstdelen van elk tot 1000 tekens\n- Script als ANNA: regel | BOB: regel (namen in hoofdletters werken ook zonder |), of paren cue || jouw regel, of platte tekst voor een speech of gedicht",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "202",
+  "icon": "assets/icons/offbook.png",
+  "shots": [
+   "assets/shots/offbook-1.jpg",
+   "assets/shots/offbook-2.jpg",
+   "assets/shots/offbook-3.jpg",
+   "assets/shots/offbook-4.jpg",
+   "assets/shots/offbook-5.jpg"
+  ],
+  "changed": 1797210618497,
+  "whatsnew": "",
+  "devices": 78,
+  "updates": 1
  }
 ]

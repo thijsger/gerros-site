@@ -2966,6 +2966,36 @@
           "Temperature, time and the step per infusion"
         ]
       ]
+    },
+    "offbook": {
+      "title": "Offbook",
+      "tag": "Line learner for actors with a plan to be off book on time",
+      "cat": "tools",
+      "id": "4df6c0b5-85ff-4078-8103-68be53003924",
+      "pending": true,
+      "accent": "#9E63C7",
+      "screens": [
+        [
+          "Learn your lines by the deadline",
+          "Today's lines and your off-book date"
+        ],
+        [
+          "The cue, then your line",
+          "First letters as a hint until you know it"
+        ],
+        [
+          "Your line after the cue",
+          "Long speeches scroll, word for word"
+        ],
+        [
+          "A plan to be off book on time",
+          "New lines and reviews for every day"
+        ],
+        [
+          "Every scene at a glance",
+          "How much you know and the run time"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3089,6 +3119,7 @@
     "refnetball",
     "plateful",
     "stackwise",
-    "gaiwan"
+    "gaiwan",
+    "offbook"
   ]
 }
