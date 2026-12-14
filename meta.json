@@ -3236,6 +3236,36 @@
           "Grams per kilo of body weight, with the guidelines"
         ]
       ]
+    },
+    "lyewise": {
+      "title": "Lyewise",
+      "tag": "Soap lye calculator with make mode and cure planner",
+      "cat": "tools",
+      "id": "64957059-1718-4fd1-af9b-a71b487d1121",
+      "pending": true,
+      "accent": "#B07CFF",
+      "screens": [
+        [
+          "Lye and water for your recipe",
+          "NaOH, KOH or both, in grams or ounces"
+        ],
+        [
+          "Safety before every batch",
+          "Goggles, gloves and always lye into water"
+        ],
+        [
+          "Step by step through the batch",
+          "With timers for cooling and blending"
+        ],
+        [
+          "Bar numbers from your oils",
+          "Hardness, cleansing and INS with the usual ranges"
+        ],
+        [
+          "Count down the cure",
+          "Weigh a test bar until the weight is stable"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3368,6 +3398,7 @@
     "paddlecast",
     "kerbside",
     "swishline",
-    "carbload"
+    "carbload",
+    "lyewise"
   ]
 }

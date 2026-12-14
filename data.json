@@ -6628,5 +6628,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "64957059-1718-4fd1-af9b-a71b487d1121",
+  "slug": "lyewise",
+  "name": "Lyewise - Soap Lye Calculator",
+  "desc": "Lyewise is a soap calculator for cold and hot process soap making: choose your oils and your mold, and it works out the lye (NaOH, KOH or both), the water and every oil in grams or ounces, walks you through the batch step by step and counts down the cure.\nLye is caustic. Wear goggles and gloves, and always add the lye to the water, never the water to the lye. Lyewise shows these rules before every batch. Check every recipe with a second calculator before you make it; the lye values come from the SoapCalc oil table.\n\nWHAT IT DOES\n- 44 oils, butters, fats and waxes with SAP values for NaOH and KOH\n- Lye from the recipe: superfat 0-20 %, NaOH, KOH (purity 80-100 %, default 90 %) or dual lye with your own KOH share\n- Water as lye concentration, water : lye ratio or % of the oils\n- Batch size in grams of oils, or from your mold: box or cylinder (the 0.40 oz per cubic inch rule)\n- The SoapCalc property numbers from the fatty acids: hardness, cleansing, conditioning, bubbly, creamy, iodine and INS, with the usual ranges\n- Seven ready recipes (classic, palm-free, castile, bastille, lard, tallow, liquid soap), six of your own on the watch and three typed in Garmin Connect\n- Make mode: safety check, then water, lye and each oil in order with the running total on the scale (tare-friendly), melting, temperatures, stick blending to trace, pouring\n- Timers: lye cooling, a stick blend stopwatch, gel phase and unmolding (24-48 h), with an alert when the app is closed\n- Batch log with a cure planner: 4-6 weeks, longer for mostly olive oil; weigh a test bar now and then and Lyewise shows when the weight is stable\n- Glance: \"Batch 3 · Ready Fri 9 Jan\" or the running timer\n- g or oz, °C or °F, 16 languages\n\nWHAT IT NEEDS\n- A kitchen scale: Lyewise calculates and times, it does not weigh\n- The alert with the app closed uses the watch's notifications",
+  "nl": "Lyewise is een zeepcalculator voor de koude en de warme methode: kies je oliën en je vorm, en hij rekent de loog (NaOH, KOH of allebei), het water en elke olie uit in gram of ounce, leidt je stap voor stap door de batch en telt de rijptijd af.\nLoog is bijtend. Draag een bril en handschoenen, en doe altijd de loog in het water, nooit het water bij de loog. Lyewise toont deze regels voor elke batch. Controleer elk recept met een tweede calculator voordat je het maakt; de loogwaarden komen uit de olietabel van SoapCalc.\n\nWAT HET DOET\n- 44 oliën, boters, vetten en wassen met verzepingsgetallen voor NaOH en KOH\n- Loog uit het recept: overvet 0-20 %, NaOH, KOH (zuiverheid 80-100 %, standaard 90 %) of dubbele loog met je eigen KOH-aandeel\n- Water als loogconcentratie, water : loog-verhouding of % van de olie\n- Batchgrootte in gram olie, of uit je vorm: rechthoek of cilinder (de regel van 0,40 oz per kubieke inch)\n- De eigenschapsgetallen van SoapCalc uit de vetzuren: hardheid, reinigend, verzorgend, schuim, romig, jodium en INS, met de gangbare bereiken\n- Zeven kant-en-klare recepten (klassiek, palmvrij, castille, bastille, reuzel, talg, vloeibare zeep), zes eigen recepten op het horloge en drie getypt in Garmin Connect\n- Maakmodus: veiligheidscheck, dan water, loog en elke olie op volgorde met het totaal op de weegschaal (tarra-vriendelijk), smelten, temperaturen, staafmixen tot trace, gieten\n- Timers: loog afkoelen, stopwatch voor het staafmixen, gelfase en uitvormen (24-48 u), met een melding als de app dicht is\n- Batchlog met rijpplanner: 4-6 weken, langer bij vooral olijfolie; weeg af en toe een proefstuk en Lyewise laat zien wanneer het gewicht stabiel is\n- Glance: \"Batch 3 · Klaar vr 9 jan\" of de lopende timer\n- g of oz, °C of °F, 16 talen\n\nWAT HET NODIG HEEFT\n- Een keukenweegschaal: Lyewise rekent en timet, maar weegt niet\n- De melding met de app dicht gebruikt de meldingen van het horloge",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/lyewise.png",
+  "shots": [
+   "assets/shots/lyewise-1.jpg",
+   "assets/shots/lyewise-2.jpg",
+   "assets/shots/lyewise-3.jpg",
+   "assets/shots/lyewise-4.jpg",
+   "assets/shots/lyewise-5.jpg"
+  ],
+  "changed": 1797226839022,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
