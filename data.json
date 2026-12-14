@@ -6603,5 +6603,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "6e82099e-7b16-40e0-a1f7-7c06733ade2f",
+  "slug": "carbload",
+  "name": "Carbload - Carb Loading Planner",
+  "desc": "Carbload plans the carb loading before your marathon, triathlon, gran fondo or ultra on your watch alone: no phone, no account, no subscription. Set the race date and start time, and Carbload suggests how many grams of carbohydrate to eat at each meal of the last 24 to 72 hours, plus a race breakfast a few hours before the start.\nThe big number is what you ate today, the ring shows how much of today's plan that is, and one line tells you the next meal. A simple glycogen model estimates how full your stores are and what you may reach by the start, taking taper training from your watch into account. A scale check compares your morning weight with the water that stored glycogen binds.\n\nWHAT IT DOES\n- Daily target from your body weight: 10 g/kg by default, adjustable from 6 to 12 g/kg\n- Loading window of 24, 36, 48 or 72 hours and 4 to 8 meals a day, all adjustable\n- Grams per meal, with what is left spread over the meals still to come\n- Race breakfast: 1 to 4 g/kg, 1 to 4 hours before the start (default 2 g/kg, 3 h)\n- Log in grams or from a list of 24 loading foods with portions and a low-fibre note, plus your own foods\n- Glycogen estimate now and at the start, with a thin curve over the whole window\n- Taper training from the watch or added by hand, scale check with expected weight change\n- Glance with grams today, today's plan and the hours to the start, 16 languages\n\nWHAT IT NEEDS\n- Your Garmin profile (weight, height, age, sex) or a weight you enter\n- The glycogen figures come from a model: an estimate, not a measurement. Carbload is a planning aid, not medical advice",
+  "nl": "Carbload plant het koolhydraatstapelen vóór je marathon, triatlon, gran fondo of ultra helemaal op je horloge: geen telefoon, geen account, geen abonnement. Stel de datum en starttijd van je wedstrijd in en Carbload stelt voor hoeveel gram koolhydraten je bij elke maaltijd van de laatste 24 tot 72 uur eet, plus een wedstrijdontbijt een paar uur voor de start.\nHet grote getal is wat je vandaag at, de ring laat zien hoeveel van het plan van vandaag dat is en één regel noemt de volgende maaltijd. Een eenvoudig glycogeenmodel schat hoe vol je voorraad is en wat je bij de start kunt halen, met de taper-trainingen van je horloge erin. Een weegcheck vergelijkt je ochtendgewicht met het water dat opgeslagen glycogeen vasthoudt.\n\nWAT HET DOET\n- Dagdoel uit je lichaamsgewicht: standaard 10 g/kg, instelbaar van 6 tot 12 g/kg\n- Stapelperiode van 24, 36, 48 of 72 uur en 4 tot 8 maaltijden per dag, alles instelbaar\n- Grammen per maaltijd, met wat overblijft verdeeld over de maaltijden die nog komen\n- Wedstrijdontbijt: 1 tot 4 g/kg, 1 tot 4 uur voor de start (standaard 2 g/kg, 3 u)\n- Loggen in grammen of uit een lijst van 24 stapelproducten met porties en een vezelarm-notitie, plus je eigen voeding\n- Glycogeenschatting nu en bij de start, met een dunne lijn over de hele periode\n- Taper-trainingen van het horloge of met de hand, weegcheck met verwachte gewichtsverandering\n- Glance met grammen vandaag, het plan van vandaag en de uren tot de start, 16 talen\n\nWAT HET NODIG HEEFT\n- Je Garmin-profiel (gewicht, lengte, leeftijd, geslacht) of een gewicht dat je zelf invult\n- De glycogeencijfers komen uit een model: een schatting, geen meting. Carbload is een planningshulp, geen medisch advies",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "207",
+  "icon": "assets/icons/carbload.png",
+  "shots": [
+   "assets/shots/carbload-1.jpg",
+   "assets/shots/carbload-2.jpg",
+   "assets/shots/carbload-3.jpg",
+   "assets/shots/carbload-4.jpg",
+   "assets/shots/carbload-5.jpg"
+  ],
+  "changed": 1797225564697,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

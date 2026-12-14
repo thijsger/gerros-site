@@ -3206,6 +3206,36 @@
           "Shots spread over your weak spots"
         ]
       ]
+    },
+    "carbload": {
+      "title": "Carbload",
+      "tag": "Carb loading planner for your race",
+      "cat": "health",
+      "id": "6e82099e-7b16-40e0-a1f7-7c06733ade2f",
+      "pending": true,
+      "accent": "#FFB000",
+      "screens": [
+        [
+          "Today's carbs at a glance",
+          "With the next meal from your plan"
+        ],
+        [
+          "Grams for every meal",
+          "Carbload suggests a plan up to your race"
+        ],
+        [
+          "Glycogen as a model estimate",
+          "From now to the start of your race"
+        ],
+        [
+          "Race breakfast",
+          "Suggested grams and time before the start"
+        ],
+        [
+          "Your daily target",
+          "Grams per kilo of body weight, with the guidelines"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3337,6 +3367,7 @@
     "spellwise",
     "paddlecast",
     "kerbside",
-    "swishline"
+    "swishline",
+    "carbload"
   ]
 }
