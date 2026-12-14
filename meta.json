@@ -3176,6 +3176,36 @@
           "Each bin with its own interval, set in Garmin Connect"
         ]
       ]
+    },
+    "swishline": {
+      "title": "Swishline",
+      "tag": "Basketball shooting tracker",
+      "cat": "sport",
+      "id": "d7f25ff6-b1ee-4afd-98e0-3d84547ae627",
+      "pending": true,
+      "accent": "#FF8A3D",
+      "screens": [
+        [
+          "Your weakest spot at a glance",
+          "Shooting percentage over 30 days"
+        ],
+        [
+          "Your shooting map",
+          "Every spot against your own average"
+        ],
+        [
+          "One tap per shot",
+          "Make or miss, spot by spot"
+        ],
+        [
+          "Free throws toward your goal",
+          "With a trend for when you get there"
+        ],
+        [
+          "Today's drill",
+          "Shots spread over your weak spots"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3306,6 +3336,7 @@
     "sendcast",
     "spellwise",
     "paddlecast",
-    "kerbside"
+    "kerbside",
+    "swishline"
   ]
 }

@@ -6578,5 +6578,30 @@
   "whatsnew": "",
   "devices": 77,
   "updates": 1
+ },
+ {
+  "id": "d7f25ff6-b1ee-4afd-98e0-3d84547ae627",
+  "slug": "swishline",
+  "name": "Swishline - Basketball Shooting Tracker",
+  "desc": "Swishline is a basketball shooting tracker for your practice sessions. Pick a spot on the court, log every make or miss with one tap or one button press, and the app shows where you are really weak and what to practise today.\nEvery spot gets a make percentage that leans toward your own average while it has only a few shots, with a likely range around it, so one lucky afternoon does not fool you. Today's drill spreads its shots over your weak and uncertain spots, and the free-throw page tells you when you will likely reach your goal at your current pace.\n\nWHAT IT DOES\n- Half court with 7, 9 or 11 spots: free throw, five mid-range spots and five three-point spots\n- Aim, then confirm: tap a spot (or UP/DOWN), tap again (or START) to choose it\n- Make and miss with one tap on touch watches, START and BACK on button watches\n- Drills: free shooting, free throws, around the arc, catch and shoot against the clock, today's drill\n- Make % per spot with a likely range (80 %), heatmap of each session and of the last 30 days\n- eFG % (a three counts 1.5 makes), weakest and strongest spot\n- Today's drill: shots go to weak and uncertain spots (Thompson sampling), in blocks of 5\n- Free-throw goal forecast: \"75 % in 2-4 weeks\" from the trend of your daily free throws\n- Fatigue: make % by session minute and by heart rate, marked clear or not clear yet\n- Streaks and hot-hand check: make % after a make versus after a miss\n- Sessions saved as a basketball activity with make %, eFG and free-throw % fields\n- Optional shot detection with the motion sensor (beta, a help and not a counter)\n- History of 30 sessions, 90 days of statistics, glance with your free-throw % of the last 7 days\n- 16 languages\n\nWHAT IT NEEDS\n- Heart rate for the heart-rate part of the fatigue page (optional)\n- You log makes and misses yourself; the app does not see the ball. A training aid, not a coach",
+  "nl": "Swishline is een schiettracker voor je basketbaltraining. Kies een plek op het veld, log elk raak of mis schot met één tik of één knopdruk, en de app laat zien waar je echt zwak bent en wat je vandaag moet oefenen.\nElke plek krijgt een raakpercentage dat naar je eigen gemiddelde leunt zolang er weinig schoten zijn, met een waarschijnlijke marge eromheen, zodat één gelukkige middag je niet misleidt. De training van vandaag verdeelt de schoten over je zwakke en onzekere plekken, en de pagina vrije worpen vertelt wanneer je je doel bij dit tempo waarschijnlijk haalt.\n\nWAT HET DOET\n- Half veld met 7, 9 of 11 plekken: vrije worp, vijf middenafstand-plekken en vijf driepuntsplekken\n- Richten, dan bevestigen: tik een plek (of OMHOOG/OMLAAG), tik nog eens (of START) om hem te kiezen\n- Raak en mis met één tik op touchhorloges, START en TERUG op knophorloges\n- Oefeningen: vrij schieten, vrije worpen, rondje rond de boog, catch-and-shoot tegen de klok, training van vandaag\n- Raak-% per plek met waarschijnlijke marge (80 %), heatmap per sessie en over 30 dagen\n- eFG % (een driepunter telt als 1,5 keer raak), zwakste en sterkste plek\n- Training van vandaag: schoten gaan naar zwakke en onzekere plekken (Thompson-sampling), in blokken van 5\n- Prognose vrije worpen: \"75 % over 2-4 weken\" uit de trend van je dagelijkse vrije worpen\n- Vermoeidheid: raak-% per sessieminuut en per hartslag, met duidelijk of nog onduidelijk\n- Reeksen en hot-hand-check: raak-% na een raak schot tegenover na een mis\n- Sessies opgeslagen als basketbalactiviteit met velden raak-%, eFG en vrije-worp-%\n- Optionele schotdetectie met de bewegingssensor (bèta, een hulp en geen teller)\n- Geschiedenis van 30 sessies, 90 dagen statistiek, glance met je vrije-worp-% van de laatste 7 dagen\n- 16 talen\n\nWAT HET NODIG HEEFT\n- Hartslag voor het hartslagdeel van de vermoeidheidspagina (optioneel)\n- Je logt raak en mis zelf; de app ziet de bal niet. Een trainingshulp, geen coach",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/swishline.png",
+  "shots": [
+   "assets/shots/swishline-1.jpg",
+   "assets/shots/swishline-2.jpg",
+   "assets/shots/swishline-3.jpg",
+   "assets/shots/swishline-4.jpg",
+   "assets/shots/swishline-5.jpg"
+  ],
+  "changed": 1797222105633,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
