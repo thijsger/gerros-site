@@ -21,7 +21,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 **How is the price built up?** From the hours the brief needs: screens, features, devices and languages. You get one fixed price for the whole scope before anything is built, so the risk of overrun is mine, not yours.
 **Do you do NDAs and invoices?** Yes. GerrOS is a registered Dutch company; you get a proper invoice, VAT reverse-charged for EU businesses.
 
-## Apps (119, all run on the watch without a phone, account or subscription)
+## Apps (120, all run on the watch without a phone, account or subscription)
 
 - [Caffi](https://gerros.app/apps/caffi.html): Caffeine in your body, hour by hour. Health & habits, version 3.2.2, store: https://apps.garmin.com/apps/67e8316b-2d74-46fe-abda-86ba4e7a4188. Rating 4.8/5 from 9 reviews.
 - [Sobr](https://gerros.app/apps/sobr.html): Blood-alcohol estimate with the time you drop under your limit. Health & habits, version 3.6.2, store: https://apps.garmin.com/apps/b20b6df0-5943-48bb-be5e-73b3441253d7. Rating 5.0/5 from 10 reviews.
@@ -142,6 +142,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Restride](https://gerros.app/apps/restride.html): Postpartum return to running in phases. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/f60aa5d9-630e-4ccc-b0c6-b184ce59a09e. Status: in review.
 - [Queuewise](https://gerros.app/apps/queuewise.html): Theme park wait planner with live wait times. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/806637f3-b6ed-4fdd-ae3b-6b13a51c6ccd. Status: in review.
 - [Sendcast](https://gerros.app/apps/sendcast.html): Climbing conditions and friction score per sector. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/a79c32b5-108c-40a8-b24c-c98690b8c672. Status: in review.
+- [Spellwise](https://gerros.app/apps/spellwise.html): Fast bowling workload and limits for young bowlers. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/5780ae2e-7bbf-4ca2-b9bb-63c6b4126987. Status: in review.
 
 ## Pages
 

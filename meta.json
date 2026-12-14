@@ -3086,6 +3086,36 @@
           "Rock and air, humidity, dew point, wind and rain"
         ]
       ]
+    },
+    "spellwise": {
+      "title": "Spellwise",
+      "tag": "Fast bowling workload and limits for young bowlers",
+      "cat": "sport",
+      "id": "5780ae2e-7bbf-4ca2-b9bb-63c6b4126987",
+      "pending": true,
+      "accent": "#30A7FB",
+      "screens": [
+        [
+          "Every ball of the spell counted",
+          "Limits that follow ECB and Cricket Australia guidelines"
+        ],
+        [
+          "Rest between spells",
+          "Overs at your end, with a time estimate"
+        ],
+        [
+          "Workload over 7 and 28 days",
+          "Deliveries per day against your own baseline"
+        ],
+        [
+          "Your bowling day in overs",
+          "Spells, balls, nets and the next bowling day"
+        ],
+        [
+          "Four weeks of bowling",
+          "Week by week, within your own limits"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3213,6 +3243,7 @@
     "offbook",
     "restride",
     "queuewise",
-    "sendcast"
+    "sendcast",
+    "spellwise"
   ]
 }

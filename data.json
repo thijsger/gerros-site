@@ -6503,5 +6503,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "5780ae2e-7bbf-4ca2-b9bb-63c6b4126987",
+  "slug": "spellwise",
+  "name": "Spellwise - Fast Bowling Workload & Limits",
+  "desc": "Spellwise counts your balls in every spell and keeps young fast bowlers inside the official limits: overs per spell, overs per day and the rest between spells, by age on the day of the match. One press of START is one ball, so it works in the field without looking.\nNext to the limits it follows your workload: the acute to chronic workload ratio of your deliveries over 7 and 28 days, with a warning on a spike and a plan for how many overs still fit today and this week.\n\nWHAT IT DOES\n- Ball counter with over rounding; wides and no-balls counted apart\n- Limits per age from the ECB Fast Bowling Regulations (2025) or the Cricket Australia junior pace bowling guidelines (2026), or your own limits\n- \"1.2 left · 3.2 left today\", a ring per spell and a buzz at every over and at the limit\n- Rest after a spell in overs from your end with a time estimate; 20 minutes after a nets spell\n- Cricket Australia week rules: bowling days per week and no back-to-back days\n- Workload ratio (7-day / 28-day averages) with sweet spot 0.8-1.3 and spike above 1.5\n- Plan: overs that still fit today and this week, next bowling day; 4-week chart and history\n- Up to 4 players for coaches and parents, nets and matches, undo, glance, 16 languages\n\nWHAT IT NEEDS\n- The birth date of each player (set on the watch)\n- Optional auto-count from arm swings is a beta help and not proven; check the count\n- The app helps you keep to the rules; the umpire and the rules of your league decide",
+  "nl": "Spellwise telt je ballen in elke spell en houdt jonge snelle werpers binnen de officiële limieten: overs per spell, overs per dag en de rust tussen spells, naar leeftijd op de wedstrijddag. Eén druk op START is één bal, dus het werkt in het veld zonder te kijken.\nNaast de limieten volgt het je werklast: de verhouding tussen acute en chronische werklast van je worpen over 7 en 28 dagen, met een waarschuwing bij een piek en een planning van hoeveel overs vandaag en deze week nog passen.\n\nWAT HET DOET\n- Ballenteller met over-afronding; wides en no-balls apart geteld\n- Limieten per leeftijd uit de ECB Fast Bowling Regulations (2025) of de Cricket Australia-richtlijnen voor jeugdwerpers (2026), of eigen limieten\n- \"nog 1.2 · vandaag nog 3.2\", een ring per spell en een tril bij elke over en bij de limiet\n- Rust na een spell in overs aan jouw kant met een tijdsschatting; 20 minuten na een nets-spell\n- Weekregels van Cricket Australia: bowlingdagen per week en niet twee dagen achter elkaar\n- Werklastverhouding (gemiddelden 7 en 28 dagen) met goede zone 0,8-1,3 en piek boven 1,5\n- Planning: overs die vandaag en deze week nog passen, volgende bowlingdag; grafiek van 4 weken en geschiedenis\n- Tot 4 spelers voor trainers en ouders, nets en wedstrijden, ongedaan maken, glance, 16 talen\n\nWAT HET NODIG HEEFT\n- De geboortedatum van elke speler (in te stellen op het horloge)\n- Automatisch tellen uit armzwaaien is een bèta-hulp en niet bewezen; controleer de telling\n- De app helpt je de regels te volgen; de scheidsrechter en de regels van je competitie beslissen",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "212",
+  "icon": "assets/icons/spellwise.png",
+  "shots": [
+   "assets/shots/spellwise-1.jpg",
+   "assets/shots/spellwise-2.jpg",
+   "assets/shots/spellwise-3.jpg",
+   "assets/shots/spellwise-4.jpg",
+   "assets/shots/spellwise-5.jpg"
+  ],
+  "changed": 1797218027747,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]
