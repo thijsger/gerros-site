@@ -3296,6 +3296,36 @@
           "Every puzzle is made and checked on the watch"
         ]
       ]
+    },
+    "bugcast": {
+      "title": "Bugcast",
+      "tag": "Tick, mosquito and midge forecast",
+      "cat": "lifestyle",
+      "id": "cb391ff8-4f00-4589-9c3f-18139995a759",
+      "pending": true,
+      "accent": "#B591FF",
+      "screens": [
+        [
+          "Bug index for this hour",
+          "Ticks, mosquitoes, midges and horseflies"
+        ],
+        [
+          "Four insects at a glance",
+          "A risk estimate from weather and season"
+        ],
+        [
+          "The quietest time to go out",
+          "Best window for hiking, camping or fishing"
+        ],
+        [
+          "The season at your latitude",
+          "Twelve months for each insect"
+        ],
+        [
+          "A reminder after your outing",
+          "Check yourself for ticks after being outdoors"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3430,6 +3460,7 @@
     "swishline",
     "carbload",
     "lyewise",
-    "threadle"
+    "threadle",
+    "bugcast"
   ]
 }
