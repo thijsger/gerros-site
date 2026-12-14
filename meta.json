@@ -2906,6 +2906,36 @@
           "30-day trend, weekly averages and 60 days of meals"
         ]
       ]
+    },
+    "stackwise": {
+      "title": "Stackwise",
+      "tag": "Memorized deck trainer and calculator for magicians",
+      "cat": "tools",
+      "id": "a8d5479e-72f7-4371-99a8-504403b3813e",
+      "pending": true,
+      "accent": "#BD78F9",
+      "screens": [
+        [
+          "Learn your memorized deck",
+          "Daily review with spaced repetition"
+        ],
+        [
+          "Card to number, number to card",
+          "Trained in both directions, with your tempo"
+        ],
+        [
+          "Any position, any card",
+          "With the cards before and after"
+        ],
+        [
+          "ACAAN in one glance",
+          "Cards to move for any card at any number"
+        ],
+        [
+          "Every hand of a deal",
+          "For 2 to 10 hands, plus the next card"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3027,6 +3057,7 @@
     "reflacrosse",
     "refwaterpolo",
     "refnetball",
-    "plateful"
+    "plateful",
+    "stackwise"
   ]
 }
