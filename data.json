@@ -6653,5 +6653,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "8a3fb211-8262-4709-921d-df5a606919bf",
+  "slug": "threadle",
+  "name": "Threadle - Daily Number Path Puzzle",
+  "desc": "Threadle is a daily path puzzle for your watch. Draw one line that starts at 1, visits the numbers in order, passes every cell exactly once and never crosses a wall. A new puzzle every day, the same for everyone.\nEach puzzle is made on the watch itself and every one has exactly one solution, so you can always reason your way through without guessing. A hint shows the next stretch you can be sure of, and trims a wrong turn first.\n\nWHAT IT DOES\n- A new daily puzzle: 5×5 on Monday, 6×6 and 7×7 midweek, 8×8 on the weekend\n- Exactly one solution per puzzle, with walls and numbers placed to make every step logical\n- Touch: drag to draw the line, tap a cell on the line to go back to it\n- Buttons: UP and DOWN choose the next cell, START steps, BACK undoes\n- Undo, start over and hints that show the next sure stretch\n- Streak of days in a row, best times per size and a five-week archive to catch up on missed days\n- Free play in every size, as many puzzles as you like\n- Clock, easy, medium and hard levels, glance with today's puzzle\n- 16 languages\n\nWHAT IT NEEDS\n- Nothing: no phone, no account and no internet; everything runs on the watch",
+  "nl": "Threadle is een dagelijkse padpuzzel voor je horloge. Trek één lijn die begint bij 1, de getallen op volgorde aandoet, elk vakje precies één keer raakt en nooit door een muurtje gaat. Elke dag een nieuwe puzzel, voor iedereen dezelfde.\nElke puzzel wordt op het horloge zelf gemaakt en heeft precies één oplossing, dus je kunt hem altijd met redeneren oplossen zonder te gokken. Een hint toont het volgende stuk dat zeker is en knipt eerst een verkeerde afslag weg.\n\nWAT HET DOET\n- Elke dag een nieuwe puzzel: 5×5 op maandag, 6×6 en 7×7 doordeweeks, 8×8 in het weekend\n- Precies één oplossing per puzzel, met muurtjes en getallen zo geplaatst dat elke stap logisch is\n- Aanraken: slepen tekent de lijn, tik op een vakje van de lijn om daarheen terug te gaan\n- Knoppen: UP en DOWN kiezen het volgende vakje, START zet de stap, BACK maakt ongedaan\n- Ongedaan maken, opnieuw beginnen en hints die het volgende zekere stuk tonen\n- Reeks van dagen op rij, beste tijden per maat en een archief van vijf weken om gemiste dagen in te halen\n- Vrij spelen in elke maat, zoveel puzzels als je wilt\n- Klok, niveaus makkelijk, gemiddeld en lastig, glance met de puzzel van vandaag\n- 16 talen\n\nWAT HET NODIG HEEFT\n- Niets: geen telefoon, geen account en geen internet; alles draait op het horloge",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/threadle.png",
+  "shots": [
+   "assets/shots/threadle-1.jpg",
+   "assets/shots/threadle-2.jpg",
+   "assets/shots/threadle-3.jpg",
+   "assets/shots/threadle-4.jpg",
+   "assets/shots/threadle-5.jpg"
+  ],
+  "changed": 1797228634008,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
  }
 ]

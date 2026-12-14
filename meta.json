@@ -3266,6 +3266,36 @@
           "Weigh a test bar until the weight is stable"
         ]
       ]
+    },
+    "threadle": {
+      "title": "Threadle",
+      "tag": "Daily number path puzzle",
+      "cat": "games",
+      "id": "8a3fb211-8262-4709-921d-df5a606919bf",
+      "pending": true,
+      "accent": "#FF5FA2",
+      "screens": [
+        [
+          "A new number path every day",
+          "The same daily puzzle for everyone"
+        ],
+        [
+          "One line through every cell",
+          "Visit the numbers in order, never cross a wall"
+        ],
+        [
+          "A hint when you are stuck",
+          "It lights up the next stretch you can be sure of"
+        ],
+        [
+          "Keep your streak going",
+          "Days in a row, best times and an archive"
+        ],
+        [
+          "Exactly one solution",
+          "Every puzzle is made and checked on the watch"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3399,6 +3429,7 @@
     "kerbside",
     "swishline",
     "carbload",
-    "lyewise"
+    "lyewise",
+    "threadle"
   ]
 }
