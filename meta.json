@@ -3326,6 +3326,36 @@
           "Check yourself for ticks after being outdoors"
         ]
       ]
+    },
+    "offday": {
+      "title": "Offday",
+      "tag": "Day off countdown watch face",
+      "cat": "faces",
+      "id": "f3ecb779-286c-4587-a4db-d8f75da070d6",
+      "pending": true,
+      "accent": "#55FFAA",
+      "screens": [
+        [
+          "Count down to your time off",
+          "Weekend, days off and vacation"
+        ],
+        [
+          "Bridge-day tips",
+          "The leave days that give the most time off"
+        ],
+        [
+          "How much time off is left",
+          "It keeps counting while you are free"
+        ],
+        [
+          "Your vacation, counted down",
+          "Up to four vacation periods"
+        ],
+        [
+          "Quiet always-on display",
+          "Dimmed time and countdown on AMOLED"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3461,6 +3491,7 @@
     "carbload",
     "lyewise",
     "threadle",
-    "bugcast"
+    "bugcast",
+    "offday"
   ]
 }

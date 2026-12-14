@@ -6703,5 +6703,30 @@
   "whatsnew": "",
   "devices": 106,
   "updates": 1
+ },
+ {
+  "id": "f3ecb779-286c-4587-a4db-d8f75da070d6",
+  "slug": "offday",
+  "name": "Offday - Day Off Countdown Watch Face",
+  "desc": "Offday counts down to your next time off. Under the large time it says \"WEEKEND IN 1D 6H\", or \"LONG WEEKEND IN 2D 4H\" when a public holiday joins the weekend. The line below names your next extra day off, such as \"CHRISTMAS · FRI 25 DEC · 11 D\", and a thin ring along the edge fills up as your working day goes by.\n\nPublic holidays are calculated on the watch for 36 countries and regions, including all German states, England and Wales, Scotland, Northern Ireland and the United States, with Easter and moving holidays worked out for every year. Offday also looks for bridge days: it shows which leave days give you the most consecutive days off, for example \"TAKE FRI 15 MAY OFF → 4 DAYS\".\n\nWHAT IT DOES\n\n- Countdown to the weekend, a long weekend, a day off or your vacation, and how much time off is left while you are free\n- Next extra day off with the name of the holiday, its date and the number of days to go\n- Bridge-day tip: the leave days that give the most days off per leave day, up to 5 leave days per tip\n- Public holidays offline for the Netherlands, Belgium, Germany and its 16 states, Austria, England and Wales, Scotland, Northern Ireland, Ireland, the United States, France, Spain, Italy, Poland, Portugal, Czechia, Sweden, Denmark, Norway, Finland and Australia\n- Up to 4 vacation periods, counted as days off and counted down\n- Work week of 5 days, 4 days (Friday, Monday or Wednesday off), 6 days or Sunday to Thursday, with your own start and end time\n- Thin workday ring with hour dots and a dot for now; the second dot rides along the ring\n- Two data fields: steps, battery, heart rate, calories, intensity minutes or floors; a field without data is hidden\n- Looks: night, black, dusk and paper with 6 accent colours; always-on display on AMOLED; 12 or 24 hour clock\n\nWHAT IT NEEDS\n\nA Garmin watch from the supported list. Choose your region, work week, working hours and vacation dates in the Connect IQ app on your phone; the region is picked automatically from the watch language where possible. Everything is calculated on the watch, without a phone connection, account or internet. Company-specific days off are not included; add them as a vacation period.",
+  "nl": "Offday telt af naar je volgende vrije tijd. Onder de grote tijd staat \"WEEKEND OVER 1D 6U\", of \"LANG WEEKEND OVER 2D 4U\" als er een feestdag aan het weekend vastzit. De regel eronder noemt je volgende extra vrije dag, bijvoorbeeld \"KERSTMIS · VR 25 DEC · 11 D\", en een dunne ring langs de rand loopt vol naarmate je werkdag vordert.\n\nFeestdagen worden op het horloge berekend voor 36 landen en regio's, waaronder alle Duitse deelstaten, Engeland en Wales, Schotland, Noord-Ierland en de Verenigde Staten, met Pasen en de beweeglijke feestdagen voor elk jaar. Offday zoekt ook brugdagen: welke verlofdagen je de meeste aaneengesloten vrije dagen geven, zoals \"NEEM VR 15 MEI VRIJ → 4 DAGEN\".\n\nWAT HET DOET\n\n- Aftellen naar het weekend, een lang weekend, een vrije dag of je vakantie, en hoeveel vrije tijd er nog over is als je vrij bent\n- Volgende extra vrije dag met de naam van de feestdag, de datum en het aantal dagen\n- Brugdagtip: de verlofdagen die de meeste vrije dagen per verlofdag opleveren, tot 5 verlofdagen per tip\n- Feestdagen offline voor Nederland (met Bevrijdingsdag in lustrumjaren), België, Duitsland en de 16 deelstaten, Oostenrijk, Engeland en Wales, Schotland, Noord-Ierland, Ierland, de Verenigde Staten, Frankrijk, Spanje, Italië, Polen, Portugal, Tsjechië, Zweden, Denemarken, Noorwegen, Finland en Australië\n- Tot 4 vakantieperiodes, die als vrij tellen en worden afgeteld\n- Werkweek van 5 dagen, 4 dagen (vrijdag, maandag of woensdag vrij), 6 dagen of zondag tot donderdag, met je eigen begin- en eindtijd\n- Dunne werkdagring met uurstippen en een stip voor nu; de secondestip rijdt over de ring\n- Twee gegevens: stappen, batterij, hartslag, calorieën, intensiteitsminuten of verdiepingen; een gegeven zonder waarde verdwijnt\n- Uiterlijk: nacht, zwart, schemer en papier met 6 accentkleuren; always-on op AMOLED; 12- of 24-uursklok\n\nWAT HET NODIG HEEFT\n\nEen Garmin-horloge uit de lijst. Kies je regio, werkweek, werktijden en vakantiedata in de Connect IQ-app op je telefoon; de regio volgt waar mogelijk automatisch uit de taal van het horloge. Alles wordt op het horloge berekend, zonder telefoonverbinding, account of internet. Bedrijfsspecifieke vrije dagen zitten er niet in; voeg die toe als vakantieperiode.",
+  "type": "1",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "172",
+  "icon": "assets/icons/offday.png",
+  "shots": [
+   "assets/shots/offday-1.jpg",
+   "assets/shots/offday-2.jpg",
+   "assets/shots/offday-3.jpg",
+   "assets/shots/offday-4.jpg",
+   "assets/shots/offday-5.jpg"
+  ],
+  "changed": 1797231281389,
+  "whatsnew": "",
+  "devices": 77,
+  "updates": 1
  }
 ]
