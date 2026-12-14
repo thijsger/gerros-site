@@ -3416,6 +3416,36 @@
           "With soil and cover for every trail"
         ]
       ]
+    },
+    "archipel": {
+      "title": "Archipel",
+      "tag": "Daily bridges puzzle",
+      "cat": "games",
+      "id": "cc8ed783-7ffc-421e-9903-ffec595f6712",
+      "pending": true,
+      "accent": "#2EC4B6",
+      "screens": [
+        [
+          "A new bridges puzzle every day",
+          "Connect the islands, the same for everyone"
+        ],
+        [
+          "Connect the islands",
+          "One or two bridges, never crossing"
+        ],
+        [
+          "A hint that names the rule",
+          "Learn the logic step by step"
+        ],
+        [
+          "Keep your streak going",
+          "Days in a row, best times and an archive"
+        ],
+        [
+          "Exactly one solution",
+          "Every puzzle is made and checked on the watch"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3554,6 +3584,7 @@
     "bugcast",
     "offday",
     "binaro",
-    "dirtcast"
+    "dirtcast",
+    "archipel"
   ]
 }

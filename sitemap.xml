@@ -48,7 +48,7 @@
   <url><loc>https://gerros.app/apps/fixpoint-handheld.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/baseline.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/schuss.html</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gerros.app/apps/flume.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gerros.app/apps/flume.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/laddr.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/oneira.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/powcast.html</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
@@ -138,4 +138,5 @@
   <url><loc>https://gerros.app/apps/offday.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/binaro.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://gerros.app/apps/dirtcast.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gerros.app/apps/archipel.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 </urlset>

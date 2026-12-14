@@ -4643,7 +4643,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.2.2",
+  "version": "2.2.3",
   "category": "221",
   "icon": "assets/icons/flume.png",
   "shots": [
@@ -4651,10 +4651,10 @@
    "assets/shots/flume-2.jpg",
    "assets/shots/flume-3.jpg"
   ],
-  "changed": 1796730276000,
-  "whatsnew": "On the calibration screen you can now choose the level to calibrate with UP/DOWN (your swim level stays as it is), when a swim or programme ends the screen switches on with a longer vibration and the summary shows Saved with a check mark, and programme distances now follow the percentage of each block more closely, so gentle blocks count as slower than strong ones.",
+  "changed": 1797215562000,
+  "whatsnew": "Breaststroke and butterfly strokes are no longer counted twice, the calibration minute now stays on screen until it is done and then moves straight on to the next level, and under Current speed you can enter the pump's pace at 100 % so the speed curve follows your calibrated levels and the top end more closely.",
   "devices": 185,
-  "updates": 23
+  "updates": 24
  },
  {
   "id": "7a4a7d3f-f01d-4b6d-b994-abee4b7e47e2",
@@ -6775,6 +6775,31 @@
    "assets/shots/dirtcast-5.jpg"
   ],
   "changed": 1797237177321,
+  "whatsnew": "",
+  "devices": 106,
+  "updates": 1
+ },
+ {
+  "id": "cc8ed783-7ffc-421e-9903-ffec595f6712",
+  "slug": "archipel",
+  "name": "Archipel - Hashi Bridges Puzzle",
+  "desc": "Archipel is a daily bridges puzzle for your watch. Connect the islands with straight bridges until the number on every island matches its bridges and all islands form one group. At most two bridges between two islands, and bridges never cross. A new puzzle every day, the same for everyone.\nEach puzzle is made on the watch itself and a logic solver proves it has exactly one solution, so you can always reason your way through without guessing. The hint points at the next bridge you can be sure of and names the rule that forces it.\n\nWHAT IT DOES\n- A new daily puzzle: 7×7 early in the week, 8×8 midweek, 9×9 on Friday, 10×10 on the weekend\n- Exactly one solution per puzzle, proven on the watch by a logic solver\n- Touch: tap an island and swipe a direction to cycle 1, 2 or 0 bridges, or tap an island and then its neighbour\n- Buttons: UP and DOWN choose an island, START picks it, then UP and DOWN the direction and START the bridge\n- Zooms in on small screens and follows the island you are working on\n- Hints that name the rule: the number, a blocked crossing, a group that would be cut off, the only way out\n- Undo, start over, full islands light up\n- Streak of days in a row, best times per size and a five-week archive to catch up on missed days\n- Free play in every size, as many puzzles as you like; easy, medium and hard levels\n- Glance with today's puzzle and your week; 16 languages\n\nWHAT IT NEEDS\n- Nothing: no phone, no account and no internet; everything runs on the watch",
+  "nl": "Archipel is een dagelijkse bruggenpuzzel voor je horloge. Verbind de eilanden met rechte bruggen tot het getal op elk eiland klopt met zijn bruggen en alle eilanden één geheel vormen. Hooguit twee bruggen tussen twee eilanden, en bruggen kruisen nooit. Elke dag een nieuwe puzzel, voor iedereen dezelfde.\nElke puzzel wordt op het horloge zelf gemaakt en een logische oplosser bewijst dat hij precies één oplossing heeft, dus je kunt hem altijd met redeneren oplossen zonder te gokken. De hint wijst de volgende brug aan die zeker is en noemt de regel die hem afdwingt.\n\nWAT HET DOET\n- Elke dag een nieuwe puzzel: 7×7 begin van de week, 8×8 midweeks, 9×9 op vrijdag, 10×10 in het weekend\n- Precies één oplossing per puzzel, op het horloge bewezen door een logische oplosser\n- Aanraken: tik een eiland en veeg een richting op voor 1, 2 of 0 bruggen, of tik een eiland en dan zijn buur\n- Knoppen: UP en DOWN kiezen een eiland, START neemt het, dan UP en DOWN de richting en START de brug\n- Zoomt in op kleine schermen en volgt het eiland waar je mee bezig bent\n- Hints die de regel noemen: het getal, een geblokkeerde kruising, een groep die los zou raken, de enige uitweg\n- Ongedaan maken, opnieuw beginnen, volle eilanden lichten op\n- Reeks dagen op rij, beste tijden per maat en een archief van vijf weken om gemiste dagen in te halen\n- Vrij spelen in elke maat, zoveel puzzels als je wilt; makkelijk, gemiddeld en lastig\n- Glance met de puzzel van vandaag en je week; 16 talen\n\nWAT HET NODIG HEEFT\n- Niets: geen telefoon, geen account en geen internet; alles draait op het horloge",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "206",
+  "icon": "assets/icons/archipel.png",
+  "shots": [
+   "assets/shots/archipel-1.jpg",
+   "assets/shots/archipel-2.jpg",
+   "assets/shots/archipel-3.jpg",
+   "assets/shots/archipel-4.jpg",
+   "assets/shots/archipel-5.jpg"
+  ],
+  "changed": 1797241345613,
   "whatsnew": "",
   "devices": 106,
   "updates": 1
