@@ -21,12 +21,12 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 **How is the price built up?** From the hours the brief needs: screens, features, devices and languages. You get one fixed price for the whole scope before anything is built, so the risk of overrun is mine, not yours.
 **Do you do NDAs and invoices?** Yes. GerrOS is a registered Dutch company; you get a proper invoice, VAT reverse-charged for EU businesses.
 
-## Apps (133, all run on the watch without a phone, account or subscription)
+## Apps (137, all run on the watch without a phone, account or subscription)
 
 - [Caffi](https://gerros.app/apps/caffi.html): Caffeine in your body, hour by hour. Health & habits, version 3.2.2, store: https://apps.garmin.com/apps/67e8316b-2d74-46fe-abda-86ba4e7a4188. Rating 4.8/5 from 9 reviews.
 - [Sobr](https://gerros.app/apps/sobr.html): Blood-alcohol estimate with the time you drop under your limit. Health & habits, version 3.6.2, store: https://apps.garmin.com/apps/b20b6df0-5943-48bb-be5e-73b3441253d7. Rating 5.0/5 from 10 reviews.
 - [Fasted](https://gerros.app/apps/fasted.html): Intermittent fasting timer, from 16:8 to Ramadan. Health & habits, version 3.0.4, store: https://apps.garmin.com/apps/cec46a63-db0b-4506-b046-2a59e120d2d0. Rating 4.1/5 from 9 reviews.
-- [Cyra](https://gerros.app/apps/cyra.html): Menstrual cycle and period tracker with training suggestions. Health & habits, version 2.2.1, store: https://apps.garmin.com/apps/bb58d388-2f00-4ad2-a768-f665f372e436. Rating 3.7/5 from 3 reviews.
+- [Cyra](https://gerros.app/apps/cyra.html): Menstrual cycle and period tracker with training suggestions. Health & habits, version 2.3.0, store: https://apps.garmin.com/apps/bb58d388-2f00-4ad2-a768-f665f372e436. Rating 3.7/5 from 3 reviews.
 - [Smokeless](https://gerros.app/apps/smokeless.html): Quit-smoking tracker with cravings and savings. Health & habits, version 2.0.2, store: https://apps.garmin.com/apps/be12dc0d-65b0-46e8-be2e-7677289ca9fe. Rating 3.3/5 from 7 reviews.
 - [BreathGym](https://gerros.app/apps/breathgym.html): Breath-hold training with CO₂ and O₂ tables. Health & habits, version 2.0.3, store: https://apps.garmin.com/apps/ea0410c6-e80e-49a2-b567-7da49fde3814. Rating 4.4/5 from 7 reviews.
 - [Convertr](https://gerros.app/apps/convertr.html): Units and live currencies in 18 categories. Everyday tools, version 2.1.2, store: https://apps.garmin.com/apps/173e9d71-48e0-4ded-8515-27c3011032da. Rating 4.5/5 from 8 reviews.
@@ -35,7 +35,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Domora](https://gerros.app/apps/domora.html): Remote for Home Assistant, set up on the watch. Everyday tools, version 1.1.2, store: https://apps.garmin.com/apps/cbe853f7-e460-4480-bc96-fa18a695acc3. Rating 5.0/5 from 1 reviews.
 - [Habitless](https://gerros.app/apps/habitless.html): Bad habit tracker with urge statistics. Health & habits, version 1.0.2, store: https://apps.garmin.com/apps/9b1574d2-b81e-49e1-ac91-42d8aa3321ab. Rating 5.0/5 from 1 reviews.
 - [Vagal](https://gerros.app/apps/vagal.html): HRV breathing coach with resonance rate test. Health & habits, version 1.2.2, store: https://apps.garmin.com/apps/4d987198-57f0-4d6f-8d00-cefde548c048. Rating 3.8/5 from 4 reviews.
-- [Mooring](https://gerros.app/apps/mooring.html): Trigger reset and feelings check-in. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/29ad69a9-ad7e-4401-8e1d-15e5f8087e51. Rating in the Connect IQ Store.
+- [Mooring](https://gerros.app/apps/mooring.html): Trigger reset and feelings check-in. Health & habits, version 1.1.0, store: https://apps.garmin.com/apps/29ad69a9-ad7e-4401-8e1d-15e5f8087e51. Rating in the Connect IQ Store.
 - [Isobar](https://gerros.app/apps/isobar.html): Migraine risk and attack log. Health & habits, version 1.7.2, store: https://apps.garmin.com/apps/435be2d8-0a32-4d40-8737-ce97f2824468. Rating 5.0/5 from 4 reviews.
 - [CardVault](https://gerros.app/apps/cardvault.html): Loyalty cards, tickets and 2FA codes. Everyday tools, version 1.4.2, store: https://apps.garmin.com/apps/63ee0ca3-120e-4399-8a4d-310d8a00a418. Rating 4.5/5 from 4 reviews.
 - [Racecast](https://gerros.app/apps/racecast.html): Race predictor: 5K to marathon from one result. Sport & outdoors, version 1.1.1, store: https://apps.garmin.com/apps/82b01416-0980-4085-aa72-3e05ffae990b. Rating 5.0/5 from 1 reviews.
@@ -54,7 +54,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Lastpage](https://gerros.app/apps/lastpage.html): Reading tracker with your finish date. Everyday tools, version 2.2.1, store: https://apps.garmin.com/apps/5130c288-b013-451b-bc83-dd37f1641ae2. Rating 5.0/5 from 2 reviews.
 - [Meridia](https://gerros.app/apps/meridia.html): World clock with daylight saving. Everyday tools, version 2.0.2, store: https://apps.garmin.com/apps/2bf457d8-1a2e-4cf0-8248-5d8e862d3da0. Rating 5.0/5 from 1 reviews.
 - [MorseTap](https://gerros.app/apps/morsetap.html): Learn, practise and translate Morse code. Everyday tools, version 2.1.0, store: https://apps.garmin.com/apps/0d5c42f2-903c-4428-98c6-f7ffaf674555. Rating 4.0/5 from 7 reviews.
-- [Nappr](https://gerros.app/apps/nappr.html): Power nap that wakes you before deep sleep. Health & habits, version 2.0.5, store: https://apps.garmin.com/apps/af54a959-2564-4117-8de7-7e1e90b807b5. Rating 5.0/5 from 3 reviews.
+- [Nappr](https://gerros.app/apps/nappr.html): Power nap that wakes you before deep sleep. Health & habits, version 2.0.6, store: https://apps.garmin.com/apps/af54a959-2564-4117-8de7-7e1e90b807b5. Rating 5.0/5 from 3 reviews.
 - [Reactr](https://gerros.app/apps/reactr.html): Reaction-time trainer with a 5-round test. Sport & outdoors, version 2.0.1, store: https://apps.garmin.com/apps/b3c49541-6aba-49c8-a271-ee0a4967ee79. Rating 5.0/5 from 3 reviews.
 - [Speedometer Pro](https://gerros.app/apps/speedometer-pro.html): GPS speedometer with ten instrument faces. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/9f23b16c-4816-43e4-b467-8aac293d0d31. Rating 4.3/5 from 8 reviews.
 - [Graded](https://gerros.app/apps/graded.html): Incline treadmill walking coach. Sport & outdoors, version 2.0.2, store: https://apps.garmin.com/apps/d5c08143-9a4f-4f72-a678-0adc2d603ed1. Rating 3.5/5 from 4 reviews.
@@ -63,13 +63,13 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Fixpoint Handheld](https://gerros.app/apps/fixpoint-handheld.html): Position from compass bearings on GPSMAP and Montana handhelds. Everyday tools, version 1.2.0, store: https://apps.garmin.com/apps/f8a85fa9-fac7-454d-a33c-b0c0f3be0b86. Rating 5.0/5 from 1 reviews.
 - [Baseline](https://gerros.app/apps/baseline.html): Daily check of six health signals. Health & habits, version 2.0.2, store: https://apps.garmin.com/apps/0e80d313-7f2b-4c2b-ad2b-c4fee937fc40. Rating 3.5/5 from 2 reviews.
 - [Schuss](https://gerros.app/apps/schuss.html): Ski and snowboard tracker. Sport & outdoors, version 2.0.0, store: https://apps.garmin.com/apps/542eec60-a9f7-47d8-9037-49a0c1221959. Rating 3.0/5 from 2 reviews.
-- [Flume](https://gerros.app/apps/flume.html): Endless pool swim tracker. Sport & outdoors, version 2.2.3, store: https://apps.garmin.com/apps/d555d45f-cc9c-4229-85d7-4ce515f8c534. Rating 5.0/5 from 2 reviews.
+- [Flume](https://gerros.app/apps/flume.html): Endless pool swim tracker. Sport & outdoors, version 2.2.4, store: https://apps.garmin.com/apps/d555d45f-cc9c-4229-85d7-4ce515f8c534. Rating 5.0/5 from 3 reviews.
 - [Laddr](https://gerros.app/apps/laddr.html): Pull-up and push-up plan. Sport & outdoors, version 2.0.1, store: https://apps.garmin.com/apps/7565fe42-c64b-41f2-a3d5-bd76fba0cb9c. Rating 3.0/5 from 2 reviews.
 - [Oneira](https://gerros.app/apps/oneira.html): Lucid dream cues. Health & habits, version 2.2.1, store: https://apps.garmin.com/apps/ff34fbc8-34f5-4142-9065-16d6679c0fc3. Rating 2.8/5 from 5 reviews.
 - [Powcast](https://gerros.app/apps/powcast.html): Snow forecast and powder score. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/432da6e6-76d4-42cd-815c-afbb00c81079. Rating in the Connect IQ Store.
 - [Bender](https://gerros.app/apps/bender.html): Conduit bending marks. Everyday tools, version 1.0.1, store: https://apps.garmin.com/apps/694cfa85-0920-4cc0-9c91-3552e63ec8f2. Rating in the Connect IQ Store.
 - [Pillyr](https://gerros.app/apps/pillyr.html): Medication reminders and refills. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/cf6073c6-3ebc-4a26-ba8a-93e2811fb3cb. Rating 4.5/5 from 2 reviews.
-- [Treadset](https://gerros.app/apps/treadset.html): Treadmill runs at belt speed. Sport & outdoors, version 1.0.1, store: https://apps.garmin.com/apps/e2e72d9c-12a7-4053-bd79-5fa0fa6ea30c. Rating in the Connect IQ Store.
+- [Treadset](https://gerros.app/apps/treadset.html): Treadmill runs at belt speed. Sport & outdoors, version 1.1.0, store: https://apps.garmin.com/apps/e2e72d9c-12a7-4053-bd79-5fa0fa6ea30c. Rating in the Connect IQ Store.
 - [Sledline](https://gerros.app/apps/sledline.html): HYROX-style race pacing. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/d553ee86-1c94-4398-9bf9-2e02b53794d1. Rating in the Connect IQ Store.
 - [Loyly](https://gerros.app/apps/loyly.html): Sauna and cold plunge rounds. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/2d849dac-5ab4-44e9-a4ab-8ce0ae4ec98b. Rating 4.0/5 from 4 reviews.
 - [Stepcrop](https://gerros.app/apps/stepcrop.html): Idle farm powered by your steps. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/efbd6817-848f-42fa-b710-caf2896d3ae4. Rating in the Connect IQ Store.
@@ -135,7 +135,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [RefLacrosse](https://gerros.app/apps/reflacrosse.html): Game clock for lacrosse referees. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/661423d7-c91e-4ae9-bb34-f1559a394ddc. Rating in the Connect IQ Store.
 - [RefWaterpolo](https://gerros.app/apps/refwaterpolo.html): Match clock for water polo referees. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/e1dc23d2-16e8-4755-b0fc-89769b6b3b85. Rating in the Connect IQ Store.
 - [RefNetball](https://gerros.app/apps/refnetball.html): Match clock for netball umpires. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/00fc1197-cd2d-4b35-895e-31e72f33c50f. Rating in the Connect IQ Store.
-- [Plateful](https://gerros.app/apps/plateful.html): Calorie and protein tracker. Health & habits, version 1.0.3, store: https://apps.garmin.com/apps/1c3df7a3-4057-4c34-b52c-9f26e8187e0d. Rating in the Connect IQ Store.
+- [Plateful](https://gerros.app/apps/plateful.html): Calorie and protein tracker. Health & habits, version 1.0.4, store: https://apps.garmin.com/apps/1c3df7a3-4057-4c34-b52c-9f26e8187e0d. Rating in the Connect IQ Store.
 - [Stackwise](https://gerros.app/apps/stackwise.html): Memorized deck trainer and calculator for magicians. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/a8d5479e-72f7-4371-99a8-504403b3813e. Status: in review.
 - [Gaiwan](https://gerros.app/apps/gaiwan.html): Tea timer and brew guide for gongfu and western brewing. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/787ea43c-225d-4648-ab41-2fb71cb371ef. Status: in review.
 - [Offbook](https://gerros.app/apps/offbook.html): Line learner for actors with a plan to be off book on time. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/4df6c0b5-85ff-4078-8103-68be53003924. Status: in review.
@@ -156,6 +156,10 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Archipel](https://gerros.app/apps/archipel.html): Daily bridges puzzle. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/cc8ed783-7ffc-421e-9903-ffec595f6712. Status: in review.
 - [Perkilo](https://gerros.app/apps/perkilo.html): Unit price calculator. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/a12aa806-a7cd-49c7-84ef-58385cffb1d5. Status: in review.
 - [Roadrest](https://gerros.app/apps/roadrest.html): Break planner for long drives. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/715c7a8d-3467-4c16-a097-b6f94166a559. Status: in review.
+- [Gelpoint](https://gerros.app/apps/gelpoint.html): Epoxy mixing, pot life and cure timer. Everyday tools, version 1.0.0, store: https://apps.garmin.com/apps/592fda36-d8e8-45a8-b48a-88c625fdc8af. Status: in review.
+- [Agepace](https://gerros.app/apps/agepace.html): Age grading for your running times. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/2717c4c5-be56-4c90-b439-15262c326205. Status: in review.
+- [Underline](https://gerros.app/apps/underline.html): Sub-threshold run coach. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/b4a0ea90-1ef2-4235-90c5-faa8a4289236. Status: in review.
+- [Cubewise](https://gerros.app/apps/cubewise.html): 3x3 cube solver and timer. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/7fb79400-d645-4210-affa-1bac531d1a82. Status: in review.
 
 ## Pages
 

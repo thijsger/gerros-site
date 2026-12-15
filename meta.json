@@ -3506,6 +3506,126 @@
           "Planning aid. Always stop when you are tired."
         ]
       ]
+    },
+    "gelpoint": {
+      "title": "Gelpoint",
+      "tag": "Epoxy mixing, pot life and cure timer",
+      "cat": "tools",
+      "id": "592fda36-d8e8-45a8-b48a-88c625fdc8af",
+      "pending": true,
+      "accent": "#6FD8DD",
+      "screens": [
+        [
+          "Epoxy amounts for your pour",
+          "Resin and hardener by weight for every layer"
+        ],
+        [
+          "Pot life countdown after mixing",
+          "See how long the resin stays workable"
+        ],
+        [
+          "Recoat window for the next layer",
+          "When to pour again for a good bond"
+        ],
+        [
+          "Demold and full cure times",
+          "Know when the piece is ready to use"
+        ],
+        [
+          "A warning when it is too cold",
+          "Room climate changes the cure time"
+        ]
+      ]
+    },
+    "agepace": {
+      "title": "Agepace",
+      "tag": "Age grading for your running times",
+      "cat": "sport",
+      "id": "2717c4c5-be56-4c90-b439-15262c326205",
+      "pending": true,
+      "accent": "#36F070",
+      "screens": [
+        [
+          "Age grade for every race",
+          "Your time against the standard for your age"
+        ],
+        [
+          "Live age grade while you run",
+          "With your predicted finish time"
+        ],
+        [
+          "Target time for your goal",
+          "The time and pace for the age grade you want"
+        ],
+        [
+          "Equal times at other distances",
+          "From 5 km up to the marathon"
+        ],
+        [
+          "Your trend over the year",
+          "Best result, recent form and progress"
+        ]
+      ]
+    },
+    "underline": {
+      "title": "Underline",
+      "tag": "Sub-threshold run coach",
+      "cat": "sport",
+      "id": "b4a0ea90-1ef2-4235-90c5-faa8a4289236",
+      "pending": true,
+      "accent": "#BBCE68",
+      "screens": [
+        [
+          "Today's sub-threshold session",
+          "Reps, heart rate band and pace"
+        ],
+        [
+          "Stay just under your threshold",
+          "A live heart rate band for every rep"
+        ],
+        [
+          "Your ceiling, week by week",
+          "Heart rate ceiling and training load"
+        ],
+        [
+          "A clear summary after every run",
+          "Time in the band and how it went"
+        ],
+        [
+          "A six-week block, then the next",
+          "Your progress carries into a new block"
+        ]
+      ]
+    },
+    "cubewise": {
+      "title": "Cubewise",
+      "tag": "3x3 cube solver and timer",
+      "cat": "games",
+      "id": "7fb79400-d645-4210-affa-1bac531d1a82",
+      "pending": true,
+      "accent": "#1F6BE7",
+      "screens": [
+        [
+          "Solve your 3x3 cube step by step",
+          "Enter the colours and get every move"
+        ],
+        [
+          "Enter the colours face by face",
+          "It checks that your cube can exist"
+        ],
+        [
+          "Clear moves, one at a time",
+          "Seven steps from the cross to solved"
+        ],
+        [
+          "Your average of five",
+          "With the time to beat for a best ao5"
+        ],
+        [
+          "A timer for speed solving",
+          "Inspection, +2 and DNF included"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3647,6 +3767,10 @@
     "dirtcast",
     "archipel",
     "perkilo",
-    "roadrest"
+    "roadrest",
+    "gelpoint",
+    "agepace",
+    "underline",
+    "cubewise"
   ]
 }
