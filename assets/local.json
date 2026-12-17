@@ -2059,6 +2059,37 @@
   "main": "1",
   "screens": 5
  },
+ "leeway": {
+  "circles": {
+   "1": [
+    343.1,
+    505.9,
+    211.1,
+    "GESCHAT"
+   ],
+   "2": [
+    1169.2,
+    491.1,
+    207.2,
+    "bezel+lijn"
+   ],
+   "3": [
+    358.1,
+    510.0,
+    195.9,
+    "GESCHAT"
+   ],
+   "cover": [
+    251.0,
+    243.9,
+    114.8,
+    "bezel+lijn"
+   ]
+  },
+  "hero": true,
+  "main": "1",
+  "screens": 3
+ },
  "listo": {
   "circles": {
    "1": [

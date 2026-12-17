@@ -3626,6 +3626,28 @@
           "Inspection, +2 and DNF included"
         ]
       ]
+    },
+    "leeway": {
+      "title": "Leeway",
+      "tag": "Daily rhythm and social jetlag",
+      "cat": "health",
+      "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
+      "pending": true,
+      "accent": "#73E8CC",
+      "screens": [
+        [
+          "How close today stays to your rhythm",
+          "Sync or drift from five daily anchors"
+        ],
+        [
+          "Five sync points on a 24-hour dial",
+          "Filled when on time, hollow when off"
+        ],
+        [
+          "Drift forecast for the next three days",
+          "From your recent trend and weekday habits"
+        ]
+      ]
     }
   },
   "wearos": [
@@ -3771,6 +3793,7 @@
     "gelpoint",
     "agepace",
     "underline",
-    "cubewise"
+    "cubewise",
+    "leeway"
   ]
 }
