@@ -160,7 +160,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Agepace](https://gerros.app/apps/agepace.html): Age grading for your running times. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/2717c4c5-be56-4c90-b439-15262c326205. Status: in review.
 - [Underline](https://gerros.app/apps/underline.html): Sub-threshold run coach. Sport & outdoors, version 1.0.0, store: https://apps.garmin.com/apps/b4a0ea90-1ef2-4235-90c5-faa8a4289236. Status: in review.
 - [Cubewise](https://gerros.app/apps/cubewise.html): 3x3 cube solver and timer. Games & puzzles, version 1.0.0, store: https://apps.garmin.com/apps/7fb79400-d645-4210-affa-1bac531d1a82. Status: in review.
-- [Leeway](https://gerros.app/apps/leeway.html): Daily rhythm and social jetlag. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/8eb6a0c1-ff19-490c-aa91-f56545b3f88f. Status: in review.
+- [Leeway](https://gerros.app/apps/leeway.html): Daily rhythm and social jetlag. Health & habits, version 1.0.0, store: https://apps.garmin.com/apps/8eb6a0c1-ff19-490c-aa91-f56545b3f88f. Rating in the Connect IQ Store.
 
 ## Pages
 
