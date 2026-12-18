@@ -1,14 +1,37 @@
 [
  {
+  "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
+  "slug": "leeway",
+  "name": "Leeway - Daily rhythm and social jetlag",
+  "desc": "Leeway is a body clock for every day. Think of a jet lag coach, but for keeping your own daily rhythm steady at home: five sync points a day, a home rhythm that learns itself, and one number that tells you whether today is holding course or drifting. A 24-hour dial shows your home rhythm as a thin outer ring and today as a thick inner arc, with Sync or Drift in the middle.\n\nChecking in is one tap. Wake and Lights out can come straight from your step count, so on a busy day the other three are all you need. After short nights Leeway asks for less, not more: just Wake and First contact. It is based on the Social Rhythm Metric and research on social jetlag. Leeway is a self-help tool for a steady daily rhythm, not a medical device.\n\nWHAT IT DOES\n- Five sync points: Wake, First contact (your first real contact with another person), Drive (start of your main activity), Main fuel (main meal) and Lights out\n- One tap logs a point now; tap it again to move it in 15-minute steps or remove it\n- Home rhythm per point: Garmin's sleep schedule at first, then the median of your last 7 days and from day 14 of 14 days; or fix a time yourself\n- Sync %: how close today stays to your home rhythm; from 30 minutes off it shows Drift, later (+) or earlier (-)\n- Rhythm map: the five points on the 24-hour dial, filled when within 30 minutes, hollow when off or missed\n- Drift forecast for the next three days, from your recent trend and your own weekday habits, with a tip to steer back\n- Last 7 days: daily Sync, average, social jetlag (weekend versus weekdays) and an optional Pace from Heavy to Overdrive\n- Recovery debt: nights in a row shorter than your home rhythm; after two it becomes a low signal day\n- Running hot: resting heart rate up after a short night, with a quiet note to keep the evening easy\n- Wake and Lights out estimated from your steps every 15 minutes (can be turned off); a tapped time always wins\n- Friendly nudges, at most one in the morning and one in the evening: morning light after a late start, wind down before Lights out after a short night, low signal day (can be turned off)\n- Glance with a small 24-hour dial, Sync or Drift and the next sync point\n- 16 languages, works fully with buttons; touch works too. Everything stays on the watch\n\nWHAT IT NEEDS\nA Garmin watch with Connect IQ 3.1 or newer. Wake and Lights out from steps need the step counter; Running hot needs the resting heart rate in your Garmin profile. Notifications appear on watches with Connect IQ 5.1 or newer; older watches ask to open the app instead.\n\nCo-created with Danielle Campbell, whose idea it was.",
+  "nl": "Leeway is een biologische klok voor elke dag. Denk aan een jetlagcoach, maar dan om thuis je eigen dagritme stabiel te houden: vijf syncpunten per dag, een thuisritme dat zichzelf leert, en één getal dat zegt of vandaag koers houdt of afdrijft. Een 24-uurswijzerplaat toont je thuisritme als dunne buitenring en vandaag als dikke binnenboog, met Sync of Drift in het midden.\n\nInchecken is één tik. Opstaan en Licht uit kunnen rechtstreeks uit je stappenteller komen, zodat je op een drukke dag alleen de andere drie hoeft te doen. Na korte nachten vraagt Leeway minder, niet meer: alleen Opstaan en Eerste contact. Het is gebaseerd op de Social Rhythm Metric en onderzoek naar sociale jetlag. Leeway is een zelfhulpmiddel voor een stabiel dagritme, geen medisch hulpmiddel.\n\nWAT HET DOET\n- Vijf syncpunten: Opstaan, Eerste contact (je eerste echte contact met een ander), Aan de slag (begin van je hoofdactiviteit), Hoofdmaaltijd en Licht uit\n- Eén tik logt een punt op nu; tik nog eens om het per 15 minuten te verschuiven of te verwijderen\n- Thuisritme per punt: eerst het slaapschema van Garmin, daarna de mediaan van je laatste 7 dagen en vanaf dag 14 van 14 dagen; of zet zelf een tijd vast\n- Sync %: hoe dicht vandaag bij je thuisritme blijft; vanaf 30 minuten ernaast toont het Drift, later (+) of eerder (-)\n- Ritmekaart: de vijf punten op de 24-uurswijzerplaat, gevuld binnen 30 minuten, hol als ze ernaast zitten of gemist zijn\n- Driftverwachting voor de komende drie dagen, uit je recente trend en je eigen weekdaggewoontes, met een tip om bij te sturen\n- Laatste 7 dagen: Sync per dag, gemiddelde, sociale jetlag (weekend tegenover werkdagen) en een optioneel Tempo van Zwaar tot Overdrive\n- Hersteltekort: nachten op rij korter dan je thuisritme; na twee wordt het een dag met laag signaal\n- Je draait warm: rusthartslag hoger na een korte nacht, met een rustige notitie om de avond kalm te houden\n- Opstaan en Licht uit elke 15 minuten geschat uit je stappen (uit te zetten); een getikte tijd wint altijd\n- Vriendelijke duwtjes, hooguit één in de ochtend en één in de avond: ochtendlicht na een late start, afbouwen voor Licht uit na een korte nacht, dag met laag signaal (uit te zetten)\n- Glance met een kleine 24-uurswijzerplaat, Sync of Drift en het volgende syncpunt\n- 16 talen, volledig te bedienen met knoppen; aanraken werkt ook. Alles blijft op het horloge\n\nWAT HET NODIG HEEFT\nEen Garmin-horloge met Connect IQ 3.1 of nieuwer. Opstaan en Licht uit uit stappen hebben de stappenteller nodig; Je draait warm heeft de rusthartslag in je Garmin-profiel nodig. Meldingen verschijnen op horloges met Connect IQ 5.1 of nieuwer; oudere horloges vragen in plaats daarvan of je de app wilt openen.\n\nSamen gemaakt met Danielle Campbell, van wie het idee is.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 1,
+  "version": "1.0.0",
+  "category": "219",
+  "icon": "assets/icons/leeway.png",
+  "shots": [
+   "assets/shots/leeway-1.jpg",
+   "assets/shots/leeway-2.jpg",
+   "assets/shots/leeway-3.jpg"
+  ],
+  "changed": 1797524459000,
+  "whatsnew": "First release.",
+  "devices": 164,
+  "updates": 1
+ },
+ {
   "id": "f6d7371d-d34c-4b8c-8975-8a9efecf8365",
   "slug": "quota",
   "name": "Quota - Claude and Codex usage limits",
   "desc": "Quota shows how much of your Claude and Codex usage limits you have left. The face is a round glass tank split in two: Claude on the left, Codex on the right. The liquid level is your weekly limit, the blocks along the edge are the 5-hour window, and a small pixel creature floats on top. It is relaxed when there is plenty left, starts to sweat when you get close, and falls asleep when the limit is used up.\n\nYour computer reads the limits the same way Claude Code and the Codex CLI do, and passes one line of numbers to the watch. Setup takes one command and no account: the watch shows a pair code, you paste one line in a terminal, done. Steps at gerros.app/quota.\n\nWHAT IT DOES\n- Weekly limit as a liquid level, per service, with the percentage and the time until it resets\n- 5-hour window as blocks along the edge\n- Separate weekly limit for Claude's top model as a dashed line\n- Pixel creature with four moods: relaxed, busy, stressed, out\n- Red liquid at 95 percent and more\n- Claude only, Codex only or both; switches by itself when you use only one\n- Large time and date, always-on mode with very few lit pixels\n- Grey when the data is older than 45 minutes, so you never read old numbers as new\n\nWHAT IT NEEDS\n- A Mac or Linux computer with Claude Code and/or the Codex CLI, logged in\n- That computer on while you work; it sends new numbers every few minutes\n- The Garmin Connect app on your phone for the internet connection\n\nOnly the percentages and reset times leave your computer, through the free ntfy.sh relay under your pair code. Quota is unofficial and not affiliated with Anthropic or OpenAI. Claude is a trademark of Anthropic, Codex of OpenAI.",
   "nl": "Quota laat zien hoeveel je nog over hebt van je gebruikslimieten van Claude en Codex. De wijzerplaat is een ronde glazen tank in twee helften: links Claude, rechts Codex. Het vloeistofpeil is je weeklimiet, de blokjes langs de rand zijn het venster van 5 uur, en bovenop drijft een klein pixelbeestje. Het is ontspannen als er genoeg over is, gaat zweten als je in de buurt komt en valt in slaap als de limiet op is.\n\nJe computer leest de limieten op dezelfde manier als Claude Code en de Codex CLI, en stuurt één regel getallen naar het horloge. Instellen kost één commando en geen account: het horloge toont een koppelcode, je plakt één regel in een terminal en klaar. Stappen op gerros.app/quota.\n\nWAT HET DOET\n- Weeklimiet als vloeistofpeil per dienst, met het percentage en de tijd tot de reset\n- Venster van 5 uur als blokjes langs de rand\n- Aparte weeklimiet voor het topmodel van Claude als stippellijn\n- Pixelbeestje met vier stemmingen: ontspannen, druk, gestrest, op\n- Rode vloeistof vanaf 95 procent\n- Alleen Claude, alleen Codex of allebei; schakelt zelf om als je er maar één gebruikt\n- Grote tijd en datum, always-on-stand met heel weinig verlichte pixels\n- Grijs als de data ouder is dan 45 minuten, zodat je oude cijfers nooit voor nieuw aanziet\n\nWAT HET NODIG HEEFT\n- Een Mac- of Linux-computer met Claude Code en/of de Codex CLI, ingelogd\n- Die computer aan terwijl je werkt; hij stuurt elke paar minuten nieuwe cijfers\n- De Garmin Connect-app op je telefoon voor de internetverbinding\n\nAlleen de percentages en resettijden verlaten je computer, via de gratis relay ntfy.sh onder je koppelcode. Quota is onofficieel en niet verbonden aan Anthropic of OpenAI. Claude is een handelsmerk van Anthropic, Codex van OpenAI.",
   "type": "1",
-  "rating": 0,
-  "reviews": 0,
-  "downloads": 0,
+  "rating": 4.0,
+  "reviews": 1,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "172",
   "icon": "assets/icons/quota.png",
@@ -31,8 +54,8 @@
   "desc": "Cubewise solves your 3x3 puzzle cube on your wrist. Paint the six faces of your cube on the watch, it checks that the cube can really exist, works out a complete solution in seven classic steps and shows you one turn at a time, with the cube drawn as it should look right now.\n\nIt is also a speedcubing timer with 15 second inspection (+2 and DNF), fresh scrambles, averages of 5 and 12 with the best and worst dropped, and the time you need for a new best average. Learn mode scrambles a virtual cube so you can practise the method without entering anything.\n\nWHAT IT DOES\n- Colour entry for six faces with a small map of the cube, by touch or with buttons\n- Checks the cube and marks the stickers at fault: wrong colour counts, impossible pieces, a flipped edge, a twisted corner, two swapped pieces\n- Seven steps: cross, bottom corners, middle layer, top cross, top edges, top corners, twisting the last corners\n- One turn at a time with notation, a plain description, the next three turns, the cube as it is now and your progress; it remembers where you stopped\n- Timer with scramble, inspection, +2, DNF, delete, average of 5 and 12, best time and mean\n- Learn mode with a random scramble\n\nWHAT IT NEEDS\n- A 3x3 puzzle cube. No phone, account or internet needed, no sensors. Works on touch and button watches in 16 languages.",
   "nl": "Cubewise lost je 3x3 puzzelkubus op aan je pols. Verf de zes vlakken van je kubus op het horloge, het controleert of de kubus echt kan bestaan, rekent een complete oplossing uit in zeven klassieke stappen en toont je één draai tegelijk, met de kubus getekend zoals hij nu moet zijn.\n\nHet is ook een speedcube-timer met 15 seconden inspectie (+2 en DNF), verse scrambles, gemiddelden van 5 en 12 zonder beste en slechtste tijd, en de tijd die je nodig hebt voor een nieuw beste gemiddelde. In de leermodus husselt de app een virtuele kubus, zodat je de methode kunt oefenen zonder iets in te voeren.\n\nWAT HET DOET\n- Kleuren invoeren voor zes vlakken met een kaartje van de kubus, met aanraking of met knoppen\n- Controleert de kubus en markeert de foute vlakjes: verkeerd aantal kleuren, onmogelijke stukjes, een omgekeerde rand, een gedraaide hoek, twee verwisselde stukjes\n- Zeven stappen: kruis, onderste hoeken, middelste laag, kruis bovenop, bovenste randen, bovenste hoeken, laatste hoeken draaien\n- Eén draai tegelijk met notatie, een duidelijke beschrijving, de volgende drie draaien, de kubus zoals hij nu is en je voortgang; de app onthoudt waar je bent gebleven\n- Timer met scramble, inspectie, +2, DNF, wissen, gemiddelde van 5 en 12, beste tijd en gemiddelde\n- Leermodus met een willekeurige scramble\n\nWAT HET NODIG HEEFT\n- Een 3x3 puzzelkubus. Geen telefoon, account of internet nodig, geen sensoren. Werkt op touch- en knoppenhorloges in 16 talen.",
   "type": "2",
-  "rating": 0,
-  "reviews": 0,
+  "rating": 5.0,
+  "reviews": 1,
   "downloads": 10,
   "version": "1.0.0",
   "category": "206",
@@ -208,7 +231,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "212",
   "icon": "assets/icons/dirtcast.png",
@@ -483,7 +506,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "212",
   "icon": "assets/icons/sendcast.png",
@@ -595,8 +618,8 @@
    "assets/shots/gaiwan-5.jpg"
   ],
   "changed": 1797187335000,
-  "whatsnew": "",
-  "devices": 164,
+  "whatsnew": "Gaiwan now runs on the Instinct 2, 2S, 2X, Instinct 3 Solar and Instinct E, with a black-and-white layout around the round subscreen and full button control.",
+  "devices": 173,
   "updates": 1
  },
  {
@@ -659,7 +682,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refnetball.png",
   "shots": [
@@ -669,10 +692,10 @@
    "assets/shots/refnetball-4.jpg",
    "assets/shots/refnetball-5.jpg"
   ],
-  "changed": 1796837032000,
-  "whatsnew": "",
+  "changed": 1797595256000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "661423d7-c91e-4ae9-bb34-f1559a394ddc",
@@ -684,7 +707,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/reflacrosse.png",
   "shots": [
@@ -694,10 +717,10 @@
    "assets/shots/reflacrosse-4.jpg",
    "assets/shots/reflacrosse-5.jpg"
   ],
-  "changed": 1796837029000,
-  "whatsnew": "",
+  "changed": 1797594636000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e1dc23d2-16e8-4755-b0fc-89769b6b3b85",
@@ -709,7 +732,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refwaterpolo.png",
   "shots": [
@@ -719,10 +742,10 @@
    "assets/shots/refwaterpolo-4.jpg",
    "assets/shots/refwaterpolo-5.jpg"
   ],
-  "changed": 1796837027000,
-  "whatsnew": "",
+  "changed": 1797595573000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "25da9963-ba4e-49ad-8254-9f2ed4cd2368",
@@ -734,7 +757,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refflag.png",
   "shots": [
@@ -744,10 +767,10 @@
    "assets/shots/refflag-4.jpg",
    "assets/shots/refflag-5.jpg"
   ],
-  "changed": 1796837025000,
-  "whatsnew": "",
+  "changed": 1797594183000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e64361b4-4ac2-41a5-9ee4-a04bb7853e6d",
@@ -783,8 +806,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
-  "version": "1.0.1",
+  "downloads": 10,
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/reficehockey.png",
   "shots": [
@@ -794,10 +817,10 @@
    "assets/shots/reficehockey-4.jpg",
    "assets/shots/reficehockey-5.jpg"
   ],
-  "changed": 1796832930000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797594789000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "727d868e-a2c9-4143-8d51-d415471af45c",
@@ -809,7 +832,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refbasket.png",
   "shots": [
@@ -819,10 +842,10 @@
    "assets/shots/refbasket-4.jpg",
    "assets/shots/refbasket-5.jpg"
   ],
-  "changed": 1796832811000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797593833000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
@@ -883,8 +906,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
-  "version": "1.0.1",
+  "downloads": 10,
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/reffutsal.png",
   "shots": [
@@ -894,10 +917,10 @@
    "assets/shots/reffutsal-4.jpg",
    "assets/shots/reffutsal-5.jpg"
   ],
-  "changed": 1796832440000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797592609000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "c69710e1-6cbf-4a7e-801d-c9024bd8dc9e",
@@ -909,7 +932,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refkorfball.png",
   "shots": [
@@ -919,10 +942,10 @@
    "assets/shots/refkorfball-4.jpg",
    "assets/shots/refkorfball-5.jpg"
   ],
-  "changed": 1796832306000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797593181000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
@@ -934,7 +957,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refhandball.png",
   "shots": [
@@ -944,10 +967,10 @@
    "assets/shots/refhandball-4.jpg",
    "assets/shots/refhandball-5.jpg"
   ],
-  "changed": 1796832176000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797595905000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "7cf10205-20ff-4e5b-bee8-8b197fb96712",
@@ -981,10 +1004,10 @@
   "desc": "RefHockey is a match clock built for field hockey umpires. Pick your competition (FIH, FIH tournament, KNHB, KNHB Hoofdklasse, England Hockey, DHB, indoor, Hockey5s or youth) and every time is right: quarters, breaks, when the clock stops and how long each card lasts. The clock never ends a quarter by itself: it counts on past 0:00 so you can finish the penalty corner, and you end the quarter when you blow.\n\nEverything works with the buttons, in rain and with gloves, and just as well on touch-only watches. START runs and stops the clock; one tap or BACK opens the actions: penalty corner, goal and card per team, penalty stroke, injury, video referral, undo. Ending a quarter or the match always asks first. The match runs on the wall clock, so a restart or a covered screen never loses a second, and it is recorded as an activity with the score, corners and cards in Garmin Connect.\n\nWHAT IT DOES\n- Presets: FIH Rules 2027 (4x15), FIH tournament (40 s stops), KNHB standard (4x17:30, 2/5/2), KNHB Hoofdklasse, England Hockey, DHB, FIH indoor, KNHB indoor (2x20), Hockey5s, youth, custom\n- Penalty corner countdown (40 s or 30 s) with strong buzzes at 20, 10 and 5 s\n- Green, yellow and red card timers per team and shirt number that only run while the match clock runs, freeze in breaks and buzz when the player may return\n- Second card during a suspension: start again (Rules 2027) or add up; warns when a player already had that card\n- Clock stops on goal, corner or card exactly as your competition plays it, with automatic restart after 40 s where it applies\n- Shoot-out with 8 s attempt timer, score dots and sudden death\n- Match report with timeline, score per quarter, corners and cards; open suspensions at half-time; history of 30 matches\n- Everything adjustable on the watch and in Garmin Connect; vibration strength up to extra long; last-minute warning\n- 16 languages: English, Dutch, German, French, Spanish, Polish, Italian, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Traditional Chinese\n\nWHAT IT NEEDS\n- A Garmin watch with Connect IQ 3.1 or newer\n- GPS is optional (off for indoor presets)",
   "nl": "RefHockey is een wedstrijdklok voor veldhockeyscheidsrechters. Kies je competitie (FIH, FIH-toernooi, KNHB standaard, KNHB Hoofdklasse, England Hockey, DHB, zaal, Hockey5s of jeugd) en alle tijden kloppen: kwarten, pauzes, wanneer de klok stopt en hoe lang elke kaart duurt. De klok sluit een kwart nooit zelf af: hij telt door na 0:00 zodat je de strafcorner kunt afmaken, en jij sluit af als je fluit.\n\nAlles werkt met de knoppen, ook in de regen en met handschoenen, en net zo goed op horloges met alleen touch. START laat de klok lopen en stopt hem; één tik of BACK opent de acties: strafcorner, doelpunt en kaart per team, strafbal, blessure, video-referral, ongedaan maken. Een kwart of de wedstrijd afsluiten vraagt altijd eerst. De wedstrijd loopt op de echte klok, dus een herstart of een afgedekt scherm kost geen seconde, en hij wordt opgeslagen als activiteit met stand, strafcorners en kaarten in Garmin Connect.\n\nWAT HET DOET\n- Presets: FIH-regels 2027 (4x15), FIH-toernooi (40 s stops), KNHB standaard (4x17:30, 2/5/2), KNHB Hoofdklasse, England Hockey, DHB, FIH zaal, KNHB zaal (2x20), Hockey5s, jeugd, eigen\n- Aftellen strafcorner (40 of 30 s) met sterk trillen op 20, 10 en 5 s\n- Groene, gele en rode kaart per team en rugnummer: loopt alleen als de wedstrijdklok loopt, bevriest in de pauzes en trilt als de speler erin mag\n- Tweede kaart tijdens een straf: opnieuw (regels 2027) of optellen; waarschuwt als een speler die kaart al had\n- Klokstop bij doelpunt, strafcorner of kaart precies zoals jouw competitie speelt, met automatische herstart na 40 s waar dat geldt\n- Shoot-out met 8 s-timer per poging, stippen per team en sudden death\n- Wedstrijdrapport met verloop, stand per kwart, strafcorners en kaarten; lopende straffen in de rust; geschiedenis van 30 wedstrijden\n- Alles instelbaar op het horloge en in Garmin Connect; trilsterkte tot extra lang; waarschuwing laatste minuut\n- 16 talen, waaronder Nederlands, Engels, Duits, Frans en Spaans\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (uit bij de zaalpresets)",
   "type": "2",
-  "rating": 0,
-  "reviews": 0,
+  "rating": 5.0,
+  "reviews": 1,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/refhockey.png",
   "shots": [
@@ -994,10 +1017,10 @@
    "assets/shots/refhockey-4.jpg",
    "assets/shots/refhockey-5.jpg"
   ],
-  "changed": 1796831921000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1797589608000,
+  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
   "devices": 160,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "29ad69a9-ad7e-4401-8e1d-15e5f8087e51",
@@ -1310,7 +1333,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/takt.png",
   "shots": [
@@ -1319,10 +1342,10 @@
    "assets/shots/takt-3.jpg",
    "assets/shots/takt-4.jpg"
   ],
-  "changed": 1796132281000,
-  "whatsnew": "",
+  "changed": 1797596287000,
+  "whatsnew": "Hold the screen during a session to pause it, skip an element, finish and save, so touch watches such as vívoactive and Venu no longer need the START button for that.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "187acdcf-1cae-48ac-987a-5c45eb874d68",
@@ -1358,7 +1381,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "202",
   "icon": "assets/icons/staffwise.png",
   "shots": [
@@ -1366,10 +1389,10 @@
    "assets/shots/staffwise-2.jpg",
    "assets/shots/staffwise-3.jpg"
   ],
-  "changed": 1796726012000,
-  "whatsnew": "Practice reminders now show note reading with your streak or daily goal on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. The glance text no longer runs off the edge of the screen.",
+  "changed": 1797599588000,
+  "whatsnew": "Swipe right during a drill to stop it early, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "0ccf9a7c-5760-4972-9657-0eec17a96874",
@@ -1381,7 +1404,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "219",
   "icon": "assets/icons/cragday.png",
   "shots": [
@@ -1389,10 +1412,10 @@
    "assets/shots/cragday-2.jpg",
    "assets/shots/cragday-3.jpg"
   ],
-  "changed": 1796599505000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "changed": 1797597598000,
+  "whatsnew": "Hold the screen during a session to pause it, mark a route, finish and save, even with taps switched off, so touch watches such as vívoactive and Venu no longer need a button for that.",
   "devices": 152,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
@@ -1427,7 +1450,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/pramline.png",
   "shots": [
@@ -1435,10 +1458,10 @@
    "assets/shots/pramline-2.jpg",
    "assets/shots/pramline-3.jpg"
   ],
-  "changed": 1796128427000,
-  "whatsnew": "",
+  "changed": 1797598865000,
+  "whatsnew": "Hold the screen during a run to pause it, add a lap, finish and save, even with taps switched off, so touch watches such as vívoactive and Venu no longer need the START button for that.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "99243a72-5dbf-45fd-89d3-81a3e809ff22",
@@ -1450,7 +1473,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "219",
   "icon": "assets/icons/dancecard.png",
   "shots": [
@@ -1458,10 +1481,10 @@
    "assets/shots/dancecard-2.jpg",
    "assets/shots/dancecard-3.jpg"
   ],
-  "changed": 1796965660000,
-  "whatsnew": "Five new Caribbean dance styles, Dancehall, Soca, Zouk, Bouyon and Kompa, each with its own calorie value, and the evening menu and Add evening now scroll so Finish, Discard and OK are always reachable.",
+  "changed": 1797597734000,
+  "whatsnew": "Hold the screen during an evening to open the evening menu with new dance, pause, finish and save, even with taps switched off, so touch watches such as vívoactive and Venu no longer need a button for that.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "f8a85fa9-fac7-454d-a33c-b0c0f3be0b86",
@@ -1498,7 +1521,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/loopwise.png",
   "shots": [
@@ -1506,10 +1529,10 @@
    "assets/shots/loopwise-2.jpg",
    "assets/shots/loopwise-3.jpg"
   ],
-  "changed": 1796127090000,
-  "whatsnew": "",
+  "changed": 1797596172000,
+  "whatsnew": "Hold the screen during a run to pause it, add a lap, finish and save, so touch watches such as vívoactive and Venu no longer need the START button for that.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "843b45e2-9b2a-4ad6-8992-95602c1fb2b4",
@@ -1567,7 +1590,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/synapse.png",
   "shots": [
@@ -1575,10 +1598,10 @@
    "assets/shots/synapse-2.jpg",
    "assets/shots/synapse-3.jpg"
   ],
-  "changed": 1796725732000,
-  "whatsnew": "Daily test reminders now show today's test with your streak on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797599460000,
+  "whatsnew": "Swipe right during a test or the 24 game to stop or step back, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "1bfc459c-123f-4ce0-8c95-ce01a67556f7",
@@ -2004,7 +2027,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "219",
   "icon": "assets/icons/reload.png",
   "shots": [
@@ -2012,10 +2035,10 @@
    "assets/shots/reload-2.jpg",
    "assets/shots/reload-3.jpg"
   ],
-  "changed": 1796731892000,
-  "whatsnew": "Morning check and session reminders now show the reminder with the tendon on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797599327000,
+  "whatsnew": "Hold the screen during a session to pause it and open the session menu with skip, finish and discard, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "235ff735-ad5e-44df-ad52-86f01afbd7fe",
@@ -2026,7 +2049,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.0",
   "category": "213",
   "icon": "assets/icons/offpeak.png",
@@ -2073,7 +2096,7 @@
   "rating": 4.0,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "219",
   "icon": "assets/icons/loyly.png",
   "shots": [
@@ -2081,10 +2104,10 @@
    "assets/shots/loyly-2.jpg",
    "assets/shots/loyly-3.jpg"
   ],
-  "changed": 1795960648000,
-  "whatsnew": "Fixed: the Plan page now scrolls with the buttons and by touch, so you can set rounds, sauna, cold and rest times and save them with OK on every watch.",
+  "changed": 1797599216000,
+  "whatsnew": "Hold the screen during a session to open the menu with next phase, finish and discard, even with the touch lock on, and with the lock off a tap now moves to the next phase, so touch watches such as vívoactive and Venu no longer need a button.",
   "devices": 161,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "d553ee86-1c94-4398-9bf9-2e02b53794d1",
@@ -2096,7 +2119,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/sledline.png",
   "shots": [
@@ -2104,10 +2127,10 @@
    "assets/shots/sledline-2.jpg",
    "assets/shots/sledline-3.jpg"
   ],
-  "changed": 1795618172000,
-  "whatsnew": "",
+  "changed": 1797598975000,
+  "whatsnew": "Hold the screen during a race to open the race menu with pause clock, finish now and discard, even with touch switched off, so touch watches such as vívoactive and Venu no longer need the START button for that.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e2e72d9c-12a7-4053-bd79-5fa0fa6ea30c",
@@ -2426,7 +2449,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/prebeat.png",
   "shots": [
@@ -2434,10 +2457,10 @@
    "assets/shots/prebeat-2.jpg",
    "assets/shots/prebeat-3.jpg"
   ],
-  "changed": 1794172089000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797596376000,
+  "whatsnew": "Hold the screen during a run to pause, save or discard it, and swipe left for a lap, so touch watches such as vívoactive and Venu no longer need a button for that.",
   "devices": 185,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "130f7557-c873-4bea-916f-1ee2e4671332",
@@ -2812,7 +2835,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "206",
   "icon": "assets/icons/dicewise.png",
   "shots": [
@@ -2820,10 +2843,10 @@
    "assets/shots/dicewise-2.jpg",
    "assets/shots/dicewise-3.jpg"
   ],
-  "changed": 1796608046000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797599705000,
+  "whatsnew": "Hold the screen or swipe right during a game to open the pause menu with resume and save and exit, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
   "devices": 185,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "b3a0b5d5-b0b0-448e-923d-c419a5ca263d",
@@ -2951,7 +2974,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "220",
   "icon": "assets/icons/brickwise.png",
   "shots": [
@@ -2959,10 +2982,10 @@
    "assets/shots/brickwise-2.jpg",
    "assets/shots/brickwise-3.jpg"
   ],
-  "changed": 1796603290000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "changed": 1797599091000,
+  "whatsnew": "Hold the screen during a race to open the race menu with next leg, finish and save, even with touch switched off, so touch watches such as vívoactive and Venu no longer need a button for that.",
   "devices": 188,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "9c8073f2-9b2b-4d7d-8493-980a0182bc0a",
@@ -3715,7 +3738,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "221",
   "icon": "assets/icons/sightline.png",
   "shots": [
@@ -3725,10 +3748,10 @@
    "assets/shots/sightline-4.jpg",
    "assets/shots/sightline-5.jpg"
   ],
-  "changed": 1794177308000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797597426000,
+  "whatsnew": "Hold the screen during a swim to open the swim menu with lap, pause and save, even with wet touch switched off, so touch watches such as vívoactive and Venu no longer need the START button for that.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "56fdb2f2-dac3-4a28-a051-58b1f4156191",
@@ -3888,7 +3911,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "205",
   "icon": "assets/icons/yolk.png",
   "shots": [
@@ -3896,10 +3919,10 @@
    "assets/shots/yolk-2.jpg",
    "assets/shots/yolk-3.jpg"
   ],
-  "changed": 1796725216000,
-  "whatsnew": "Egg timer alerts now show which egg goes in or out, with its doneness and cooking time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797597274000,
+  "whatsnew": "Hold the screen during a batch to open the batch menu with pause, stop and exit, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
   "devices": 189,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "af54a959-2564-4117-8de7-7e1e90b807b5",
@@ -4785,7 +4808,7 @@
   "rating": 3.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "213",
   "icon": "assets/icons/propwash.png",
   "shots": [
@@ -4793,10 +4816,10 @@
    "assets/shots/propwash-2.jpg",
    "assets/shots/propwash-3.jpg"
   ],
-  "changed": 1796721359000,
-  "whatsnew": "Go-window alerts now show the start time and length of the flying window on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797597137000,
+  "whatsnew": "Swipe right on the flight timer to save the flight and close it, just like the BACK button, so touch watches such as vívoactive and Venu can save flights by touch.",
   "devices": 170,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "2bf457d8-1a2e-4cf0-8248-5d8e862d3da0",
@@ -4831,7 +4854,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "183",
   "icon": "assets/icons/bonkline.png",
   "shots": [
@@ -4839,10 +4862,10 @@
    "assets/shots/bonkline-2.jpg",
    "assets/shots/bonkline-3.jpg"
   ],
-  "changed": 1793947618000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797561068000,
+  "whatsnew": "Undo accidental logs: tap the field again (or press lap again when lap logging is on) within a few seconds, or use the new setting Remove last logged portion; totals and saved activity data are corrected.",
   "devices": 229,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "3f3c8e51-2137-4007-8105-a844e7fa0504",
@@ -5452,7 +5475,7 @@
   "rating": 4.7,
   "reviews": 3,
   "downloads": 100,
-  "version": "2.0.4",
+  "version": "2.0.5",
   "category": "219",
   "icon": "assets/icons/splitr.png",
   "shots": [
@@ -5460,10 +5483,10 @@
    "assets/shots/splitr-2.jpg",
    "assets/shots/splitr-3.jpg"
   ],
-  "changed": 1794977760000,
-  "whatsnew": "Distance, split, power and stroke rate now show up in Garmin Connect after you save a row.",
+  "changed": 1797590293000,
+  "whatsnew": "Finds WaterRower S4 monitors with Bluetooth (S4 BLE and ComModule) by name too, ignores nearby FTMS treadmills and bikes, sets stroke rate and split to zero when you stop, and the help page has a WaterRower tip.",
   "devices": 178,
-  "updates": 19
+  "updates": 20
  },
  {
   "id": "d5b404a4-cf14-40f6-a12f-e672e607f36c",
@@ -5636,7 +5659,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "220",
   "icon": "assets/icons/intake.png",
   "shots": [
@@ -5644,10 +5667,10 @@
    "assets/shots/intake-2.jpg",
    "assets/shots/intake-3.jpg"
   ],
-  "changed": 1797055709000,
-  "whatsnew": "Intake now records the race itself: choose Start the race and it tracks time, distance, pace and heart rate with GPS like the Run app, buzzes when a gel or drink is due (press START once taken), sets laps with BACK, pauses with START and saves the run to Garmin Connect with your carbs, fluid and sodium, plus a new How it works guide and a sport setting (running, trail, cycling or other).",
+  "changed": 1797596516000,
+  "whatsnew": "During a race, hold the screen and choose Lap to set a lap without the BACK button, so touch watches such as vívoactive and Venu can do it by touch.",
   "devices": 175,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "7f20bc29-8650-421c-b0ee-4b83b9593ee6",
@@ -6978,28 +7001,5 @@
   "whatsnew": "Undo now fully restores deuce and match stats, tiebreaks show side changes, switching sport mid-match asks for confirmation, match duration stops at match point, and the per-set page shows all five sets.",
   "devices": 178,
   "updates": 32
- },
- {
-  "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
-  "slug": "leeway",
-  "name": "Leeway - Daily rhythm and social jetlag",
-  "desc": "Leeway is a body clock for every day. Think of a jet lag coach, but for keeping your own daily rhythm steady at home: five sync points a day, a home rhythm that learns itself, and one number that tells you whether today is holding course or drifting. A 24-hour dial shows your home rhythm as a thin outer ring and today as a thick inner arc, with Sync or Drift in the middle.\n\nChecking in is one tap. Wake and Lights out can come straight from your step count, so on a busy day the other three are all you need. After short nights Leeway asks for less, not more: just Wake and First contact. It is based on the Social Rhythm Metric and research on social jetlag. Leeway is a self-help tool for a steady daily rhythm, not a medical device.\n\nWHAT IT DOES\n- Five sync points: Wake, First contact (your first real contact with another person), Drive (start of your main activity), Main fuel (main meal) and Lights out\n- One tap logs a point now; tap it again to move it in 15-minute steps or remove it\n- Home rhythm per point: Garmin's sleep schedule at first, then the median of your last 7 days and from day 14 of 14 days; or fix a time yourself\n- Sync %: how close today stays to your home rhythm; from 30 minutes off it shows Drift, later (+) or earlier (-)\n- Rhythm map: the five points on the 24-hour dial, filled when within 30 minutes, hollow when off or missed\n- Drift forecast for the next three days, from your recent trend and your own weekday habits, with a tip to steer back\n- Last 7 days: daily Sync, average, social jetlag (weekend versus weekdays) and an optional Pace from Heavy to Overdrive\n- Recovery debt: nights in a row shorter than your home rhythm; after two it becomes a low signal day\n- Running hot: resting heart rate up after a short night, with a quiet note to keep the evening easy\n- Wake and Lights out estimated from your steps every 15 minutes (can be turned off); a tapped time always wins\n- Friendly nudges, at most one in the morning and one in the evening: morning light after a late start, wind down before Lights out after a short night, low signal day (can be turned off)\n- Glance with a small 24-hour dial, Sync or Drift and the next sync point\n- 16 languages, works fully with buttons; touch works too. Everything stays on the watch\n\nWHAT IT NEEDS\nA Garmin watch with Connect IQ 3.1 or newer. Wake and Lights out from steps need the step counter; Running hot needs the resting heart rate in your Garmin profile. Notifications appear on watches with Connect IQ 5.1 or newer; older watches ask to open the app instead.\n\nCo-created with Danielle Campbell, whose idea it was.",
-  "nl": "Leeway is een biologische klok voor elke dag. Denk aan een jetlagcoach, maar dan om thuis je eigen dagritme stabiel te houden: vijf syncpunten per dag, een thuisritme dat zichzelf leert, en één getal dat zegt of vandaag koers houdt of afdrijft. Een 24-uurswijzerplaat toont je thuisritme als dunne buitenring en vandaag als dikke binnenboog, met Sync of Drift in het midden.\n\nInchecken is één tik. Opstaan en Licht uit kunnen rechtstreeks uit je stappenteller komen, zodat je op een drukke dag alleen de andere drie hoeft te doen. Na korte nachten vraagt Leeway minder, niet meer: alleen Opstaan en Eerste contact. Het is gebaseerd op de Social Rhythm Metric en onderzoek naar sociale jetlag. Leeway is een zelfhulpmiddel voor een stabiel dagritme, geen medisch hulpmiddel.\n\nWAT HET DOET\n- Vijf syncpunten: Opstaan, Eerste contact (je eerste echte contact met een ander), Aan de slag (begin van je hoofdactiviteit), Hoofdmaaltijd en Licht uit\n- Eén tik logt een punt op nu; tik nog eens om het per 15 minuten te verschuiven of te verwijderen\n- Thuisritme per punt: eerst het slaapschema van Garmin, daarna de mediaan van je laatste 7 dagen en vanaf dag 14 van 14 dagen; of zet zelf een tijd vast\n- Sync %: hoe dicht vandaag bij je thuisritme blijft; vanaf 30 minuten ernaast toont het Drift, later (+) of eerder (-)\n- Ritmekaart: de vijf punten op de 24-uurswijzerplaat, gevuld binnen 30 minuten, hol als ze ernaast zitten of gemist zijn\n- Driftverwachting voor de komende drie dagen, uit je recente trend en je eigen weekdaggewoontes, met een tip om bij te sturen\n- Laatste 7 dagen: Sync per dag, gemiddelde, sociale jetlag (weekend tegenover werkdagen) en een optioneel Tempo van Zwaar tot Overdrive\n- Hersteltekort: nachten op rij korter dan je thuisritme; na twee wordt het een dag met laag signaal\n- Je draait warm: rusthartslag hoger na een korte nacht, met een rustige notitie om de avond kalm te houden\n- Opstaan en Licht uit elke 15 minuten geschat uit je stappen (uit te zetten); een getikte tijd wint altijd\n- Vriendelijke duwtjes, hooguit één in de ochtend en één in de avond: ochtendlicht na een late start, afbouwen voor Licht uit na een korte nacht, dag met laag signaal (uit te zetten)\n- Glance met een kleine 24-uurswijzerplaat, Sync of Drift en het volgende syncpunt\n- 16 talen, volledig te bedienen met knoppen; aanraken werkt ook. Alles blijft op het horloge\n\nWAT HET NODIG HEEFT\nEen Garmin-horloge met Connect IQ 3.1 of nieuwer. Opstaan en Licht uit uit stappen hebben de stappenteller nodig; Je draait warm heeft de rusthartslag in je Garmin-profiel nodig. Meldingen verschijnen op horloges met Connect IQ 5.1 of nieuwer; oudere horloges vragen in plaats daarvan of je de app wilt openen.\n\nSamen gemaakt met Danielle Campbell, van wie het idee is.",
-  "type": "2",
-  "rating": 0,
-  "reviews": 0,
-  "downloads": 0,
-  "version": "1.0.0",
-  "category": "207",
-  "icon": "assets/icons/leeway.png",
-  "shots": [
-   "assets/shots/leeway-1.jpg",
-   "assets/shots/leeway-2.jpg",
-   "assets/shots/leeway-3.jpg"
-  ],
-  "changed": 1797546065000,
-  "whatsnew": "",
-  "devices": 106,
-  "updates": 1
  }
 ]
