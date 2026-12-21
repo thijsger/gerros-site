@@ -30,8 +30,8 @@
 </div></header>
 <main class="prose"><div class="wrap">
   <h1>Your data stays on your watch.</h1>
-  <p class="updated">Privacy policy for all GerrOS apps, last updated 6 September 2026</p>
-  <p>GerrOS builds apps for Garmin (Connect IQ) and, soon, Wear OS watches. This policy explains what the apps do with your data. The short version: they keep it on the device and do not send it to us.</p>
+  <p class="updated">Privacy policy for all GerrOS apps, last updated 21 December 2026</p>
+  <p>GerrOS builds apps for Garmin (Connect IQ) and Wear OS watches, and SayNext for Android phones and audio glasses. SayNext works differently from the watch apps and has its own section below. This policy explains what the apps do with your data. The short version: they keep it on the device and do not send it to us.</p>
   <h2>What the apps store</h2>
   <p>Everything you enter (expenses, shifts, fasting windows, lists, talks, race results, settings) is saved in the app's own storage on the watch. Some apps read data the watch already has, such as heart rate, steps, calories, barometric pressure, GPS position or the weather, to do their job. That data is processed on the watch and is not transmitted to GerrOS.</p>
   <h2>What we do not do</h2>
@@ -47,8 +47,19 @@
     <li><b>Quota</b> shows your Claude and Codex usage limits. A small script on your own computer reads them and sends one line of numbers (percentages and reset times) to the free relay ntfy.sh, under the pair code shown on your watch; the watch fetches that line. No tokens, names or e-mail addresses are sent, and we run no server for it. ntfy.sh keeps the line for 12 hours. Remove the script with the command on gerros.app/quota.</li>
     <li><b>RallyPoint</b> can show a live scoreboard on a web page if you switch that on. Only the scores and player names you entered are sent, to a page identified by a code you choose. Leave the feature off and nothing is sent.</li>
   </ul>
+  <h2 id="saynext">SayNext (Android phones and audio glasses)</h2>
+  <p>SayNext reads a checklist aloud and moves on when you say "next". This section applies to SayNext and goes before the general text on this page.</p>
+  <ul>
+    <li><b>Your lists</b> are saved in the app's own storage on your phone. GerrOS does not receive them. If you have Android backup switched on, Google may include them in the backup of your phone.</li>
+    <li><b>Microphone:</b> used only while a list is running, and only after you allow it, to hear commands such as "next". On audio glasses the microphone of the glasses is used. SayNext does not record or save audio, and GerrOS never receives it.</li>
+    <li><b>Speech recognition:</b> done on the phone itself when your phone supports that. Otherwise SayNext uses the speech service installed on your phone, often Google's. That service may process the audio online under its own privacy policy. You can refuse the microphone and tap through the list instead.</li>
+    <li><b>Reading aloud:</b> done by the text-to-speech service set on your phone.</li>
+    <li><b>Purchase:</b> the one-time purchase for unlimited lists goes through Google Play. Google handles the payment; GerrOS never sees your payment details. Google's payment component inside the app may send technical diagnostic data to Google.</li>
+    <li><b>No</b> accounts, advertising or analytics by GerrOS.</li>
+    <li><b>Deleting:</b> delete a list in the app, or uninstall SayNext to remove everything from the phone. A backup is managed in your Google account.</li>
+  </ul>
   <h2>Purchases</h2>
-  <p>Paid apps are sold through the Garmin Connect IQ Store. Garmin handles the payment; GerrOS never sees your payment details. Garmin's own privacy policy applies to the store and to your Garmin account.</p>
+  <p>Paid Garmin apps are sold through the Garmin Connect IQ Store. Garmin handles the payment; GerrOS never sees your payment details. Garmin's own privacy policy applies to the store and to your Garmin account.</p>
   <h2>Deleting your data</h2>
   <p>Uninstall the app from your watch and its data is gone. Most apps also offer a "clear" or "reset" option in their settings.</p>
   <h2>Contact</h2>
