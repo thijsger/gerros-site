@@ -1,5 +1,105 @@
 [
  {
+  "id": "448ecea8-f340-4776-917e-b53b7e1b3859",
+  "slug": "eyepiece",
+  "name": "Eyepiece - Telescope Observing Planner",
+  "desc": "What can you point the telescope at right now, and which eyepiece goes in first? Eyepiece plans the night for your telescope, your sky and this hour. It keeps what stands high enough in the dark, works out how clearly each object stands out from your sky, and puts what sets first at the top.\nThe big name is your next object, with a ring for how easy it is, the eyepiece to use, where to look and until when. The eyepiece view draws it at its true size in your field, turned as in your telescope.\n\nWHAT IT DOES\n- 110 Messier objects, 112 from NGC and IC, 45 double stars, the Moon and the planets\n- Easy, fair, hard or not visible, from surface brightness, sky class, moonlight and your aperture\n- Three telescopes, binoculars and up to eight eyepieces, with field and exit pupil\n- Plan in order of setting time, with short moves in between, and a Messier marathon mode\n- Star hop: which bright star to start from, how far and in which direction\n- Moons of Jupiter with transits, shadows and eclipses of the night\n- Night length, hours without the Moon and the hour from which dew is likely\n- Logbook with date and your own verdict, from which the app learns your eye and sky\n- Filter on type, red night mode, glance with the best object now, 16 languages\n\nGOOD TO KNOW\n- Visibility is an estimate in classes: haze, light nearby and experience count too\n- Dew needs weather data from the phone; everything else works without\n- Never point a telescope at the Sun without a proper filter",
+  "nl": "Waar kun je de telescoop nu op richten, en welk oculair gaat er eerst in? Eyepiece plant de nacht voor jouw telescoop, jouw hemel en dit uur. Het houdt over wat in het donker hoog genoeg staat, rekent uit hoe goed elk object tegen jouw hemel afsteekt en zet bovenaan wat het eerst ondergaat.\nDe grote naam is je volgende object, met een ring voor hoe makkelijk het is, het oculair, waar je kijkt en tot wanneer. Het oculairbeeld tekent het op ware grootte in jouw beeldveld, gedraaid zoals in je telescoop.\n\nWAT HET DOET\n- 110 Messier-objecten, 112 uit NGC en IC, 45 dubbelsterren, de maan en de planeten\n- Makkelijk, redelijk, moeilijk of niet te zien, uit oppervlaktehelderheid, hemelklasse, maanlicht en je opening\n- Drie telescopen, een verrekijker en tot acht oculairs, met beeldveld en uittredepupil\n- Plan op volgorde van ondergaan, met korte verplaatsingen, en een Messier-marathon\n- Sterhop: bij welke heldere ster je begint, hoe ver en welke kant op\n- Manen van Jupiter met overgangen, schaduwen en verduisteringen van de nacht\n- Lengte van de nacht, uren zonder maan en vanaf wanneer dauw waarschijnlijk is\n- Logboek met datum en je eigen oordeel, waaruit de app jouw oog en hemel leert kennen\n- Filter op soort, rode nachtstand, glance met het beste object nu, 16 talen\n\nGOED OM TE WETEN\n- Zichtbaarheid is een schatting in klassen: nevel, licht in de buurt en ervaring tellen ook mee\n- Dauw heeft weergegevens van de telefoon nodig; de rest werkt zonder\n- Richt een telescoop nooit op de zon zonder goed filter",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "256",
+  "icon": "assets/icons/eyepiece.png",
+  "shots": [
+   "assets/shots/eyepiece-1.jpg",
+   "assets/shots/eyepiece-2.jpg",
+   "assets/shots/eyepiece-3.jpg",
+   "assets/shots/eyepiece-4.jpg",
+   "assets/shots/eyepiece-5.jpg"
+  ],
+  "changed": 1797955424000,
+  "whatsnew": "",
+  "devices": 164,
+  "updates": 1
+ },
+ {
+  "id": "8595c7c7-6294-493d-9767-2b9c12204eb9",
+  "slug": "coopwise",
+  "name": "Coopwise - Chicken Coop Planner",
+  "desc": "Coopwise keeps your backyard chickens on schedule: when to close the coop, how many eggs to expect and when the feed runs out.\n• Door times for tonight from dusk at your place, plus your own margin\n• Tap \"All inside\" and it learns when your hens really go in, a bit earlier on cloudy evenings\n• Door alarm that asks again, up to three times, while you have not said the coop is closed\n• Expected eggs today from breed, age, daylight, molt and weather, corrected by your own counts\n• Three days clearly below normal? A list of what to check first\n• Daylight over the year and a morning lamp plan, one hour a week at most\n• Feed left in days, the date the bag is empty, and the cost per egg\n• Egg basket with a date per egg, the oldest first\n• Molt calendar, frost and heat messages, and a list for whoever looks after the hens\n• Glance: door time and eggs of today\n18 breeds, up to 6 groups. The numbers for breed, feed and molt are starting values; your own counts take over. Always look whether everyone is in. With the app closed a message can come up to 5 minutes late. Your data stay on the watch.",
+  "nl": "Coopwise houdt je kippen op schema: wanneer het hok dicht moet, hoeveel eieren je kunt verwachten en wanneer het voer op is.\n• Deurtijden voor vanavond uit de schemer op jouw plek, plus je eigen marge\n• Tik op \"Allen binnen\" en de app leert wanneer jouw kippen echt naar binnen gaan, iets eerder op bewolkte avonden\n• Deuralarm dat opnieuw vraagt, tot drie keer, zolang jij niet zegt dat het hok dicht is\n• Verwachte eieren vandaag uit ras, leeftijd, daglicht, rui en weer, bijgestuurd door je eigen tellingen\n• Drie dagen duidelijk minder? Een lijst van wat je het eerst nakijkt\n• Daglicht over het jaar en een plan voor een ochtendlamp, hooguit een uur per week erbij\n• Voer in dagen, de datum waarop de zak leeg is, en de kosten per ei\n• Eiermand met een datum per ei, de oudste eerst\n• Ruikalender, vorst- en hittemelding, en een lijst voor de oppas\n• Glance: deurtijd en eieren van vandaag\n18 rassen, tot 6 groepen. De getallen voor ras, voer en rui zijn startwaarden; je eigen tellingen nemen het over. Kijk altijd of iedereen binnen is. Met de app dicht kan een melding tot 5 minuten later komen. Je gegevens blijven op het horloge.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "208",
+  "icon": "assets/icons/coopwise.png",
+  "shots": [
+   "assets/shots/coopwise-1.jpg",
+   "assets/shots/coopwise-2.jpg",
+   "assets/shots/coopwise-3.jpg",
+   "assets/shots/coopwise-4.jpg",
+   "assets/shots/coopwise-5.jpg"
+  ],
+  "changed": 1797946649000,
+  "whatsnew": "",
+  "devices": 164,
+  "updates": 1
+ },
+ {
+  "id": "3512e253-231f-4069-8f9e-7ecccf1bc6d2",
+  "slug": "nightsplit",
+  "name": "Nightsplit - Baby Night Shift Planner",
+  "desc": "Nightsplit shares out the night with a baby, so that both of you get one long stretch of sleep.\n• Fill in roughly when your baby wakes up. Nightsplit compares every way to divide the turns and picks the one that gives whoever sleeps least the longest block\n• One look: how long you can sleep in a row, from when to when, and when your next turn is\n• One big button in the dark: Awake, and Done when the baby is back to sleep\n• Baby early or late? The rest of the night is planned again, and you see whether swapping turns pays\n• Vibrates only for the one whose turn it is. Each parent on their own watch: take over the plan with a short number code\n• Bottle, breast or both: who breastfeeds, how long that takes, and when to pump before the long block\n• Early shift, a later bedtime, slow to fall asleep, own room, or a helper who takes a few turns\n• Twins: together or one after the other\n• Learns the time between two wakings, before and after 3:00, and how long a turn takes\n• Balance over seven nights: who had less sleep, who gets the long block, who could use a nap\n• Red colours at night, a glance with your next turn, and it works with buttons only\nAll times are estimates. The message can come up to 5 minutes late and a watch in sleep mode may stay silent. Nightsplit gives no advice about feeding or health: follow your midwife or health clinic. No account, no internet.",
+  "nl": "Nightsplit verdeelt de nacht met een baby, zodat jullie allebei één lang stuk achter elkaar slapen.\n• Vul ongeveer in wanneer je baby wakker wordt. Nightsplit vergelijkt alle verdelingen en kiest die waarbij degene met de minste slaap het langste blok krijgt\n• In één blik: hoe lang je achter elkaar kunt slapen, van wanneer tot wanneer, en wanneer je weer aan de beurt bent\n• Eén grote knop in het donker: Wakker, en Klaar als de baby weer slaapt\n• Baby vroeg of laat? De rest van de nacht wordt opnieuw verdeeld en je ziet of ruilen loont\n• Trilt alleen voor wie aan de beurt is. Allebei een eigen horloge: neem het plan over met een korte cijfercode\n• Fles, borst of allebei: wie voedt, hoe lang dat duurt, en wanneer je kolft vóór het lange blok\n• Vroege dienst, later naar bed, moeilijk inslapen, aparte kamer, of een hulp die een paar beurten neemt\n• Tweeling: samen of na elkaar\n• Leert de tijd tussen twee keer wakker, vóór en na 3:00, en hoe lang een beurt duurt\n• Balans over zeven nachten: wie minder sliep, wie het lange blok krijgt en wie een dutje kan gebruiken\n• Rode kleuren in de nacht, een glance met je volgende beurt, en ook met alleen knoppen te bedienen\nAlle tijden zijn schattingen. De melding kan tot 5 minuten te laat komen en een horloge in slaapmodus kan stil blijven. Nightsplit geeft geen advies over voeding of gezondheid: volg je verloskundige of het consultatiebureau. Geen account, geen internet.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "208",
+  "icon": "assets/icons/nightsplit.png",
+  "shots": [
+   "assets/shots/nightsplit-1.jpg",
+   "assets/shots/nightsplit-2.jpg",
+   "assets/shots/nightsplit-3.jpg",
+   "assets/shots/nightsplit-4.jpg",
+   "assets/shots/nightsplit-5.jpg"
+  ],
+  "changed": 1797944709000,
+  "whatsnew": "",
+  "devices": 164,
+  "updates": 1
+ },
+ {
+  "id": "7899d7df-fc26-4e9d-afa3-139093822108",
+  "slug": "meterwise",
+  "name": "Meterwise - Gas & Electricity Meter Readings",
+  "desc": "Type in what your meter shows and Meterwise tells you whether you used less, or whether it was just a mild week.\n• Enter readings with figure rolls, like on the meter itself, by touch or with the buttons\n• Splits your use into heating and the rest with degree days, so weather and habits are told apart\n• Shows in per cent how your last weeks compare with what your home normally takes in that weather\n• Forecast for a normal year from ten years of temperatures at your place, with a margin\n• The coming seven days: how cold it gets and how much you will use\n• Costs of your contract year against your instalments: money back or extra to pay\n• What a thermostat one degree lower saves in a year\n• Warns when a meter runs much faster than expected: boiler, leak or something left on\n• Gas, electricity day and night, solar feed-in, water and heat, in m³, ft³, CCF, kWh, GJ or gallons\n• New meter, counter past 99999 or running back: all handled. A typing check catches wrong figures\n• Reminder to read the meter, readings in and out as text, and a glance\nA comparison starts after about eight readings, a week apart works best. Temperatures come through your phone from Open-Meteo, for your place rounded to about 10 km; your readings are not sent. All forecasts are estimates: the bill of your supplier is what counts.",
+  "nl": "Vul in wat je meter aangeeft en Meterwise vertelt of je zuiniger was, of dat het gewoon een zachte week was.\n• Standen invoeren met cijferrollen, net als op de meter zelf, met touch of met de knoppen\n• Splitst je verbruik met graaddagen in stoken en de rest, zodat je weer en gewoonte uit elkaar houdt\n• Laat in procenten zien hoe je laatste weken afsteken bij wat je huis normaal verbruikt bij dat weer\n• Prognose voor een normaal jaar uit tien jaar temperaturen op jouw plek, met een marge\n• De komende zeven dagen: hoe koud het wordt en hoeveel je gaat verbruiken\n• Kosten van je contractjaar naast je termijnen: geld terug of bijbetalen\n• Wat een thermostaat die één graad lager staat in een jaar scheelt\n• Waarschuwt als een meter veel harder loopt dan verwacht: ketel, lek of iets dat aan staat\n• Gas, stroom dag en nacht, teruglevering, water en warmte, in m³, ft³, kWh, GJ en meer\n• Nieuwe meter, teller voorbij 99999 of teruglopen: het klopt allemaal. Een controle vangt typefouten\n• Herinnering om af te lezen, standen als tekst erin en eruit, en een glance\nVergelijken kan na zo'n acht standen, elke week aflezen werkt het best. De temperaturen komen via je telefoon van Open-Meteo, voor je plaats afgerond op zo'n 10 km; je standen worden niet verstuurd. Alle prognoses zijn schattingen: de rekening van je leverancier telt.",
+  "type": "2",
+  "rating": 0,
+  "reviews": 0,
+  "downloads": 0,
+  "version": "1.0.0",
+  "category": "213",
+  "icon": "assets/icons/meterwise.png",
+  "shots": [
+   "assets/shots/meterwise-1.jpg",
+   "assets/shots/meterwise-2.jpg",
+   "assets/shots/meterwise-3.jpg",
+   "assets/shots/meterwise-4.jpg",
+   "assets/shots/meterwise-5.jpg"
+  ],
+  "changed": 1797944652000,
+  "whatsnew": "",
+  "devices": 164,
+  "updates": 1
+ },
+ {
   "id": "ddb8b9aa-b8f7-4dad-95f1-612930f6eb9a",
   "slug": "tensile",
   "name": "Tensile - Resistance Band Load",
@@ -59,7 +159,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "215",
   "icon": "assets/icons/shovelcast.png",
   "shots": [
@@ -69,10 +169,10 @@
    "assets/shots/shovelcast-4.jpg",
    "assets/shots/shovelcast-5.jpg"
   ],
-  "changed": 1797929747000,
-  "whatsnew": "",
+  "changed": 1797957222000,
+  "whatsnew": "Mistakes in the Japanese and Finnish translations have been corrected.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "14825dfe-0006-4dd0-8efd-0b85ae1fabcb",
@@ -334,7 +434,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/clockshift.png",
   "shots": [
@@ -344,10 +444,10 @@
    "assets/shots/clockshift-4.jpg",
    "assets/shots/clockshift-5.jpg"
   ],
-  "changed": 1797892294000,
-  "whatsnew": "",
+  "changed": 1797957171000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "c4ad4f39-f74b-404b-89ff-b92377c67bec",
@@ -409,7 +509,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/backsoon.png",
   "shots": [
@@ -419,10 +519,10 @@
    "assets/shots/backsoon-4.jpg",
    "assets/shots/backsoon-5.jpg"
   ],
-  "changed": 1797880673000,
-  "whatsnew": "",
+  "changed": 1797957196000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8f67e71c-7e8f-4d9b-8f31-c99aee25d110",
@@ -2984,7 +3084,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "219",
   "icon": "assets/icons/habitless.png",
   "shots": [
@@ -2994,10 +3094,10 @@
    "assets/shots/habitless-4.jpg",
    "assets/shots/habitless-5.jpg"
   ],
-  "changed": 1796678807000,
-  "whatsnew": "Notifications now show their message on every watch, including the Venu 4, fenix 8 and vivoactive 6, instead of only the app name, and the glance title is no longer cut off on round watches.",
+  "changed": 1797957970000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "cbe853f7-e460-4480-bc96-fa18a695acc3",
@@ -3608,7 +3708,7 @@
   "rating": 2.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "219",
   "icon": "assets/icons/ebbcast.png",
   "shots": [
@@ -3616,10 +3716,10 @@
    "assets/shots/ebbcast-2.jpg",
    "assets/shots/ebbcast-3.jpg"
   ],
-  "changed": 1797932374000,
-  "whatsnew": "New look with your likely level at bedtime as one big number, a first estimate about 2 hours after you wake up on day one, and a What if page for a quiet day, a busy day or a workout.",
+  "changed": 1797958039000,
+  "whatsnew": "Fixed: the app could stop when you opened the Info page, and on square watches the last button on a page could be missing.",
   "devices": 156,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "aa5df0a1-aa50-4117-b810-db6c08670588",
