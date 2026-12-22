@@ -234,7 +234,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "222",
   "icon": "assets/icons/marchday.png",
   "shots": [
@@ -244,10 +244,10 @@
    "assets/shots/marchday-4.jpg",
    "assets/shots/marchday-5.jpg"
   ],
-  "changed": 1797559546000,
-  "whatsnew": "First version.",
+  "changed": 1797881954000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
@@ -259,7 +259,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/leeway.png",
   "shots": [
@@ -267,10 +267,10 @@
    "assets/shots/leeway-2.jpg",
    "assets/shots/leeway-3.jpg"
   ],
-  "changed": 1797524459000,
-  "whatsnew": "First release.",
+  "changed": 1797881826000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "f6d7371d-d34c-4b8c-8975-8a9efecf8365",
@@ -343,7 +343,7 @@
    "assets/shots/underline-5.jpg"
   ],
   "changed": 1797330536000,
-  "whatsnew": "",
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
   "updates": 1
  },
@@ -357,7 +357,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/agepace.png",
   "shots": [
@@ -367,10 +367,10 @@
    "assets/shots/agepace-4.jpg",
    "assets/shots/agepace-5.jpg"
   ],
-  "changed": 1797330501000,
-  "whatsnew": "",
+  "changed": 1797881326000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "592fda36-d8e8-45a8-b48a-88c625fdc8af",
@@ -382,7 +382,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/gelpoint.png",
   "shots": [
@@ -392,10 +392,10 @@
    "assets/shots/gelpoint-4.jpg",
    "assets/shots/gelpoint-5.jpg"
   ],
-  "changed": 1797330460000,
-  "whatsnew": "",
+  "changed": 1797881567000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "715c7a8d-3467-4c16-a097-b6f94166a559",
@@ -432,7 +432,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/perkilo.png",
   "shots": [
@@ -442,10 +442,10 @@
    "assets/shots/perkilo-4.jpg",
    "assets/shots/perkilo-5.jpg"
   ],
-  "changed": 1797222039000,
-  "whatsnew": "",
+  "changed": 1797882085000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "cc8ed783-7ffc-421e-9903-ffec595f6712",
@@ -818,7 +818,7 @@
    "assets/shots/restride-5.jpg"
   ],
   "changed": 1797190198000,
-  "whatsnew": "",
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
   "updates": 1
  },
@@ -882,7 +882,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/stackwise.png",
   "shots": [
@@ -892,10 +892,10 @@
    "assets/shots/stackwise-4.jpg",
    "assets/shots/stackwise-5.jpg"
   ],
-  "changed": 1797186115000,
-  "whatsnew": "",
+  "changed": 1797882688000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "1c3df7a3-4057-4c34-b52c-9f26e8187e0d",
@@ -3838,7 +3838,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "2.2.1",
+  "version": "2.2.2",
   "category": "202",
   "icon": "assets/icons/lastpage.png",
   "shots": [
@@ -3848,10 +3848,10 @@
    "assets/shots/lastpage-4.jpg",
    "assets/shots/lastpage-5.jpg"
   ],
-  "changed": 1796729685000,
-  "whatsnew": "Reading reminders now show the message with your streak or current book on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "changed": 1797881693000,
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 185,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "5ae53323-9c5b-48d6-8474-c04dc1492845",
@@ -5734,7 +5734,7 @@
    "assets/shots/splitr-3.jpg"
   ],
   "changed": 1797782975000,
-  "whatsnew": "New page Nearby devices on the connect screen and in Connection help: it lists every Bluetooth device the watch sees, sorted by signal, so you can pick your rower by hand even when it sends no name (some WaterRower S4); Rowcast remembers your choice and connects to it automatically next time.",
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
   "updates": 21
  },
@@ -6033,7 +6033,7 @@
    "assets/shots/studo-3.jpg"
   ],
   "changed": 1796680337000,
-  "whatsnew": "Study reminders and block alerts now show the message with the number of blocks or minutes on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
   "updates": 11
  },
@@ -6586,7 +6586,7 @@
    "assets/shots/racecast-5.jpg"
   ],
   "changed": 1795240294000,
-  "whatsnew": "Page dots now follow the screen edge and no longer overlap the ring or other content.",
+  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
   "updates": 12
  },
@@ -6872,7 +6872,7 @@
   "rating": 3.3,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.1.0",
+  "version": "2.1.1",
   "category": "254",
   "icon": "assets/icons/smokeless.png",
   "shots": [
@@ -6882,22 +6882,22 @@
    "assets/shots/smokeless-4.jpg",
    "assets/shots/smokeless-5.jpg"
   ],
-  "changed": 1797872755000,
-  "whatsnew": "You can now pick a quit date in the future, such as 1 January: the app and the glance count down to it, and your smoke-free time starts by itself on the day.",
+  "changed": 1797879733000,
+  "whatsnew": "Buttons are easier to read on watches without an AMOLED screen, such as the fēnix 7.",
   "devices": 153,
-  "updates": 18
+  "updates": 19
  },
  {
   "id": "cec46a63-db0b-4506-b046-2a59e120d2d0",
   "slug": "fasted",
-  "name": "Fasted – Intermittent Fasting",
-  "desc": "Fasted turns intermittent fasting into one clear number: how long you have been fasting, how far you are from your goal, and what your body is doing right now.\n\nPress START and the ring fills toward your target. Ten fasting phases explain what changes along the way, from blood sugar settling to deep autophagy. When you reach your goal your watch buzzes, and it warns you in time before your eating window closes.\n\nCHOOSE YOUR RHYTHM\n• 16:8, 18:6, 20:4, 14:10, OMAD or 12:12 — or set your own number of hours\n• Fajr to Maghrib for Ramadan: your watch works out today's dawn and sunset from your position and wakes you for Suhoor\n• A daily schedule with a fixed eating window, if you prefer to plan ahead\n\nIT RUNS ITSELF\nSwitch on auto-start and auto-stop and the app follows your schedule, even while it is closed. Everything is set on the watch itself — protocol, schedule, alerts, weekly goal — so you rarely need your phone.\n\nWHAT YOU GET BACK\n• A seven-day chart, streaks, records and a weekly goal you set yourself\n• Sixteen badges for hours fasted, willpower and consistency\n• Your eating rhythm: the hours you actually eat, mapped across the day\n• A glance view with your progress without opening the app\n\nInterface in English, Dutch, German, French and Spanish. Everything stays on your watch: no account, no internet connection, no data sent anywhere.\n\nFasted is not medical advice. Talk to a doctor before fasting if you are pregnant, diabetic or taking medication.",
-  "nl": "Fasted maakt van intervalvasten één duidelijk getal: hoe lang je al vast, hoe ver je nog van je doel bent, en wat je lichaam op dit moment doet.\n\nDruk op START en de ring loopt vol richting je doel. Tien vastenfases leggen uit wat er onderweg verandert, van een dalende bloedsuiker tot diepe autofagie. Bij je doel trilt je horloge, en voordat je eetvenster sluit waarschuwt hij je op tijd.\n\nKIES JE RITME\n• 16:8, 18:6, 20:4, 14:10, OMAD of 12:12 — of stel zelf het aantal uren in\n• Fajr tot Maghrib voor de ramadan: je horloge berekent de dageraad en zonsondergang van vandaag uit je locatie en wekt je voor de suhoor\n• Een dagschema met een vast eetvenster, als je liever vooruit plant\n\nHIJ DRAAIT VANZELF\nZet automatisch starten en stoppen aan en de app volgt je schema, ook als hij dicht is. Alles stel je op het horloge zelf in — protocol, schema, meldingen, weekdoel — dus je telefoon heb je zelden nodig.\n\nWAT JE ERVOOR TERUGKRIJGT\n• Een grafiek van zeven dagen, reeksen, records en een weekdoel dat je zelf kiest\n• Zestien badges voor gevaste uren, wilskracht en regelmaat\n• Je eetritme: de uren waarop je echt eet, uitgezet over de dag\n• Een glance met je voortgang zonder de app te openen\n\nInterface in het Nederlands, Engels, Duits, Frans en Spaans. Alles blijft op je horloge: geen account, geen internetverbinding, geen data die ergens naartoe gaat.\n\nFasted is geen medisch advies. Overleg met een arts voordat je gaat vasten als je zwanger bent, diabetes hebt of medicijnen gebruikt.",
+  "name": "Fasted – Intermittent Fasting Timer",
+  "desc": "An intermittent fasting timer on your wrist, for 16:8, 18:6, OMAD or your own hours. You get a message halfway, another before you reach your goal, and a short explanation of every fasting phase. Starting in January? Press START and your first fast is running.\n\nFasted turns intermittent fasting into one clear number: how long you have been fasting, how far you are from your goal, and what your body is doing right now.\n\nPress START and the ring fills toward your target. Ten fasting phases explain what changes along the way, from blood sugar settling to deep autophagy. When you reach your goal your watch buzzes, and it warns you in time before your eating window closes.\n\nCHOOSE YOUR RHYTHM\n• 16:8, 18:6, 20:4, 14:10, OMAD or 12:12 — or set your own number of hours\n• Fajr to Maghrib for Ramadan: your watch works out today's dawn and sunset from your position and wakes you for Suhoor\n• A daily schedule with a fixed eating window, if you prefer to plan ahead\n\nIT RUNS ITSELF\nSwitch on auto-start and auto-stop and the app follows your schedule, even while it is closed. Everything is set on the watch itself — protocol, schedule, alerts, weekly goal — so you rarely need your phone.\n\nWHAT YOU GET BACK\n• A seven-day chart, streaks, records and a weekly goal you set yourself\n• Sixteen badges for hours fasted, willpower and consistency\n• Your eating rhythm: the hours you actually eat, mapped across the day\n• A glance view with your progress without opening the app\n\nInterface in 16 languages: English, Dutch, German, French, Spanish, Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Traditional Chinese. Everything stays on your watch: no account, no internet connection, no data sent anywhere.\n\nFasted is not medical advice. Talk to a doctor before fasting if you are pregnant, diabetic or taking medication.",
+  "nl": "Een timer voor intervalvasten op je pols, voor 16:8, 18:6, OMAD of je eigen uren. Je krijgt een melding halverwege, nog een vlak voor je doel, en een korte uitleg bij elke vastenfase. Begin je in januari? Druk op START en je eerste vasten loopt.\n\nFasted maakt van intervalvasten één duidelijk getal: hoe lang je al vast, hoe ver je nog van je doel bent, en wat je lichaam op dit moment doet.\n\nDruk op START en de ring loopt vol richting je doel. Tien vastenfases leggen uit wat er onderweg verandert, van een dalende bloedsuiker tot diepe autofagie. Bij je doel trilt je horloge, en voordat je eetvenster sluit waarschuwt hij je op tijd.\n\nKIES JE RITME\n• 16:8, 18:6, 20:4, 14:10, OMAD of 12:12 — of stel zelf het aantal uren in\n• Fajr tot Maghrib voor de ramadan: je horloge berekent de dageraad en zonsondergang van vandaag uit je locatie en wekt je voor de suhoor\n• Een dagschema met een vast eetvenster, als je liever vooruit plant\n\nHIJ DRAAIT VANZELF\nZet automatisch starten en stoppen aan en de app volgt je schema, ook als hij dicht is. Alles stel je op het horloge zelf in — protocol, schema, meldingen, weekdoel — dus je telefoon heb je zelden nodig.\n\nWAT JE ERVOOR TERUGKRIJGT\n• Een grafiek van zeven dagen, reeksen, records en een weekdoel dat je zelf kiest\n• Zestien badges voor gevaste uren, wilskracht en regelmaat\n• Je eetritme: de uren waarop je echt eet, uitgezet over de dag\n• Een glance met je voortgang zonder de app te openen\n\nInterface in 16 talen: Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Pools, Portugees, Tsjechisch, Zweeds, Deens, Noors, Fins, Japans, Koreaans en Traditioneel Chinees. Alles blijft op je horloge: geen account, geen internetverbinding, geen data die ergens naartoe gaat.\n\nFasted is geen medisch advies. Overleg met een arts voordat je gaat vasten als je zwanger bent, diabetes hebt of medicijnen gebruikt.",
   "type": "2",
   "rating": 4.1,
   "reviews": 9,
   "downloads": 100,
-  "version": "3.0.4",
+  "version": "3.1.0",
   "category": "219",
   "icon": "assets/icons/fasted.png",
   "shots": [
@@ -6907,10 +6907,10 @@
    "assets/shots/fasted-4.jpg",
    "assets/shots/fasted-5.jpg"
   ],
-  "changed": 1796678344000,
-  "whatsnew": "Notifications now show their message on every watch, including the Venu 4, fenix 8 and vivoactive 6, instead of only the app name, and the glance title is no longer cut off on round watches.",
+  "changed": 1797877981000,
+  "whatsnew": "New: a notification when you are halfway through your fast, with the time left, your current phase and when you reach your goal. You can switch it off in the settings.\n\nButtons are easier to read on watches without an AMOLED screen, such as the fēnix 7.",
   "devices": 108,
-  "updates": 27
+  "updates": 28
  },
  {
   "id": "b3c49541-6aba-49c8-a271-ee0a4967ee79",
@@ -7164,7 +7164,7 @@
   "rating": 5.0,
   "reviews": 11,
   "downloads": 100,
-  "version": "3.7.0",
+  "version": "3.8.1",
   "category": "205",
   "icon": "assets/icons/sobr.png",
   "shots": [
@@ -7174,10 +7174,10 @@
    "assets/shots/sobr-4.jpg",
    "assets/shots/sobr-5.jpg"
   ],
-  "changed": 1797781654000,
+  "changed": 1797882246000,
   "whatsnew": "New: an alcohol-free challenge. Choose Dry January (1 to 31 January) or your own 7, 14 or 30 days. Sobr shows which day you are on, your alcohol-free days and a ring with one segment per day. A drink does not wipe anything: that day is marked and the challenge goes on. Swipe down or press UP on the main screen to find it. While you have no alcohol on board, the glance shows your challenge (fenix 7, Venu 2, Forerunner 255 and newer). Your drinks, history and settings stay as they are.",
   "devices": 178,
-  "updates": 35
+  "updates": 37
  },
  {
   "id": "67e8316b-2d74-46fe-abda-86ba4e7a4188",
