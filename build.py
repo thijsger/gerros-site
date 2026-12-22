@@ -441,7 +441,7 @@ def page_privacy():
     return f'''
 <main class="prose"><div class="wrap">
   <h1>Your data stays on your watch.</h1>
-  <p class="updated">Privacy policy for all GerrOS apps, last updated 21 December 2026</p>
+  <p class="updated">Privacy policy for all GerrOS apps, last updated 22 December 2026</p>
   <p>GerrOS builds apps for Garmin (Connect IQ) and Wear OS watches, and SayNext for Android phones and audio glasses. SayNext works differently from the watch apps and has its own section below. This policy explains what the apps do with your data. The short version: they keep it on the device and do not send it to us.</p>
   <h2>What the apps store</h2>
   <p>Everything you enter (expenses, shifts, fasting windows, lists, talks, race results, settings) is saved in the app's own storage on the watch. Some apps read data the watch already has, such as heart rate, steps, calories, barometric pressure, GPS position or the weather, to do their job. That data is processed on the watch and is not transmitted to GerrOS.</p>
@@ -453,11 +453,16 @@ def page_privacy():
   </ul>
   <h2>Apps that use the internet</h2>
   <ul>
+    <li><b>Cashtrip</b> fetches exchange rates from the public service Frankfurter (frankfurter.dev). The request contains only two currency codes, such as EUR and USD.</li>
     <li><b>Convertr</b> fetches current exchange rates from a public rates service. The request contains no personal data.</li>
     <li><b>Domora</b> connects your watch to your own Home Assistant. Your address and an access token are stored on the watch and are sent only to your own Home Assistant, through the Garmin Connect app on your phone. If you pair with the QR code, the pairing page on gerros.app creates that token in your Home Assistant and hands it to the watch encrypted: the key is made on the watch, travels only inside the QR code to your phone and never reaches a server. A relay server holds the encrypted message for at most 10 minutes and deletes it as soon as the watch has fetched it. The pairing page remembers the address of your Home Assistant in your phone's browser so you do not have to type it again. You can remove the token at any time in your Home Assistant profile.</li>
     <li><b>Quota</b> shows your Claude and Codex usage limits. A small script on your own computer reads them and sends one line of numbers (percentages and reset times) to the free relay ntfy.sh, under the pair code shown on your watch; the watch fetches that line. No tokens, names or e-mail addresses are sent, and we run no server for it. ntfy.sh keeps the line for 12 hours. Remove the script with the command on gerros.app/quota.</li>
     <li><b>RallyPoint</b> can show a live scoreboard on a web page if you switch that on. Only the scores and player names you entered are sent, to a page identified by a code you choose. Leave the feature off and nothing is sent.</li>
+    <li><b>Sunpatch</b> sends a position to the weather service Open-Meteo (open-meteo.com) to get the sunshine forecast. The position is rounded to about 1 km.</li>
+    <li><b>Bugcast</b>, <b>Cloudsea</b> and <b>Paddlecast</b> send a position to Open-Meteo to get the forecast for that spot. The position is rounded to about 100 m.</li>
+    <li><b>Dirtcast</b> sends the position of each trail to Open-Meteo, rounded to about 100 m. If you type a place name, that name is sent to Open-Meteo to look it up. If it is not found there, the name goes to the map search Photon (photon.komoot.io), together with your own position or that of one of your trails, rounded to about 1 km.</li>
   </ul>
+  <p>These weather, map and exchange-rate services are not run by GerrOS. The apps send them no name, e-mail address or account. As with any internet request, a service can see the internet address the request comes from; its own privacy policy applies.</p>
   <h2 id="saynext">SayNext (Android phones and audio glasses)</h2>
   <p>SayNext reads a checklist aloud and moves on when you say "next". This section applies to SayNext and goes before the general text on this page.</p>
   <ul>
