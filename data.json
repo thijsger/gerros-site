@@ -8,7 +8,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "206",
   "icon": "assets/icons/mainline.png",
@@ -33,7 +33,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "213",
   "icon": "assets/icons/aliquot.png",
@@ -158,7 +158,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "218",
   "icon": "assets/icons/canteen.png",
@@ -253,13 +253,13 @@
   "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
   "slug": "leeway",
   "name": "Leeway - Daily rhythm and social jetlag",
-  "desc": "Leeway is a body clock for every day. Think of a jet lag coach, but for keeping your own daily rhythm steady at home: five sync points a day, a home rhythm that learns itself, and one number that tells you whether today is holding course or drifting. A 24-hour dial shows your home rhythm as a thin outer ring and today as a thick inner arc, with Sync or Drift in the middle.\n\nChecking in is one tap. Wake and Lights out can come straight from your step count, so on a busy day the other three are all you need. After short nights Leeway asks for less, not more: just Wake and First contact. It is based on the Social Rhythm Metric and research on social jetlag. Leeway is a self-help tool for a steady daily rhythm, not a medical device.\n\nWHAT IT DOES\n- Five sync points: Wake, First contact (your first real contact with another person), Drive (start of your main activity), Main fuel (main meal) and Lights out\n- One tap logs a point now; tap it again to move it in 15-minute steps or remove it\n- Home rhythm per point: Garmin's sleep schedule at first, then the median of your last 7 days and from day 14 of 14 days; or fix a time yourself\n- Sync %: how close today stays to your home rhythm; from 30 minutes off it shows Drift, later (+) or earlier (-)\n- Rhythm map: the five points on the 24-hour dial, filled when within 30 minutes, hollow when off or missed\n- Drift forecast for the next three days, from your recent trend and your own weekday habits, with a tip to steer back\n- Last 7 days: daily Sync, average, social jetlag (weekend versus weekdays) and an optional Pace from Heavy to Overdrive\n- Recovery debt: nights in a row shorter than your home rhythm; after two it becomes a low signal day\n- Running hot: resting heart rate up after a short night, with a quiet note to keep the evening easy\n- Wake and Lights out estimated from your steps every 15 minutes (can be turned off); a tapped time always wins\n- Friendly nudges, at most one in the morning and one in the evening: morning light after a late start, wind down before Lights out after a short night, low signal day (can be turned off)\n- Glance with a small 24-hour dial, Sync or Drift and the next sync point\n- 16 languages, works fully with buttons; touch works too. Everything stays on the watch\n\nWHAT IT NEEDS\nA Garmin watch with Connect IQ 3.1 or newer. Wake and Lights out from steps need the step counter; Running hot needs the resting heart rate in your Garmin profile. Notifications appear on watches with Connect IQ 5.1 or newer; older watches ask to open the app instead.\n\nCo-created with Danielle Campbell, whose idea it was.",
-  "nl": "Leeway is een biologische klok voor elke dag. Denk aan een jetlagcoach, maar dan om thuis je eigen dagritme stabiel te houden: vijf syncpunten per dag, een thuisritme dat zichzelf leert, en één getal dat zegt of vandaag koers houdt of afdrijft. Een 24-uurswijzerplaat toont je thuisritme als dunne buitenring en vandaag als dikke binnenboog, met Sync of Drift in het midden.\n\nInchecken is één tik. Opstaan en Licht uit kunnen rechtstreeks uit je stappenteller komen, zodat je op een drukke dag alleen de andere drie hoeft te doen. Na korte nachten vraagt Leeway minder, niet meer: alleen Opstaan en Eerste contact. Het is gebaseerd op de Social Rhythm Metric en onderzoek naar sociale jetlag. Leeway is een zelfhulpmiddel voor een stabiel dagritme, geen medisch hulpmiddel.\n\nWAT HET DOET\n- Vijf syncpunten: Opstaan, Eerste contact (je eerste echte contact met een ander), Aan de slag (begin van je hoofdactiviteit), Hoofdmaaltijd en Licht uit\n- Eén tik logt een punt op nu; tik nog eens om het per 15 minuten te verschuiven of te verwijderen\n- Thuisritme per punt: eerst het slaapschema van Garmin, daarna de mediaan van je laatste 7 dagen en vanaf dag 14 van 14 dagen; of zet zelf een tijd vast\n- Sync %: hoe dicht vandaag bij je thuisritme blijft; vanaf 30 minuten ernaast toont het Drift, later (+) of eerder (-)\n- Ritmekaart: de vijf punten op de 24-uurswijzerplaat, gevuld binnen 30 minuten, hol als ze ernaast zitten of gemist zijn\n- Driftverwachting voor de komende drie dagen, uit je recente trend en je eigen weekdaggewoontes, met een tip om bij te sturen\n- Laatste 7 dagen: Sync per dag, gemiddelde, sociale jetlag (weekend tegenover werkdagen) en een optioneel Tempo van Zwaar tot Overdrive\n- Hersteltekort: nachten op rij korter dan je thuisritme; na twee wordt het een dag met laag signaal\n- Je draait warm: rusthartslag hoger na een korte nacht, met een rustige notitie om de avond kalm te houden\n- Opstaan en Licht uit elke 15 minuten geschat uit je stappen (uit te zetten); een getikte tijd wint altijd\n- Vriendelijke duwtjes, hooguit één in de ochtend en één in de avond: ochtendlicht na een late start, afbouwen voor Licht uit na een korte nacht, dag met laag signaal (uit te zetten)\n- Glance met een kleine 24-uurswijzerplaat, Sync of Drift en het volgende syncpunt\n- 16 talen, volledig te bedienen met knoppen; aanraken werkt ook. Alles blijft op het horloge\n\nWAT HET NODIG HEEFT\nEen Garmin-horloge met Connect IQ 3.1 of nieuwer. Opstaan en Licht uit uit stappen hebben de stappenteller nodig; Je draait warm heeft de rusthartslag in je Garmin-profiel nodig. Meldingen verschijnen op horloges met Connect IQ 5.1 of nieuwer; oudere horloges vragen in plaats daarvan of je de app wilt openen.\n\nSamen gemaakt met Danielle Campbell, van wie het idee is.",
+  "desc": "Leeway is a body clock for every day. Think of a jet lag coach, but for keeping your own daily rhythm steady at home: six sync points a day, a home rhythm that learns itself, and one number that tells you whether today is holding course or drifting. A 24-hour dial shows your home rhythm as a thin outer ring and today as a thick inner arc, with Sync or Drift in the middle.\n\nChecking in is one tap. Wake and Lights out can come straight from your step count, so on a busy day the other four are all you need. After short nights Leeway asks for less, not more: just Wake and First contact. It is based on the Social Rhythm Metric and research on social jetlag. Leeway is a self-help tool for a steady daily rhythm, not a medical device.\n\nWHAT IT DOES\n- Six sync points: Wake, First contact (your first real contact with another person), First meal (your first food of the day), Drive (start of your main activity), Main fuel (main meal) and Lights out. Prefer five? Turn First meal off\n- One tap logs a point now; tap it again to move it in 15-minute steps or remove it\n- Home rhythm per point: Garmin's sleep schedule at first, then the median of your last 7 days and from day 14 of 14 days; or fix a time yourself\n- Sync %: how close today stays to your home rhythm; from 30 minutes off it shows Drift, later (+) or earlier (-)\n- Rhythm map: your points on the 24-hour dial, filled when within 30 minutes, hollow when off or missed\n- Drift forecast for the next three days, from your recent trend and your own weekday habits, with a tip to steer back\n- Last 7 days: daily Sync, average, social jetlag (weekend versus weekdays) and an optional Pace from Heavy to Overdrive\n- Recovery debt: nights in a row shorter than your home rhythm; after two it becomes a low signal day\n- Running hot: resting heart rate up after a short night, with a quiet note to keep the evening easy\n- Wake and Lights out estimated from your steps every 15 minutes (can be turned off); a tapped time always wins\n- Friendly nudges, at most one in the morning and one in the evening: morning light after a late start, wind down before Lights out after a short night, low signal day (can be turned off)\n- Glance with a small 24-hour dial, Sync or Drift and the next sync point\n- 16 languages, works fully with buttons; touch works too. Everything stays on the watch\n\nWHAT IT NEEDS\nA Garmin watch with Connect IQ 3.1 or newer. Wake and Lights out from steps need the step counter; Running hot needs the resting heart rate in your Garmin profile. Notifications appear on watches with Connect IQ 5.1 or newer; older watches ask to open the app instead.\n\nCo-created with Danielle Campbell, whose idea it was.",
+  "nl": "Leeway is een biologische klok voor elke dag. Denk aan een jetlagcoach, maar dan om thuis je eigen dagritme stabiel te houden: zes syncpunten per dag, een thuisritme dat zichzelf leert, en één getal dat zegt of vandaag koers houdt of afdrijft. Een 24-uurswijzerplaat toont je thuisritme als dunne buitenring en vandaag als dikke binnenboog, met Sync of Drift in het midden.\n\nInchecken is één tik. Opstaan en Licht uit kunnen rechtstreeks uit je stappenteller komen, zodat je op een drukke dag alleen de andere vier hoeft te doen. Na korte nachten vraagt Leeway minder, niet meer: alleen Opstaan en Eerste contact. Het is gebaseerd op de Social Rhythm Metric en onderzoek naar sociale jetlag. Leeway is een zelfhulpmiddel voor een stabiel dagritme, geen medisch hulpmiddel.\n\nWAT HET DOET\n- Zes syncpunten: Opstaan, Eerste contact (je eerste echte contact met een ander), Eerste maaltijd (het eerste eten van de dag), Aan de slag (begin van je hoofdactiviteit), Hoofdmaaltijd en Licht uit. Liever vijf? Zet Eerste maaltijd uit\n- Eén tik logt een punt op nu; tik nog eens om het per 15 minuten te verschuiven of te verwijderen\n- Thuisritme per punt: eerst het slaapschema van Garmin, daarna de mediaan van je laatste 7 dagen en vanaf dag 14 van 14 dagen; of zet zelf een tijd vast\n- Sync %: hoe dicht vandaag bij je thuisritme blijft; vanaf 30 minuten ernaast toont het Drift, later (+) of eerder (-)\n- Ritmekaart: je punten op de 24-uurswijzerplaat, gevuld binnen 30 minuten, hol als ze ernaast zitten of gemist zijn\n- Driftverwachting voor de komende drie dagen, uit je recente trend en je eigen weekdaggewoontes, met een tip om bij te sturen\n- Laatste 7 dagen: Sync per dag, gemiddelde, sociale jetlag (weekend tegenover werkdagen) en een optioneel Tempo van Zwaar tot Overdrive\n- Hersteltekort: nachten op rij korter dan je thuisritme; na twee wordt het een dag met laag signaal\n- Je draait warm: rusthartslag hoger na een korte nacht, met een rustige notitie om de avond kalm te houden\n- Opstaan en Licht uit elke 15 minuten geschat uit je stappen (uit te zetten); een getikte tijd wint altijd\n- Vriendelijke duwtjes, hooguit één in de ochtend en één in de avond: ochtendlicht na een late start, afbouwen voor Licht uit na een korte nacht, dag met laag signaal (uit te zetten)\n- Glance met een kleine 24-uurswijzerplaat, Sync of Drift en het volgende syncpunt\n- 16 talen, volledig te bedienen met knoppen; aanraken werkt ook. Alles blijft op het horloge\n\nWAT HET NODIG HEEFT\nEen Garmin-horloge met Connect IQ 3.1 of nieuwer. Opstaan en Licht uit uit stappen hebben de stappenteller nodig; Je draait warm heeft de rusthartslag in je Garmin-profiel nodig. Meldingen verschijnen op horloges met Connect IQ 5.1 of nieuwer; oudere horloges vragen in plaats daarvan of je de app wilt openen.\n\nSamen gemaakt met Danielle Campbell, van wie het idee is.",
   "type": "2",
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "category": "219",
   "icon": "assets/icons/leeway.png",
   "shots": [
@@ -267,10 +267,10 @@
    "assets/shots/leeway-2.jpg",
    "assets/shots/leeway-3.jpg"
   ],
-  "changed": 1797881826000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "changed": 1797926055000,
+  "whatsnew": "New: First meal, a sixth sync point that you log with one tap and that learns your usual time. Prefer five? Turn First meal off in the menu. All your check-ins are kept. The rhythm map is also easier to read on rectangular watches.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "f6d7371d-d34c-4b8c-8975-8a9efecf8365",
@@ -332,7 +332,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/underline.png",
   "shots": [
@@ -342,10 +342,10 @@
    "assets/shots/underline-4.jpg",
    "assets/shots/underline-5.jpg"
   ],
-  "changed": 1797330536000,
+  "changed": 1797882809000,
   "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "2717c4c5-be56-4c90-b439-15262c326205",
@@ -406,7 +406,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.0",
   "category": "214",
   "icon": "assets/icons/roadrest.png",
@@ -556,7 +556,7 @@
   "type": "2",
   "rating": 5.0,
   "reviews": 1,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/bugcast.png",
@@ -806,8 +806,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
-  "version": "1.0.0",
+  "downloads": 10,
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/restride.png",
   "shots": [
@@ -817,10 +817,10 @@
    "assets/shots/restride-4.jpg",
    "assets/shots/restride-5.jpg"
   ],
-  "changed": 1797190198000,
+  "changed": 1797882546000,
   "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "4df6c0b5-85ff-4078-8103-68be53003924",
@@ -5541,7 +5541,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.2.7",
+  "version": "2.2.8",
   "category": "221",
   "icon": "assets/icons/flume.png",
   "shots": [
@@ -5549,10 +5549,10 @@
    "assets/shots/flume-2.jpg",
    "assets/shots/flume-3.jpg"
   ],
-  "changed": 1797870598000,
-  "whatsnew": "More accurate stroke counting: the second, weaker wrist movement within one arm cycle and short jolts no longer count as extra strokes, nothing is counted during the rest blocks of a plan or while paused, and watches that deliver motion data at a different rate are handled correctly.",
+  "changed": 1797925616000,
+  "whatsnew": "With \"Speed from: Stroke length\", distance is now your counted strokes times your stroke length: no strokes, no distance, and rest between sets no longer lowers your distance. The swim screen shows when no strokes are detected.",
   "devices": 185,
-  "updates": 28
+  "updates": 29
  },
  {
   "id": "7a4a7d3f-f01d-4b6d-b994-abee4b7e47e2",
@@ -5725,7 +5725,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.6",
+  "version": "2.0.7",
   "category": "219",
   "icon": "assets/icons/splitr.png",
   "shots": [
@@ -5733,10 +5733,10 @@
    "assets/shots/splitr-2.jpg",
    "assets/shots/splitr-3.jpg"
   ],
-  "changed": 1797782975000,
+  "changed": 1797883087000,
   "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
-  "updates": 21
+  "updates": 22
  },
  {
   "id": "d5b404a4-cf14-40f6-a12f-e672e607f36c",
@@ -6024,7 +6024,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "category": "202",
   "icon": "assets/icons/studo.png",
   "shots": [
@@ -6032,10 +6032,10 @@
    "assets/shots/studo-2.jpg",
    "assets/shots/studo-3.jpg"
   ],
-  "changed": 1796680337000,
+  "changed": 1797882945000,
   "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "987e9b3a-8f50-4020-9ec0-2d9c086cbed5",
@@ -6575,7 +6575,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "category": "220",
   "icon": "assets/icons/racecast.png",
   "shots": [
@@ -6585,10 +6585,10 @@
    "assets/shots/racecast-4.jpg",
    "assets/shots/racecast-5.jpg"
   ],
-  "changed": 1795240294000,
+  "changed": 1797882398000,
   "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
   "devices": 178,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "6c1b3cc5-4cb8-4a3c-8bfa-ec1e72112d0c",
