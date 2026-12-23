@@ -1855,7 +1855,7 @@
   "nl": "RefHockey is een wedstrijdklok voor veldhockeyscheidsrechters. Kies je competitie (FIH, FIH-toernooi, KNHB standaard, KNHB Hoofdklasse, England Hockey, DHB, zaal, Hockey5s of jeugd) en alle tijden kloppen: kwarten, pauzes, wanneer de klok stopt en hoe lang elke kaart duurt. De klok sluit een kwart nooit zelf af: hij telt door na 0:00 zodat je de strafcorner kunt afmaken, en jij sluit af als je fluit.\n\nAlles werkt met de knoppen, ook in de regen en met handschoenen, en net zo goed op horloges met alleen touch. START laat de klok lopen en stopt hem; één tik of BACK opent de acties: strafcorner, doelpunt en kaart per team, strafbal, blessure, video-referral, ongedaan maken. Een kwart of de wedstrijd afsluiten vraagt altijd eerst. De wedstrijd loopt op de echte klok, dus een herstart of een afgedekt scherm kost geen seconde, en hij wordt opgeslagen als activiteit met stand, strafcorners en kaarten in Garmin Connect.\n\nWAT HET DOET\n- Presets: FIH-regels 2027 (4x15), FIH-toernooi (40 s stops), KNHB standaard (4x17:30, 2/5/2), KNHB Hoofdklasse, England Hockey, DHB, FIH zaal, KNHB zaal (2x20), Hockey5s, jeugd, eigen\n- Aftellen strafcorner (40 of 30 s) met sterk trillen op 20, 10 en 5 s\n- Groene, gele en rode kaart per team en rugnummer: loopt alleen als de wedstrijdklok loopt, bevriest in de pauzes en trilt als de speler erin mag\n- Tweede kaart tijdens een straf: opnieuw (regels 2027) of optellen; waarschuwt als een speler die kaart al had\n- Klokstop bij doelpunt, strafcorner of kaart precies zoals jouw competitie speelt, met automatische herstart na 40 s waar dat geldt\n- Shoot-out met 8 s-timer per poging, stippen per team en sudden death\n- Wedstrijdrapport met verloop, stand per kwart, strafcorners en kaarten; lopende straffen in de rust; geschiedenis van 30 wedstrijden\n- Alles instelbaar op het horloge en in Garmin Connect; trilsterkte tot extra lang; waarschuwing laatste minuut\n- 16 talen, waaronder Nederlands, Engels, Duits, Frans en Spaans\n\nWAT HET NODIG HEEFT\n- Een Garmin-horloge met Connect IQ 3.1 of nieuwer\n- GPS is optioneel (uit bij de zaalpresets)",
   "type": "2",
   "rating": 5.0,
-  "reviews": 1,
+  "reviews": 2,
   "downloads": 10,
   "version": "1.0.3",
   "category": "212",
@@ -6325,7 +6325,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.7",
+  "version": "2.0.8",
   "category": "219",
   "icon": "assets/icons/splitr.png",
   "shots": [
@@ -6333,10 +6333,10 @@
    "assets/shots/splitr-2.jpg",
    "assets/shots/splitr-3.jpg"
   ],
-  "changed": 1797883087000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "changed": 1798026219000,
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 245, Forerunner 645, Forerunner 935, Venu Sq, vívoactive 3) has not changed.",
   "devices": 178,
-  "updates": 22
+  "updates": 23
  },
  {
   "id": "d5b404a4-cf14-40f6-a12f-e672e607f36c",
@@ -6920,13 +6920,13 @@
   "id": "98727840-961a-4649-83ed-7b31520f9525",
   "slug": "coglet",
   "name": "Coglet - Idle Factory",
-  "desc": "An idle game asks the same question over and over: what to buy next. Then it hides the answer behind numbers nobody can compare in their head. A machine at 4.1e17 coins that adds 9.2e14 a second, against an upgrade at 8.8e16 that doubles something older. Most people give up and buy whatever is newest, which is usually the wrong answer.\n\nCoglet works that comparison out. Every purchase on offer, a machine, a hundred of them at once, an upgrade, a manager, a wider away window, is scored the same way: production added per day against coins spent, which comes out as a payback time. That one figure is what lets a machine, an upgrade and a manager be ranked against each other at all. The front page names the shortest payback standing, what it costs and how long it takes to earn itself back, or how long until the balance covers it. The rebuild screen answers the other question the genre never answers: whether prestige is worth taking now, and how long it takes to get back to where the factory already is.\n\nWHAT IT DOES\n- Twelve machines on their own cost curves, each kind doubling its output every 25 built\n- An advisor that ranks every purchase by payback time and names the best one\n- Twelve upgrade levels per machine, a manager per machine, and a night shift that widens the away window from eight hours to sixteen and then to twenty-four\n- Buy max priced from the closed form of the geometric series, so a few hundred units cost one multiplication rather than a loop the watchdog would cut short\n- Offline earnings settled from the wall clock in one multiplication, capped at the away window, with machines that have no manager idling at a quarter speed\n- A clock set backwards pays exactly nothing, so absence cannot be farmed\n- A rebuild that trades the whole run for a permanent multiplier, with a screen that says plainly whether it is worth it now and when it pays back\n- Every coin carried as a mantissa and an exponent, and printed with a short suffix, K, M, B, T and on through letter pairs, never as scientific notation\n- Four pages: the floor, what each machine is producing, what to buy next, the rebuild\n- Five languages, on-watch settings, nothing sent anywhere\n\nWHAT IT NEEDS\nNothing but the watch. No phone, no signal, no account.",
-  "nl": "Een idle game stelt steeds dezelfde vraag: wat koop je hierna. En dan verstopt hij het antwoord achter getallen die niemand uit het hoofd vergelijkt. Een machine van 4,1e17 munten die er 9,2e14 per seconde bij doet, tegen een upgrade van 8,8e16 die iets ouds verdubbelt. De meesten geven het op en kopen het nieuwste, meestal het foute antwoord.\n\nCoglet rekent die vergelijking uit. Elke aankoop die openstaat, een machine, honderd tegelijk, een upgrade, een manager, een langer afwezigheidsvenster, krijgt dezelfde score: productie erbij per dag tegen munten eraf, wat neerkomt op een terugverdientijd.\nDat ene getal is wat een machine, een upgrade en een manager onderling vergelijkbaar maakt. De voorpagina noemt de kortste terugverdientijd die er ligt, wat hij kost en hoe lang hij erover doet, of hoe lang het duurt voor het saldo hem dekt. Het herbouwscherm beantwoordt de vraag die het genre nooit beantwoordt: of prestige nu de moeite is, en hoe lang het duurt om terug te zijn waar de fabriek al staat.\n\nWAT HET DOET\n- Twaalf machines op hun eigen kostencurve, elke soort verdubbelt zijn output per 25 stuks\n- Een adviseur die elke aankoop rangschikt op terugverdientijd en de beste noemt\n- Twaalf upgradeniveaus per machine, een manager per machine, en een nachtdienst die het afwezigheidsvenster van acht uur naar zestien en daarna naar vierentwintig trekt\n- Koop max wordt geprijsd met de gesloten vorm van de meetkundige reeks, dus honderden stuks kosten een vermenigvuldiging in plaats van een lus die de watchdog afkapt\n- Offline-opbrengst wordt in een vermenigvuldiging van de wandklok afgerekend, afgetopt op het venster, met machines zonder manager op een kwart snelheid\n- Een klok die terugloopt betaalt precies niets, dus afwezigheid valt niet te farmen\n- Een herbouw die de hele run inruilt voor een blijvende vermenigvuldiger, met een scherm dat gewoon zegt of het nu loont en wanneer het is terugverdiend\n- Elke munt wordt gedragen als mantisse plus exponent, en komt in beeld met een kort achtervoegsel, K, M, B, T en verder met letterparen, nooit wetenschappelijk\n- Vier pagina's: de vloer, wat elke machine maakt, wat je nu moet kopen, de herbouw\n- Vijf talen, instellingen op het horloge, er gaat niets naar buiten\n\nWAT HET NODIG HEEFT\nAlleen het horloge. Geen telefoon, geen bereik, geen account.",
+  "desc": "Coglet is an idle factory on your watch. Machines make coins, coins buy machines, and the factory keeps going while the app is closed. The hard part of an idle game is what to buy next, and that is what Coglet works out: it scores every purchase by how fast it pays for itself and puts the best one on the first screen.\n\nWHAT IT DOES\n- One big number for your coins, with the unit in words: thousand, million, billion and on; a page lists what every letter stands for\n- Buy next: the three best purchases with their price, what they add and when they have paid for themselves\n- Twelve machines, from a hand crank to a singularity; every 25 of a kind double its output\n- Twelve upgrades per machine, and a manager that keeps it at full speed while you are away\n- Buy one or all you can afford, as fast as you can tap\n- Paid for up to 8 hours away; the night shift makes that 16 and then 24\n- Rebuild: trade the factory for a lasting bonus, with the time it takes to get back to where you are\n- A glance with what the factory made and when it is full, and an alert at that moment if you want one\n\nWHAT IT NEEDS\n- Nothing but the watch: no phone, no signal, no account\n- The alert shows as a notification where the watch supports that; elsewhere the app asks to open itself\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645, 935, Venu Sq and vívoactive 3 keep the previous screens because they have less memory",
+  "nl": "Coglet is een idle fabriek op je horloge. Machines maken munten, van munten koop je machines, en de fabriek draait door terwijl de app dicht is. Het lastige aan een idle game is wat je hierna koopt, en dat rekent Coglet uit: elke aankoop krijgt een cijfer voor hoe snel hij zichzelf terugverdient, en de beste staat op het eerste scherm.\n\nWAT HET DOET\n- Eén groot getal voor je munten, met de eenheid in woorden: duizend, miljoen, miljard en verder; een pagina legt uit wat elke letter betekent\n- Nu kopen: de drie beste aankopen met hun prijs, wat ze erbij doen en wanneer ze zijn terugverdiend\n- Twaalf machines, van handslinger tot singulariteit; elke 25 van een soort verdubbelen de opbrengst\n- Twaalf upgrades per machine, en een chef die hem op vol tempo houdt terwijl je weg bent\n- Koop er één of zoveel als je kunt betalen, zo snel als je kunt tikken\n- Tot 8 uur afwezigheid betaald; de nachtdienst maakt daar 16 en dan 24 van\n- Herbouwen: ruil de fabriek in voor een blijvende bonus, met de tijd die het kost om terug te zijn waar je was\n- Een glance met wat de fabriek maakte en wanneer hij vol is, en als je wilt een melding op dat moment\n\nWAT HET NODIG HEEFT\n- Alleen het horloge: geen telefoon, geen bereik, geen account\n- De melding komt als notificatie op horloges die dat ondersteunen; op andere vraagt de app om zichzelf te openen\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645, 935, Venu Sq en vívoactive 3 houden de vorige schermen, omdat ze minder geheugen hebben",
   "type": "2",
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.5",
+  "version": "3.0.0",
   "category": "206",
   "icon": "assets/icons/coglet.png",
   "shots": [
@@ -6935,10 +6935,10 @@
    "assets/shots/coglet-3.jpg",
    "assets/shots/coglet-4.jpg"
   ],
-  "changed": 1796676544000,
-  "whatsnew": "Factory full alerts now show how much was produced and the away limit on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1798021126000,
+  "whatsnew": "On most watches: a new look with one big number and its unit in words, a page that explains the big numbers and buying that keeps up with fast taps, while your factory carries on exactly where it was; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…) has not changed.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "c867b0b4-932e-427f-9f15-c803d3c61b5e",
@@ -7360,7 +7360,7 @@
    "assets/shots/shiftpay-4.jpg"
   ],
   "changed": 1796680846000,
-  "whatsnew": "Shift alerts now show the message with your earnings or hours on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; in Japanese, Korean and Chinese, a currency sign missing from the watch's own font no longer appears as an empty box, and in the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Instinct 2, vívoactive 3…) that is the only change.",
   "devices": 205,
   "updates": 17
  },
@@ -7547,7 +7547,7 @@
   "rating": 5.0,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "214",
   "icon": "assets/icons/jetshift.png",
   "shots": [
@@ -7556,10 +7556,10 @@
    "assets/shots/jetshift-3.jpg",
    "assets/shots/jetshift-4.jpg"
   ],
-  "changed": 1796676178000,
-  "whatsnew": "Light and sleep reminders now show the advice and the time it applies until on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. New app icon that is easier to recognise in the glance list and the app list.",
+  "changed": 1798021323000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 64,
-  "updates": 13
+  "updates": 14
  },
  {
   "id": "ea0410c6-e80e-49a2-b567-7da49fde3814",
@@ -7645,7 +7645,7 @@
   "rating": 4.5,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "category": "213",
   "icon": "assets/icons/cardvault.png",
   "shots": [
@@ -7655,10 +7655,10 @@
    "assets/shots/cardvault-4.jpg",
    "assets/shots/cardvault-5.jpg"
   ],
-  "changed": 1796598637000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "changed": 1798023775000,
+  "whatsnew": "Setting, changing or entering a PIN no longer makes the app stop. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 64,
-  "updates": 15
+  "updates": 16
  },
  {
   "id": "2f0cb757-209f-4c24-bf73-c5ec56863d70",
