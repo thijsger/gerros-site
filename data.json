@@ -184,7 +184,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "200",
   "icon": "assets/icons/stallwise.png",
   "shots": [
@@ -194,10 +194,10 @@
    "assets/shots/stallwise-4.jpg",
    "assets/shots/stallwise-5.jpg"
   ],
-  "changed": 1797929660000,
-  "whatsnew": "",
+  "changed": 1797971386000,
+  "whatsnew": "A mistake in the Portuguese translation has been corrected. Fixed: on square watches the last button on a page could be missing. When you scrolled, a part of the text on the Info page could be skipped.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "955ac13d-cc4d-446f-9cce-cd6b6f966e49",
@@ -259,7 +259,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "205",
   "icon": "assets/icons/prepday.png",
   "shots": [
@@ -269,10 +269,10 @@
    "assets/shots/prepday-4.jpg",
    "assets/shots/prepday-5.jpg"
   ],
-  "changed": 1797924332000,
-  "whatsnew": "",
+  "changed": 1797978501000,
+  "whatsnew": "A mistake in the Chinese translation has been corrected. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "c63a04d3-a9a9-476c-a9d0-8ba398a92a53",
@@ -609,7 +609,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/mainline.png",
   "shots": [
@@ -619,10 +619,10 @@
    "assets/shots/mainline-4.jpg",
    "assets/shots/mainline-5.jpg"
   ],
-  "changed": 1797785969000,
-  "whatsnew": "First version.",
+  "changed": 1797977855000,
+  "whatsnew": "On some watches the app could stop when you opened the Info page or a long line of your own; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 152,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d677a458-837d-477b-9b7d-28ecfc51d0a8",
@@ -1407,7 +1407,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/restride.png",
   "shots": [
@@ -1417,10 +1417,10 @@
    "assets/shots/restride-4.jpg",
    "assets/shots/restride-5.jpg"
   ],
-  "changed": 1797882546000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "changed": 1797978283000,
+  "whatsnew": "In Polish, Czech and Portuguese the app could stop on some watches as soon as you opened it; that is fixed. The app could also stop after you had ended several sessions early in a row; that is fixed too. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "4df6c0b5-85ff-4078-8103-68be53003924",
@@ -6302,7 +6302,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.1.5",
+  "version": "1.1.6",
   "category": "277",
   "icon": "assets/icons/plates.png",
   "shots": [
@@ -6310,10 +6310,10 @@
    "assets/shots/plates-2.jpg",
    "assets/shots/plates-3.jpg"
   ],
-  "changed": 1793963921000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797976560000,
+  "whatsnew": "With heavier weights the app could stop when you opened the plates or the percentages; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "ae16ee36-8dde-4387-a461-3e4af1140b2c",
@@ -6764,7 +6764,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "category": "254",
   "icon": "assets/icons/circada.png",
   "shots": [
@@ -6772,10 +6772,10 @@
    "assets/shots/circada-2.jpg",
    "assets/shots/circada-3.jpg"
   ],
-  "changed": 1796676652000,
-  "whatsnew": "Plan alerts now show the advice with its time, such as until when to seek bright light on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "changed": 1797975251000,
+  "whatsnew": "On some watches the app could stop when you had logged several cups of coffee on one day; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 167,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "c970f138-0014-4ef2-b479-8a1bfcb9bfbf",
@@ -7125,7 +7125,7 @@
   "rating": 4.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "277",
   "icon": "assets/icons/recover.png",
   "shots": [
@@ -7135,10 +7135,10 @@
    "assets/shots/recover-4.jpg",
    "assets/shots/recover-5.jpg"
   ],
-  "changed": 1797943848000,
-  "whatsnew": "Recover has a completely new look with larger numbers, a countdown that learns from your own rests and no longer jumps up, plus your own recovery percentage, fixed rests, undo and a page for every session.",
+  "changed": 1797978368000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 178,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "504cf3ad-0514-466a-b3e6-2ab43af9c5ce",
@@ -7300,7 +7300,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "3.0.3",
+  "version": "3.0.4",
   "category": "213",
   "icon": "assets/icons/listo.png",
   "shots": [
@@ -7310,10 +7310,10 @@
    "assets/shots/listo-4.jpg",
    "assets/shots/listo-5.jpg"
   ],
-  "changed": 1796681378000,
-  "whatsnew": "Shopping reminders now show how many items are running low and which ones on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797973545000,
+  "whatsnew": "With a long list (about 50 products or more) the app could stop when you added another product or brought in products from your phone; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 54,
-  "updates": 20
+  "updates": 21
  },
  {
   "id": "409882ba-56a0-4730-b224-9ebb55e5a9f2",
@@ -7368,13 +7368,13 @@
   "id": "a1845d8e-d596-4d4a-9549-9ffa109926a2",
   "slug": "earned",
   "name": "Earned - Calorie Exchange",
-  "desc": "Turn the calories you burn into something you can actually picture: a coffee, a slice of pizza, a beer.\n\nPick a food or drink and the dial shows how many of them today's burn has paid for. Swipe up to see what is still missing — in calories, and in minutes of running or walking.\n\n- 265 foods and drinks across 14 categories, each a realistic serving\n- Every list shows what an item costs and how many you have earned\n- Counts active calories only, so sitting still does not buy you cake (switchable to total burn)\n- Recent picks stay one tap away\n- Glance view shows your count without opening the app\n\nNo account, no internet connection, no subscription.",
-  "nl": "Zet de calorieën die je verbrandt om in iets waar je je wél iets bij voorstelt: een koffie, een punt pizza, een biertje.\n\nKies een gerecht of drankje en de wijzerplaat laat zien hoeveel je er vandaag van verdiend hebt. Veeg omhoog om te zien wat er nog ontbreekt — in calorieën, en in minuten hardlopen of wandelen.\n\n- 265 soorten eten en drinken in 14 categorieën, elk met een realistische portie\n- Elke lijst toont wat iets kost en hoeveel je ervan verdiend hebt\n- Telt alleen actieve calorieën, want stilzitten levert geen gebak op (om te schakelen naar je totale verbranding)\n- Je laatste keuzes blijven één tik verwijderd\n- De glance toont je stand zonder de app te openen\n\nGeen account, geen internetverbinding, geen abonnement.",
+  "desc": "Turn the calories you burn into something you can actually picture: a coffee, a slice of pizza, a beer. Pick a food or drink and the dial shows how many of them today's burn has paid for.\n\nWHAT IT DOES\n- One big number: how many servings of your pick you have earned today, with a ring that fills up to the next one\n- What the next one still costs, in calories and in minutes of running or walking\n- 265 foods and drinks in 14 categories, each a realistic serving; every list shows the calories and how many you have earned\n- Your last eight picks with their count, one tap away\n- Counts active calories only, so sitting still does not buy you cake; you can switch to your total burn\n- Today's calories split into movement and rest\n- An alert when you have earned another serving, which you can switch off\n- A glance with your count and what the next one still costs\n\nGOOD TO KNOW\n- Resting calories follow from the weight, height, age and gender in your Garmin profile\n- The app speaks 16 languages; the names of the foods are in English\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 and 935, Venu Sq and vívoactive 3 keep the previous screens because they have less memory\n- No account, no internet connection, no subscription\n\nEarned is for fun and its numbers are estimates. It is not diet or medical advice.",
+  "nl": "Zet de calorieën die je verbrandt om in iets waar je je wél iets bij voorstelt: een koffie, een punt pizza, een biertje. Kies een gerecht of drankje en de wijzerplaat laat zien hoeveel je er vandaag van verdiend hebt.\n\nWAT HET DOET\n- Eén groot getal: hoeveel porties van je keuze je vandaag verdiend hebt, met een ring die volloopt tot de volgende\n- Wat de volgende nog kost, in calorieën en in minuten hardlopen of wandelen\n- 265 soorten eten en drinken in 14 categorieën, elk met een realistische portie; elke lijst toont de calorieën en hoeveel je verdiend hebt\n- Je laatste acht keuzes met hun aantal, één tik verwijderd\n- Telt alleen actieve calorieën, want stilzitten levert geen gebak op; je kunt omschakelen naar je totale verbranding\n- De calorieën van vandaag, verdeeld in beweging en rust\n- Een melding als je weer een portie verdiend hebt, die je uit kunt zetten\n- Een glance met je stand en wat de volgende nog kost\n\nGOED OM TE WETEN\n- De calorieën in rust volgen uit het gewicht, de lengte, de leeftijd en het geslacht in je Garmin-profiel\n- De app spreekt 16 talen; de namen van het eten zijn in het Engels\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 en 935, Venu Sq en vívoactive 3 houden de vorige schermen, omdat ze minder geheugen hebben\n- Geen account, geen internetverbinding, geen abonnement\n\nEarned is voor de lol en de getallen zijn schattingen. Het is geen dieet- of medisch advies.",
   "type": "2",
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.2.6",
+  "version": "2.0.0",
   "category": "205",
   "icon": "assets/icons/earned.png",
   "shots": [
@@ -7384,10 +7384,10 @@
    "assets/shots/earned-4.jpg",
    "assets/shots/earned-5.jpg"
   ],
-  "changed": 1796676428000,
-  "whatsnew": "Treat alerts now show how many treats you earned and the calories to the next one on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. New app icon that is easier to recognise in the glance list and the app list.",
+  "changed": 1797979029000,
+  "whatsnew": "New look with how many you have earned as one big number, new pages for your recent picks and today's calories, and running and walking minutes that are now right when only active calories count. fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 and 935, Venu Sq and vívoactive 3 keep the previous screens because they have less memory.",
   "devices": 180,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "435be2d8-0a32-4d40-8737-ce97f2824468",
@@ -7458,7 +7458,7 @@
    "assets/shots/speedometer-pro-5.jpg"
   ],
   "changed": 1795265330000,
-  "whatsnew": "New look: redesigned menu, trip page, drag lists and glance, now in your language, while the ten faces and Drag mode stay exactly as they were.",
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
   "updates": 15
  },
@@ -7472,7 +7472,7 @@
   "rating": 3.3,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.1.1",
+  "version": "2.1.2",
   "category": "254",
   "icon": "assets/icons/smokeless.png",
   "shots": [
@@ -7482,10 +7482,10 @@
    "assets/shots/smokeless-4.jpg",
    "assets/shots/smokeless-5.jpg"
   ],
-  "changed": 1797879733000,
-  "whatsnew": "Buttons are easier to read on watches without an AMOLED screen, such as the fēnix 7.",
+  "changed": 1797971983000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 153,
-  "updates": 19
+  "updates": 20
  },
  {
   "id": "cec46a63-db0b-4506-b046-2a59e120d2d0",
@@ -7497,7 +7497,7 @@
   "rating": 4.1,
   "reviews": 9,
   "downloads": 100,
-  "version": "3.1.0",
+  "version": "3.1.1",
   "category": "219",
   "icon": "assets/icons/fasted.png",
   "shots": [
@@ -7507,10 +7507,10 @@
    "assets/shots/fasted-4.jpg",
    "assets/shots/fasted-5.jpg"
   ],
-  "changed": 1797877981000,
-  "whatsnew": "New: a notification when you are halfway through your fast, with the time left, your current phase and when you reach your goal. You can switch it off in the settings.\n\nButtons are easier to read on watches without an AMOLED screen, such as the fēnix 7.",
+  "changed": 1797973856000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 108,
-  "updates": 28
+  "updates": 29
  },
  {
   "id": "b3c49541-6aba-49c8-a271-ee0a4967ee79",
@@ -7571,7 +7571,7 @@
   "rating": 4.4,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "category": "219",
   "icon": "assets/icons/breathgym.png",
   "shots": [
@@ -7581,10 +7581,10 @@
    "assets/shots/breathgym-4.jpg",
    "assets/shots/breathgym-5.jpg"
   ],
-  "changed": 1796605461000,
-  "whatsnew": "New app icon that is easier to recognise in the app list.",
+  "changed": 1797975073000,
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…) has not changed.",
   "devices": 178,
-  "updates": 17
+  "updates": 18
  },
  {
   "id": "0d5c42f2-903c-4428-98c6-f7ffaf674555",
@@ -7692,7 +7692,7 @@
   "rating": 3.3,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "210",
   "icon": "assets/icons/spotsave.png",
   "shots": [
@@ -7701,10 +7701,10 @@
    "assets/shots/spotsave-3.jpg",
    "assets/shots/spotsave-4.jpg"
   ],
-  "changed": 1795005828000,
-  "whatsnew": "New look: a distance ring on the start screen, a clearer arrow that also works while walking slowly, a list of all your spots and an arrival screen.",
+  "changed": 1797974209000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 178,
-  "updates": 19
+  "updates": 20
  },
  {
   "id": "f37b763c-584b-4b1e-b3d7-dfae12d1fae9",
@@ -7824,7 +7824,7 @@
    "assets/shots/convertr-4.jpg"
   ],
   "changed": 1797965056000,
-  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Instinct 2, vívoactive 3…) has not changed.",
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Instinct 2, vívoactive 3…) has not changed.",
   "devices": 205,
   "updates": 23
  },
