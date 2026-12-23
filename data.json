@@ -1451,13 +1451,13 @@
   "id": "787ea43c-225d-4648-ab41-2fb71cb371ef",
   "slug": "gaiwan",
   "name": "Gaiwan - Tea Timer & Brew Guide",
-  "desc": "Gaiwan is a tea timer that keeps buzzing: choose your tea and pot, and it tells you how much leaf to use, how long to let the kettle cool for the right temperature, and times every infusion with a long vibration that also comes when the screen is off or the app is closed.\nIt is a watch app, not a widget, so the timer runs on while the screen sleeps. Leave the app and Gaiwan books an alert for the end of the infusion. Gongfu sessions get the right, slowly rising time for each infusion, scaled to the amount of leaf you use.\n\nWHAT IT DOES\n- 28 teas: green, white, oolong, pu-erh, black, herbal and matcha, each western and gongfu\n- Up to five teas of your own in Garmin Connect (name; °C; g per 100 ml; first s; +s; infusions)\n- One press starts the next infusion, counter \"4 of 8\", long vibration, repeats until you press a key\n- Leaf amount from pot size and ratio; more leaf means shorter infusions, less leaf longer ones\n- Cooling time after the boil for 60-95 °C (Newton's law of cooling), calibrate it with one measurement of your kettle\n- Boiling point from your altitude, so tea in the mountains is timed right\n- Two pots at once plus a loose timer for cooling water or whisking matcha\n- Estimated caffeine of the session\n- Favorites, recent teas, session log with a star for your best brew and \"brew again\"\n- Optional warning before the end, sound, three vibration lengths\n- Glance with the running timer or your last session\n- g or oz, °C or °F, 16 languages\n\nWHAT IT NEEDS\n- Nothing extra; altitude comes from the watch when it has it, otherwise from the settings\n- Caffeine is an estimate; the alert when the app is closed uses the watch's notifications",
-  "nl": "Gaiwan is een theetimer die blijft trillen: kies je thee en pot, en hij zegt hoeveel blad je nodig hebt, hoe lang de waterkoker moet afkoelen voor de juiste temperatuur, en timet elke opgieting met een lange tril die ook komt als het scherm uit is of de app dicht.\nHet is een horloge-app, geen widget, dus de timer loopt door terwijl het scherm slaapt. Verlaat je de app, dan zet Gaiwan een melding klaar voor het eind van de opgieting. Gongfu-sessies krijgen per opgieting de juiste, langzaam oplopende tijd, geschaald naar de hoeveelheid blad.\n\nWAT HET DOET\n- 28 theeën: groen, wit, oolong, pu-erh, zwart, kruiden en matcha, elk westers en gongfu\n- Tot vijf eigen theeën in Garmin Connect (naam; °C; g per 100 ml; eerste s; +s; opgietingen)\n- Eén druk start de volgende opgieting, teller \"4 van 8\", lange tril, herhaalt tot je een knop drukt\n- Hoeveelheid blad uit potinhoud en verhouding; meer blad geeft kortere opgietingen, minder blad langere\n- Afkoeltijd na het koken voor 60-95 °C (afkoelwet van Newton), te ijken met één meting van je waterkoker\n- Kookpunt uit je hoogte, zodat thee in de bergen goed getimed wordt\n- Twee potten tegelijk plus een losse timer voor afkoelen of matcha kloppen\n- Geschatte cafeïne van de sessie\n- Favorieten, recente theeën, sessielog met een ster voor je beste zet en \"opnieuw zetten\"\n- Optionele waarschuwing vooraf, geluid, drie trillengtes\n- Glance met de lopende timer of je laatste sessie\n- g of oz, °C of °F, 16 talen\n\nWAT HET NODIG HEEFT\n- Niets extra; de hoogte komt van het horloge als het die heeft, anders uit de instellingen\n- Cafeïne is een schatting; de melding bij een gesloten app gebruikt de meldingen van het horloge",
+  "desc": "Gaiwan is a tea timer that keeps buzzing: choose your tea and pot, and it tells you how much leaf to use, how long to let the kettle cool for the right temperature, and times every infusion with a long vibration that also comes when the screen is off or the app is closed.\nIt is a watch app, not a widget, so the timer runs on while the screen sleeps. Leave the app and Gaiwan books an alert for the end of the infusion. Gongfu sessions get the right, slowly rising time for each infusion, scaled to the amount of leaf you use.\n\nWHAT IT DOES\n- 28 teas: green, white, oolong, pu-erh, black, herbal and matcha, each western and gongfu\n- Up to five teas of your own in Garmin Connect (name, °C, g per 100 ml, first s, +s, infusions)\n- One press starts the next infusion, counter \"4 of 8\", long vibration, repeats until you press a key\n- Leaf amount from pot size and ratio; more leaf means shorter infusions, less leaf longer ones\n- Cooling time after the boil for 60-95 °C (Newton's law of cooling), calibrate it with one measurement of your kettle\n- Boiling point from your altitude, so tea in the mountains is timed right\n- Two pots at once plus a loose timer for cooling water or whisking matcha\n- Estimated caffeine of the session\n- Favorites, recent teas, session log with a star for your best brew and \"brew again\"\n- Optional warning before the end, sound, three vibration lengths\n- Glance with the running timer or your last session\n- g or oz, °C or °F, 16 languages\n\nWHAT IT NEEDS\n- Nothing extra; altitude comes from the watch when it has it, otherwise from the settings\n- Caffeine is an estimate; the alert when the app is closed uses the watch's notifications",
+  "nl": "Gaiwan is een theetimer die blijft trillen: kies je thee en pot, en hij zegt hoeveel blad je nodig hebt, hoe lang de waterkoker moet afkoelen voor de juiste temperatuur, en timet elke opgieting met een lange tril die ook komt als het scherm uit is of de app dicht.\nHet is een horloge-app, geen widget, dus de timer loopt door terwijl het scherm slaapt. Verlaat je de app, dan zet Gaiwan een melding klaar voor het eind van de opgieting. Gongfu-sessies krijgen per opgieting de juiste, langzaam oplopende tijd, geschaald naar de hoeveelheid blad.\n\nWAT HET DOET\n- 28 theeën: groen, wit, oolong, pu-erh, zwart, kruiden en matcha, elk westers en gongfu\n- Tot vijf eigen theeën in Garmin Connect (naam, °C, g per 100 ml, eerste s, +s, opgietingen)\n- Eén druk start de volgende opgieting, teller \"4 van 8\", lange tril, herhaalt tot je een knop drukt\n- Hoeveelheid blad uit potinhoud en verhouding; meer blad geeft kortere opgietingen, minder blad langere\n- Afkoeltijd na het koken voor 60-95 °C (afkoelwet van Newton), te ijken met één meting van je waterkoker\n- Kookpunt uit je hoogte, zodat thee in de bergen goed getimed wordt\n- Twee potten tegelijk plus een losse timer voor afkoelen of matcha kloppen\n- Geschatte cafeïne van de sessie\n- Favorieten, recente theeën, sessielog met een ster voor je beste zet en \"opnieuw zetten\"\n- Optionele waarschuwing vooraf, geluid, drie trillengtes\n- Glance met de lopende timer of je laatste sessie\n- g of oz, °C of °F, 16 talen\n\nWAT HET NODIG HEEFT\n- Niets extra; de hoogte komt van het horloge als het die heeft, anders uit de instellingen\n- Cafeïne is een schatting; de melding bij een gesloten app gebruikt de meldingen van het horloge",
   "type": "2",
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "205",
   "icon": "assets/icons/gaiwan.png",
   "shots": [
@@ -1467,10 +1467,10 @@
    "assets/shots/gaiwan-4.jpg",
    "assets/shots/gaiwan-5.jpg"
   ],
-  "changed": 1797601428000,
-  "whatsnew": "Gaiwan now runs on the Instinct 2, 2S, 2X, Instinct 3 Solar and Instinct E, with a black-and-white layout around the round subscreen and full button control.",
+  "changed": 1798014821000,
+  "whatsnew": "Your own teas now have a separate field for each value in the phone settings (temperature, leaf, seconds, infusions), and a tea with only a name now also appears on the watch, under My teas. Long tea names and status texts now fit on the screen. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, on watches without UP and DOWN buttons the on-screen button stays visible when touch is switched off, and on square watches the last button of a page no longer goes missing.",
   "devices": 173,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "a8d5479e-72f7-4371-99a8-504403b3813e",
@@ -2486,7 +2486,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/ropeline.png",
   "shots": [
@@ -2494,10 +2494,10 @@
    "assets/shots/ropeline-2.jpg",
    "assets/shots/ropeline-3.jpg"
   ],
-  "changed": 1796123685000,
+  "changed": 1798008376000,
   "whatsnew": "On some watches the app could stop while it counted your jumps, and after about three months of skipping every day also on the week page; both are fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "b7f8fda7-400f-43f6-8f49-f61b26337b46",
