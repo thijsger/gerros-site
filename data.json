@@ -8,7 +8,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "256",
   "icon": "assets/icons/eyepiece.png",
@@ -33,8 +33,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
-  "version": "1.0.0",
+  "downloads": 1,
+  "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/coopwise.png",
   "shots": [
@@ -44,10 +44,10 @@
    "assets/shots/coopwise-4.jpg",
    "assets/shots/coopwise-5.jpg"
   ],
-  "changed": 1797946649000,
-  "whatsnew": "",
+  "changed": 1797985234000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "3512e253-231f-4069-8f9e-7ecccf1bc6d2",
@@ -59,7 +59,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/nightsplit.png",
   "shots": [
@@ -69,10 +69,10 @@
    "assets/shots/nightsplit-4.jpg",
    "assets/shots/nightsplit-5.jpg"
   ],
-  "changed": 1797944709000,
-  "whatsnew": "",
+  "changed": 1797985344000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. On the Venu Sq 2, lines of Chinese text no longer overlap in Turns tonight, Other splits and Settings.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "7899d7df-fc26-4e9d-afa3-139093822108",
@@ -84,7 +84,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/meterwise.png",
   "shots": [
@@ -94,10 +94,10 @@
    "assets/shots/meterwise-4.jpg",
    "assets/shots/meterwise-5.jpg"
   ],
-  "changed": 1797944652000,
-  "whatsnew": "",
+  "changed": 1797986524000,
+  "whatsnew": "Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ddb8b9aa-b8f7-4dad-95f1-612930f6eb9a",
@@ -109,7 +109,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "277",
   "icon": "assets/icons/tensile.png",
   "shots": [
@@ -119,10 +119,10 @@
    "assets/shots/tensile-4.jpg",
    "assets/shots/tensile-5.jpg"
   ],
-  "changed": 1797935523000,
-  "whatsnew": "",
+  "changed": 1797985442000,
+  "whatsnew": "A mistake in the German translation has been corrected. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "5974ce31-d36c-433b-89db-2e88e3912c13",
@@ -133,7 +133,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/sturdy.png",
@@ -158,7 +158,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.1",
   "category": "215",
   "icon": "assets/icons/shovelcast.png",
@@ -183,7 +183,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.1",
   "category": "200",
   "icon": "assets/icons/stallwise.png",
@@ -209,7 +209,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/vertbank.png",
   "shots": [
@@ -219,10 +219,10 @@
    "assets/shots/vertbank-4.jpg",
    "assets/shots/vertbank-5.jpg"
   ],
-  "changed": 1797929603000,
-  "whatsnew": "",
+  "changed": 1797981555000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes. Page titles that were missing on some watches are back.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "504b47d6-ac2f-4b37-b87e-6c31dd1705db",
@@ -234,7 +234,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "205",
   "icon": "assets/icons/coalring.png",
   "shots": [
@@ -244,10 +244,10 @@
    "assets/shots/coalring-4.jpg",
    "assets/shots/coalring-5.jpg"
   ],
-  "changed": 1797924598000,
-  "whatsnew": "",
+  "changed": 1797983960000,
+  "whatsnew": "A mistake in the Spanish translation has been corrected. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "da734df5-bfa3-43e6-bce5-7c028188bdb5",
@@ -309,7 +309,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "202",
   "icon": "assets/icons/woodshed.png",
   "shots": [
@@ -319,10 +319,10 @@
    "assets/shots/woodshed-4.jpg",
    "assets/shots/woodshed-5.jpg"
   ],
-  "changed": 1797912453000,
-  "whatsnew": "",
+  "changed": 1797982015000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "b9cdc817-93d8-4b97-bdb4-50b858211356",
@@ -384,7 +384,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "222",
   "icon": "assets/icons/deskwalk.png",
   "shots": [
@@ -394,10 +394,10 @@
    "assets/shots/deskwalk-4.jpg",
    "assets/shots/deskwalk-5.jpg"
   ],
-  "changed": 1797892759000,
-  "whatsnew": "",
+  "changed": 1797982486000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "cc564f34-3ae0-4a07-83a9-4541ee2f9274",
@@ -408,8 +408,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
-  "version": "1.0.0",
+  "downloads": 1,
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/slipwise.png",
   "shots": [
@@ -419,10 +419,10 @@
    "assets/shots/slipwise-4.jpg",
    "assets/shots/slipwise-5.jpg"
   ],
-  "changed": 1797892528000,
-  "whatsnew": "",
+  "changed": 1797981219000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "987aa5ef-30c5-43a4-8723-71b772cbd3eb",
@@ -458,8 +458,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
-  "version": "1.0.0",
+  "downloads": 1,
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/trisplit.png",
   "shots": [
@@ -469,10 +469,10 @@
    "assets/shots/trisplit-4.jpg",
    "assets/shots/trisplit-5.jpg"
   ],
-  "changed": 1797892042000,
-  "whatsnew": "",
+  "changed": 1797980058000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "294d53cc-ea17-45ed-bd4d-d6e19d3e3760",
@@ -484,7 +484,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "256",
   "icon": "assets/icons/moonperch.png",
   "shots": [
@@ -494,10 +494,10 @@
    "assets/shots/moonperch-4.jpg",
    "assets/shots/moonperch-5.jpg"
   ],
-  "changed": 1797891787000,
-  "whatsnew": "",
+  "changed": 1797980566000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "496b7966-fca0-4e32-b0cf-14adc3328d19",
@@ -533,8 +533,8 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
-  "version": "1.0.0",
+  "downloads": 1,
+  "version": "1.0.1",
   "category": "214",
   "icon": "assets/icons/cashtrip.png",
   "shots": [
@@ -544,10 +544,10 @@
    "assets/shots/cashtrip-4.jpg",
    "assets/shots/cashtrip-5.jpg"
   ],
-  "changed": 1797880230000,
-  "whatsnew": "",
+  "changed": 1797979826000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "78e045df-972a-430b-a2b3-2715acdc0c8b",
@@ -559,7 +559,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "208",
   "icon": "assets/icons/sunpatch.png",
   "shots": [
@@ -569,10 +569,10 @@
    "assets/shots/sunpatch-4.jpg",
    "assets/shots/sunpatch-5.jpg"
   ],
-  "changed": 1797880006000,
-  "whatsnew": "",
+  "changed": 1797980920000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "59f48338-1e87-41c2-aec1-7fbadbef6dc4",
@@ -634,7 +634,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/aliquot.png",
   "shots": [
@@ -644,10 +644,10 @@
    "assets/shots/aliquot-4.jpg",
    "assets/shots/aliquot-5.jpg"
   ],
-  "changed": 1797784307000,
-  "whatsnew": "First version.",
+  "changed": 1797990971000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as µ and · no longer show as empty boxes. The Add only button for a new timer is no longer missing. Lines of text in Info no longer overlap.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "1cb37ed0-f73d-4b8f-8d64-e64c2b8bdc2d",
@@ -708,7 +708,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "213",
   "icon": "assets/icons/dueday.png",
@@ -733,7 +733,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.0",
   "category": "218",
   "icon": "assets/icons/cloudsea.png",
@@ -784,7 +784,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/lapsheet.png",
   "shots": [
@@ -794,10 +794,10 @@
    "assets/shots/lapsheet-4.jpg",
    "assets/shots/lapsheet-5.jpg"
   ],
-  "changed": 1797563894000,
-  "whatsnew": "First version.",
+  "changed": 1797993822000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes. In Polish and Czech, the first explanation under Info is no longer missing on round watches with buttons. Lines of text in Info no longer overlap.",
   "devices": 109,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "b41a5109-aaeb-40f9-932b-72db83d3d592",
@@ -808,7 +808,7 @@
   "type": "2",
   "rating": 5.0,
   "reviews": 1,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.0",
   "category": "218",
   "icon": "assets/icons/fairday.png",
@@ -1107,7 +1107,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/binaro.png",
   "shots": [
@@ -1117,10 +1117,10 @@
    "assets/shots/binaro-4.jpg",
    "assets/shots/binaro-5.jpg"
   ],
-  "changed": 1797211357000,
-  "whatsnew": "",
+  "changed": 1797987409000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "f3ecb779-286c-4587-a4db-d8f75da070d6",
@@ -2067,7 +2067,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 1,
+  "downloads": 10,
   "version": "1.0.0",
   "category": "212",
   "icon": "assets/icons/trackside.png",
@@ -3193,7 +3193,7 @@
    "assets/shots/graded-3.jpg"
   ],
   "changed": 1797949240000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…) has not changed.",
   "devices": 185,
   "updates": 7
  },
@@ -3870,7 +3870,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "206",
   "icon": "assets/icons/poker.png",
   "shots": [
@@ -3878,10 +3878,10 @@
    "assets/shots/poker-2.jpg",
    "assets/shots/poker-3.jpg"
   ],
-  "changed": 1794171963000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797986798000,
+  "whatsnew": "On some watches the app could stop while it worked out the odds in a hand against several opponents; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 102,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "66ab4fb6-b24f-4d5a-b852-b69d5a017eac",
@@ -5060,7 +5060,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "206",
   "icon": "assets/icons/fianchetto.png",
   "shots": [
@@ -5068,10 +5068,10 @@
    "assets/shots/fianchetto-2.jpg",
    "assets/shots/fianchetto-3.jpg"
   ],
-  "changed": 1793951393000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1797989919000,
+  "whatsnew": "On some watches the app could stop in certain puzzles when a move was played on the board; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "62d65758-ee78-44b7-968f-2490455dead8",
@@ -5681,7 +5681,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "category": "213",
   "icon": "assets/icons/meridia.png",
   "shots": [
@@ -5689,10 +5689,10 @@
    "assets/shots/meridia-2.jpg",
    "assets/shots/meridia-3.jpg"
   ],
-  "changed": 1796681240000,
-  "whatsnew": "Call reminders now show the time and the city on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1797987566000,
+  "whatsnew": "On some watches the app could stop when you chose your home city from the cities with the same time as your watch; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 161,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "f4c1c1f5-dc19-4546-9b17-726765b5367f",
@@ -7447,7 +7447,7 @@
   "rating": 4.3,
   "reviews": 8,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "213",
   "icon": "assets/icons/speedometer-pro.png",
   "shots": [
@@ -7457,10 +7457,10 @@
    "assets/shots/speedometer-pro-4.jpg",
    "assets/shots/speedometer-pro-5.jpg"
   ],
-  "changed": 1795265330000,
+  "changed": 1797978854000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
-  "updates": 15
+  "updates": 16
  },
  {
   "id": "be12dc0d-65b0-46e8-be2e-7677289ca9fe",
@@ -7595,8 +7595,8 @@
   "type": "2",
   "rating": 4.0,
   "reviews": 7,
-  "downloads": 100,
-  "version": "2.1.0",
+  "downloads": 10,
+  "version": "2.1.1",
   "category": "202",
   "icon": "assets/icons/morsetap.png",
   "shots": [
@@ -7605,10 +7605,10 @@
    "assets/shots/morsetap-3.jpg",
    "assets/shots/morsetap-4.jpg"
   ],
-  "changed": 1796015335000,
-  "whatsnew": "MorseTap 2.1 can now be played fully with buttons on every watch with UP and DOWN: START is a dot, DOWN a dash and UP replays or finishes the letter, in all drills, games and the keyboard, while touch keeps working as before.",
+  "changed": 1797981296000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 38,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "b651a1e9-7f33-41c3-a477-42c5037e5f67",
