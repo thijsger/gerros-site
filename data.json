@@ -7350,7 +7350,7 @@
   "rating": 4.0,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "204",
   "icon": "assets/icons/shiftpay.png",
   "shots": [
@@ -7359,10 +7359,10 @@
    "assets/shots/shiftpay-3.jpg",
    "assets/shots/shiftpay-4.jpg"
   ],
-  "changed": 1796680846000,
+  "changed": 1798029623000,
   "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; in Japanese, Korean and Chinese, a currency sign missing from the watch's own font no longer appears as an empty box, and in the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Instinct 2, vívoactive 3…) that is the only change.",
   "devices": 205,
-  "updates": 17
+  "updates": 18
  },
  {
   "id": "a1845d8e-d596-4d4a-9549-9ffa109926a2",
@@ -7433,7 +7433,7 @@
    "assets/shots/remindersplus-4.jpg"
   ],
   "changed": 1796679218000,
-  "whatsnew": "Notifications now show their message on every watch, including the Venu 4, fenix 8 and vivoactive 6, instead of only the app name, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 63,
   "updates": 16
  },
