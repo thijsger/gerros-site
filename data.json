@@ -907,7 +907,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/cubewise.png",
   "shots": [
@@ -917,10 +917,10 @@
    "assets/shots/cubewise-4.jpg",
    "assets/shots/cubewise-5.jpg"
   ],
-  "changed": 1797330557000,
-  "whatsnew": "",
+  "changed": 1797999930000,
+  "whatsnew": "On some watches the app could stop while it worked out the steps for your cube; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "b4a0ea90-1ef2-4235-90c5-faa8a4289236",
@@ -2394,7 +2394,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/weekline.png",
   "shots": [
@@ -2402,10 +2402,10 @@
    "assets/shots/weekline-2.jpg",
    "assets/shots/weekline-3.jpg"
   ],
-  "changed": 1796126449000,
-  "whatsnew": "",
+  "changed": 1797996596000,
+  "whatsnew": "On some watches the app could stop when you opened it if you had many activities (about 140 or more in 18 weeks); that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 147,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "a682d55a-0322-4e3f-87d5-04a1e9fa4fd6",
@@ -4436,7 +4436,7 @@
   "nl": "Lastpage vertelt je wanneer je boek uit is. Start de timer als je gaat lezen en vul bij het stoppen de pagina in waar je bent. Uit die sessies leert de app je tempo in pagina's per minuut per boek, waarbij recente sessies het zwaarst tellen, en maakt daar de leestijd die je nog nodig hebt van en een uitleesdatum op basis van hoe lang je gemiddeld per dag leest.\n\nLees je voor een leesclub of een opleiding? Stel een deadline in en Lastpage laat zien hoeveel pagina's per dag je nodig hebt en of je met je gewone tempo op tijd bent. Met een jaardoel zie je of je voor of achter ligt op schema en hoe vaak je vanaf nu een boek moet uitlezen. De glance toont je huidige boek en de uitleesdatum zonder de app te openen.\n\nWAT HET DOET\n- Leestimer met pauze; hij telt door als je de app verlaat\n- Tempo per boek in pagina's per minuut, gewogen naar recente sessies\n- Resterende leestijd en een uitleesdatum uit je gemiddelde leestijd per dag (7, 14 of 30 dagen)\n- Geschatte pagina tijdens het lezen en tijd tot het einde van het hoofdstuk, met een tril aan het eind\n- Deadline: benodigde pagina's en minuten per dag, op schema of dagen te laat\n- Jaardoel voor boeken: voor of achter op schema, elke hoeveel dagen een boek\n- Leesreeks, de laatste zeven dagen als staafjes, totalen van dit jaar\n- Tot 30 boeken met titels getypt op het horloge, lezen achteraf invoeren\n- Glance met je huidige boek, de uitleesdatum en de voortgang\n\nWAT HET NODIG HEEFT\nEen Connect IQ-horloge. Geen telefoonverbinding, geen account en geen sensoren: alles staat op het horloge. De uitleesdatum verschijnt na je eerste sessie van minstens een minuut.",
   "type": "2",
   "rating": 5.0,
-  "reviews": 2,
+  "reviews": 3,
   "downloads": 10,
   "version": "2.2.2",
   "category": "202",
@@ -5175,7 +5175,7 @@
   "rating": 3.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.2.2",
+  "version": "1.2.4",
   "category": "219",
   "icon": "assets/icons/vagal.png",
   "shots": [
@@ -5183,10 +5183,10 @@
    "assets/shots/vagal-2.jpg",
    "assets/shots/vagal-3.jpg"
   ],
-  "changed": 1795618346000,
-  "whatsnew": "New Week setting: keep the rolling 7-day total or reset every calendar week from Monday or Sunday, with the days left shown on the home screen and the glance following your choice.",
+  "changed": 1797995781000,
+  "whatsnew": "Fixes the “No heart rate” message on Venu 4 and other watches that pass on beat-to-beat data only briefly: Vagal now switches to your wrist heart rate (pulse mode) and only warns when no heart rate comes in at all, while RMSSD is still measured from real beat-to-beat data only. On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; this button fix is not in the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…).",
   "devices": 186,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "703a9bcc-7034-4447-9105-8ed408166a64",
@@ -6365,13 +6365,13 @@
   "id": "b23b1ead-1709-468b-9f17-4d43d0a30174",
   "slug": "strain",
   "name": "Strain - Training load",
-  "desc": "Strain turns your sessions into one number you can act on. Every session becomes a training load from its duration and your average heart rate, weighted against your own heart rate reserve, so an hour at 85 percent counts for far more than two hours of walking. From those daily loads it keeps two rolling averages: acute over seven days, which is what is still in your legs, and chronic over 42 days, which is what your body is used to. The gap between them is your form, and their ratio says whether you are building at a pace your body can follow.\n\nThe home screen shows form on a dial with the safe band from 0.8 to 1.3 marked in green and a pointer on your current ratio. Swipe on for acute against chronic side by side, then a page that suggests how many minutes you have left today at easy, steady or hard before you leave the band, then a recovery curve showing the hours until acute drops back under chronic, then the last seven days as bars, then the full trend. Log a session in three taps, or let the watch find your last workout in its own heart rate history and confirm it with one tap.\n\nWHAT IT DOES\n- Training load per session from duration and average heart rate, on your heart rate reserve\n- Acute load over seven days against chronic load over 42 days, with the form curve between them\n- The safe band from 0.8 to 1.3 on a dial, with your ratio and a plain word for where you stand\n- Suggests today's remaining minutes at easy, steady or hard, based on your own history\n- A recovery curve with the hours until acute falls back under chronic\n- Seven-day bars, the change against last week, and the full trend of both averages\n- Finds your last workout in the watch's heart rate history and proposes it for one-tap logging\n- Resting and maximum heart rate from your profile or set by hand, five languages, and a glance\n\nWHAT IT NEEDS\n- A wrist heart rate watch, and a few sessions before the ratio starts to mean anything\n- No phone, no account, no internet — everything stays and is worked out on the watch",
-  "nl": "Strain maakt van je sessies één getal waar je iets mee kunt. Elke sessie wordt een belasting uit de duur en je gemiddelde hartslag, gewogen tegen je eigen hartslagreserve, zodat een uur op 85 procent veel zwaarder telt dan twee uur wandelen. Uit die dagbelastingen houdt hij twee lopende gemiddelden bij: acuut over zeven dagen, wat er nu nog in je benen zit, en chronisch over 42 dagen, wat je lichaam gewend is. Het verschil daartussen is je vorm, en hun verhouding zegt of je opbouwt in een tempo dat je lichaam bijhoudt.\n\nHet thuisscherm toont de vorm op een wijzerplaat met de veilige band van 0,8 tot 1,3 in het groen en een wijzer op je huidige verhouding. Veeg door voor acuut naast chronisch, dan een pagina die voorstelt hoeveel minuten je vandaag nog hebt op rustig, stevig of hard voordat je buiten de band valt, dan een herstelcurve met de uren tot acuut weer onder chronisch zakt, dan de laatste zeven dagen als staafjes, en tot slot het hele verloop. Een sessie log je in drie tikken, of je laat het horloge je laatste training zoeken in zijn eigen hartslaggeschiedenis en bevestigt hem met één tik.\n\nWAT HET DOET\n- Belasting per sessie uit duur en gemiddelde hartslag, op je hartslagreserve\n- Acute belasting over zeven dagen tegen chronische over 42 dagen, met de vormcurve ertussen\n- De veilige band van 0,8 tot 1,3 op een wijzerplaat, met je verhouding en een woord dat zegt waar je staat\n- Stelt voor hoeveel minuten je vandaag nog hebt op rustig, stevig of hard, op basis van je eigen geschiedenis\n- Een herstelcurve met de uren tot acuut weer onder chronisch valt\n- Staafjes over zeven dagen, het verschil met vorige week, en het volledige verloop van beide gemiddelden\n- Vindt je laatste training in de hartslaggeschiedenis van het horloge en stelt hem voor met één tik\n- Rust- en maxhartslag uit je profiel of zelf ingesteld, vijf talen, en een glance\n\nWAT HET NODIG HEEFT\n- Een horloge met polshartslag, en een paar sessies voordat de verhouding iets gaat zeggen\n- Geen telefoon, geen account, geen internet — alles blijft op het horloge en wordt daar uitgerekend",
+  "desc": "Strain turns your sessions into one number you can use. Every session becomes a load, from its length and your average heart rate, so a hard hour counts for more than a long walk. The app compares your last 7 days with the last 42 and shows whether you are building up at a pace you are used to.\n\nWHAT IT DOES\n- Your form as one big number, with a ring for your ratio and the band from 0.8 to 1.3 in green\n- Training load per session, weighted with your own heart rate reserve\n- How many minutes still fit in the band today, at easy, steady or hard\n- The hours until your 7-day average drops back under your 42-day average, with the curve\n- Your last seven days as bars, the change against last week and the trend of both averages\n- Finds your last session in the heart rate history of the watch; you add it with one tap\n- Or log it yourself: duration, heart rate, confirm, with the ratio it leads to\n- A morning alert when your ratio leaves the band, which you can switch off (on watches that support app notifications)\n- A glance with your form and where you stand (on watches with glances)\n\nGOOD TO KNOW\n- The first 14 days build a base; after that you see your ratio and the minutes for today\n- Resting and maximum heart rate come from your Garmin profile, or you set them yourself\n- The app speaks 16 languages\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 and 935, Venu Sq and vívoactive 3 keep the previous screens because they have less memory\n- No phone needed, no account, no internet connection, no subscription\n\nStrain is a training aid and its numbers are estimates. It is not medical advice.",
+  "nl": "Strain maakt van je sessies één getal waar je iets aan hebt. Elke sessie wordt een belasting, uit de duur en je gemiddelde hartslag, zodat een zwaar uur meer telt dan een lange wandeling. De app vergelijkt je laatste 7 dagen met de laatste 42 en laat zien of je opbouwt in een tempo dat je gewend bent.\n\nWAT HET DOET\n- Je vorm als één groot getal, met een ring voor je ratio en de band van 0,8 tot 1,3 in het groen\n- Belasting per sessie, gewogen met je eigen hartslagreserve\n- Hoeveel minuten er vandaag nog in de band passen, op rustig, stevig of hard\n- De uren tot je gemiddelde over 7 dagen weer onder dat over 42 dagen zakt, met de curve\n- Je laatste zeven dagen als staafjes, het verschil met vorige week en het verloop van beide gemiddelden\n- Vindt je laatste sessie in de hartslaggeschiedenis van het horloge; je voegt hem met één tik toe\n- Of log hem zelf: duur, hartslag, bevestigen, met de ratio die eruit volgt\n- Een ochtendmelding als je ratio buiten de band komt, die je uit kunt zetten (op horloges die meldingen van apps ondersteunen)\n- Een glance met je vorm en waar je staat (op horloges met glances)\n\nGOED OM TE WETEN\n- De eerste 14 dagen bouwen een basis op; daarna zie je je ratio en de minuten voor vandaag\n- Rust- en maxhartslag komen uit je Garmin-profiel, of je stelt ze zelf in\n- De app spreekt 16 talen\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 en 935, Venu Sq en vívoactive 3 houden de vorige schermen, omdat ze minder geheugen hebben\n- Geen telefoon nodig, geen account, geen internetverbinding, geen abonnement\n\nStrain is een hulpmiddel bij het trainen en de getallen zijn schattingen. Het is geen medisch advies.",
   "type": "2",
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.1.7",
+  "version": "2.0.0",
   "category": "219",
   "icon": "assets/icons/strain.png",
   "shots": [
@@ -6379,10 +6379,10 @@
    "assets/shots/strain-2.jpg",
    "assets/shots/strain-3.jpg"
   ],
-  "changed": 1796680456000,
-  "whatsnew": "Morning alerts now show the advice and your load ratio on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1798002183000,
+  "whatsnew": "On most watches: a new look with your form as one big number and your ratio on a ring, dates in the session list and a page that explains the numbers, and a quick double press no longer counts twice; on all watches, saving a session now also works when your log holds hundreds of them; the simpler version for some older watches (Enduro, fenix 5, 6 and 6S, Forerunner 245, 645 and 935, Venu Sq, vívoactive 3) looks the same as before.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "9515da43-3860-4968-8123-b7498ab7227d",
@@ -6781,13 +6781,13 @@
   "id": "c970f138-0014-4ef2-b479-8a1bfcb9bfbf",
   "slug": "flexa",
   "name": "Flexa - Range of Motion",
-  "desc": "Stretching apps give you a timer and a picture. Flexa gives you a number. Hold still at the end of a movement and the watch reads gravity to work out the angle, so \"my hamstrings feel tight\" becomes 61 degrees, and next week you can tell whether that was true.\n\nBecause it measures, it can also suggest. From the pairs of hold time and gain it collects, Flexa fits how much your tolerance actually moves per second held, and sets the duration of the next stretch from that instead of defaulting to thirty seconds for everything.\n\nWHAT IT DOES\n- Ten tests: shoulder flexion and abduction, hip flexion, straight-leg raise, ankle dorsiflexion, neck rotation and side bend, trunk rotation, wrist extension, calf\n- Left and right separately, with the asymmetry in percent\n- A stillness gate, so it measures your range and not your swing\n- Age-group norms, so the number means something\n- A guided stretch with haptic start and stop, and a hold time that follows what the last session gained\n- A trend per test, and a summary that names your weakest link\n- Five languages and a glance\n\nWHAT IT NEEDS\n- Everything is worked out on the watch: no phone, no account, no internet\n- Flexa measures and compares against age groups. It is not a diagnosis and does not replace a physiotherapist",
-  "nl": "Rek-apps geven je een timer en een plaatje. Flexa geeft je een getal. Houd stil aan het eind van een beweging en het horloge leest de zwaartekracht om de hoek uit te rekenen, zodat \"mijn hamstrings voelen stijf\" 61 graden wordt — en je volgende week kunt zien of dat klopte.\n\nOmdat het meet, kan het ook een rekduur voorstellen. Uit de paren houdduur en winst die het verzamelt, schat Flexa hoeveel je rek-tolerantie werkelijk opschuift per seconde houden, en zet daar de duur van de volgende rek op in plaats van standaard dertig seconden voor alles.\n\nWAT HET DOET\n- Tien tests: schouderflexie en -abductie, heupflexie, gestrekt been heffen, enkel-dorsaalflexie, nekrotatie en -lateroflexie, romprotatie, polsextensie, kuit\n- Links en rechts apart, met de asymmetrie in procenten\n- Een stilstand-poort, zodat het je bereik meet en niet je zwaai\n- Normen per leeftijdsgroep, zodat het getal iets zegt\n- Een begeleide rek met haptische start en stop, en een houdduur die volgt uit wat de vorige sessie opleverde\n- Een trend per test, en een samenvatting die je zwakste schakel noemt\n- Vijf talen en een glance\n\nWAT HET NODIG HEEFT\n- Alles wordt op het horloge gerekend: geen telefoon, geen account, geen internet\n- Flexa meet en vergelijkt met leeftijdsgroepen. Het is geen diagnose en vervangt geen fysiotherapeut",
+  "desc": "Stretching apps give you a timer and a picture. Flexa gives you a number. Hold still at the end of a movement and the watch reads gravity to work out the angle, so “my hamstrings feel tight” becomes 61 degrees, and next week you can tell whether that was true.\n\nBecause it measures, it can also suggest. From the pairs of hold time and gain it collects, Flexa fits how much your tolerance actually moves per second held, and sets the duration of the next stretch from that instead of defaulting to thirty seconds for everything.\n\nWHAT IT DOES\n- On most watches, one large number per test, with a ring that shows left and right next to what is typical for your age\n- Ten tests: shoulder flexion and abduction, hip flexion, straight-leg raise, ankle dorsiflexion, neck rotation and side bend, trunk rotation, wrist extension, calf\n- Left and right separately, with the asymmetry in percent\n- A stillness gate, so it measures your range and not your swing\n- Age-group norms, so the number means something\n- A guided stretch with haptic start and stop, and a hold time that follows what the last session gained\n- A trend per test, and a summary that names your weakest link\n- 16 languages and a glance\n\nWHAT IT NEEDS\n- Everything is worked out on the watch: no phone, no account, no internet\n- Flexa measures and compares against age groups. It is not a diagnosis and does not replace a physiotherapist\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 and 935, Venu Sq and vívoactive 3 keep the previous screens because they have less memory",
+  "nl": "Rek-apps geven je een timer en een plaatje. Flexa geeft je een getal. Houd stil aan het eind van een beweging en het horloge leest de zwaartekracht om de hoek uit te rekenen, zodat “mijn hamstrings voelen stijf” 61 graden wordt, en je volgende week kunt zien of dat klopte.\n\nOmdat het meet, kan het ook een rekduur voorstellen. Uit de paren houdduur en winst die het verzamelt, schat Flexa hoeveel je rek-tolerantie werkelijk opschuift per seconde houden, en zet daar de duur van de volgende rek op in plaats van standaard dertig seconden voor alles.\n\nWAT HET DOET\n- Op de meeste horloges één groot getal per test, met een ring die links en rechts toont naast wat gebruikelijk is voor je leeftijd\n- Tien tests: schouderflexie en schouderabductie, heupflexie, gestrekt been heffen, enkel-dorsaalflexie, nekrotatie en nek-lateroflexie, romprotatie, polsextensie, kuit\n- Links en rechts apart, met de asymmetrie in procenten\n- Een stilstand-poort, zodat het je bereik meet en niet je zwaai\n- Normen per leeftijdsgroep, zodat het getal iets zegt\n- Een begeleide rek met haptische start en stop, en een houdduur die volgt uit wat de vorige sessie opleverde\n- Een trend per test, en een samenvatting die je zwakste schakel noemt\n- 16 talen en een glance\n\nWAT HET NODIG HEEFT\n- Alles wordt op het horloge gerekend: geen telefoon, geen account, geen internet\n- Flexa meet en vergelijkt met leeftijdsgroepen. Het is geen diagnose en vervangt geen fysiotherapeut\n- fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, 645 en 935, Venu Sq en vívoactive 3 houden de vorige schermen, omdat ze minder geheugen hebben",
   "type": "2",
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.2.3",
+  "version": "2.0.0",
   "category": "219",
   "icon": "assets/icons/flexa.png",
   "shots": [
@@ -6795,10 +6795,10 @@
    "assets/shots/flexa-2.jpg",
    "assets/shots/flexa-3.jpg"
   ],
-  "changed": 1793954136000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1798004741000,
+  "whatsnew": "On most watches, Flexa has a new look: your angle as one large number, a ring for left and right next to what is typical for your age, the menu also as the last page of the main screen, and explanations that fit the screen in all 16 languages. The simpler version for some older watches (fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, Forerunner 645, Forerunner 935, Venu Sq, vívoactive 3) has not changed.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "ef6a726e-860f-453d-aa52-0fc1fa4fc9b1",
@@ -7447,7 +7447,7 @@
   "rating": 4.3,
   "reviews": 8,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "213",
   "icon": "assets/icons/speedometer-pro.png",
   "shots": [
@@ -7457,10 +7457,10 @@
    "assets/shots/speedometer-pro-4.jpg",
    "assets/shots/speedometer-pro-5.jpg"
   ],
-  "changed": 1797978854000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
+  "changed": 1798001034000,
+  "whatsnew": "Fixes a crash on some older watches: the app could stop when you opened a list from the menu, such as the list of faces.",
   "devices": 178,
-  "updates": 16
+  "updates": 17
  },
  {
   "id": "be12dc0d-65b0-46e8-be2e-7677289ca9fe",
@@ -7692,7 +7692,7 @@
   "rating": 3.3,
   "reviews": 7,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "210",
   "icon": "assets/icons/spotsave.png",
   "shots": [
@@ -7701,10 +7701,10 @@
    "assets/shots/spotsave-3.jpg",
    "assets/shots/spotsave-4.jpg"
   ],
-  "changed": 1797974209000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "changed": 1797999290000,
+  "whatsnew": "Fixes a crash on some older watches: the app could stop when you opened a long list of saved spots.",
   "devices": 178,
-  "updates": 20
+  "updates": 21
  },
  {
   "id": "f37b763c-584b-4b1e-b3d7-dfae12d1fae9",
@@ -7800,7 +7800,7 @@
    "assets/shots/caffi-5.jpg"
   ],
   "changed": 1796678191000,
-  "whatsnew": "Notifications now show their message on every watch, including the Venu 4, fenix 8 and vivoactive 6, instead of only the app name.",
+  "whatsnew": "Fixes a crash on some older watches: the app could stop when you opened \"Add caffeine\" with a lot of data stored. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
   "updates": 32
  },
