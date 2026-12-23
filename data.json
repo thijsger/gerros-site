@@ -134,7 +134,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/sturdy.png",
   "shots": [
@@ -144,10 +144,10 @@
    "assets/shots/sturdy-4.jpg",
    "assets/shots/sturdy-5.jpg"
   ],
-  "changed": 1797932324000,
-  "whatsnew": "",
+  "changed": 1797967277000,
+  "whatsnew": "Fixed: on some watches the app could stop when you opened the safety page or the Info page in Japanese, Korean or Chinese. On square watches the last button on a page could be missing. Tapping − or + to set the number of repetitions could also stop the app. When you scrolled through a page, parts of the text could be skipped, including the warning about balance. They now always come on screen.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "63337e6b-53fa-4b62-9cca-442bb29b6710",
@@ -284,7 +284,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/showrun.png",
   "shots": [
@@ -294,10 +294,10 @@
    "assets/shots/showrun-4.jpg",
    "assets/shots/showrun-5.jpg"
   ],
-  "changed": 1797915284000,
-  "whatsnew": "",
+  "changed": 1797961703000,
+  "whatsnew": "The app no longer closes when you skip every block of a show before it has started, and a show saved that way opens again. On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "3533949f-49a0-45c1-95cb-aa097950a7f3",
@@ -334,7 +334,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/fairsides.png",
   "shots": [
@@ -344,10 +344,10 @@
    "assets/shots/fairsides-4.jpg",
    "assets/shots/fairsides-5.jpg"
   ],
-  "changed": 1797912160000,
-  "whatsnew": "",
+  "changed": 1797963845000,
+  "whatsnew": "On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "177687b8-5c3d-455c-bfb5-a473346dda6f",
@@ -359,7 +359,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "216",
   "icon": "assets/icons/rollerwatt.png",
   "shots": [
@@ -369,10 +369,10 @@
    "assets/shots/rollerwatt-4.jpg",
    "assets/shots/rollerwatt-5.jpg"
   ],
-  "changed": 1797892985000,
-  "whatsnew": "",
+  "changed": 1797959555000,
+  "whatsnew": "The summary now always appears after you end a ride, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. Starting a ride right after opening it no longer closes the app.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "7283f9ff-0cd9-4db8-b426-bd5cda9b13fd",
@@ -584,7 +584,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "221",
   "icon": "assets/icons/heatsheet.png",
   "shots": [
@@ -594,10 +594,10 @@
    "assets/shots/heatsheet-4.jpg",
    "assets/shots/heatsheet-5.jpg"
   ],
-  "changed": 1797879738000,
-  "whatsnew": "",
+  "changed": 1797965270000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d370c022-5b0b-44e3-9eb5-f5787b4d5000",
@@ -6141,7 +6141,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.2.8",
+  "version": "2.2.9",
   "category": "221",
   "icon": "assets/icons/flume.png",
   "shots": [
@@ -6149,10 +6149,10 @@
    "assets/shots/flume-2.jpg",
    "assets/shots/flume-3.jpg"
   ],
-  "changed": 1797925616000,
-  "whatsnew": "With \"Speed from: Stroke length\", distance is now your counted strokes times your stroke length: no strokes, no distance, and rest between sets no longer lowers your distance. The swim screen shows when no strokes are detected.",
+  "changed": 1797969856000,
+  "whatsnew": "The first strokes of a session are now counted correctly: a second, weaker arm movement is no longer added as an extra stroke. With \"Speed from: Stroke length\" your distance can be a little shorter; raise your stroke length if needed.",
   "devices": 185,
-  "updates": 29
+  "updates": 30
  },
  {
   "id": "7a4a7d3f-f01d-4b6d-b994-abee4b7e47e2",
@@ -7814,7 +7814,7 @@
   "rating": 4.5,
   "reviews": 8,
   "downloads": 100,
-  "version": "2.1.2",
+  "version": "2.1.3",
   "category": "213",
   "icon": "assets/icons/convertr.png",
   "shots": [
@@ -7823,10 +7823,10 @@
    "assets/shots/convertr-3.jpg",
    "assets/shots/convertr-4.jpg"
   ],
-  "changed": 1794835631000,
-  "whatsnew": "Lists now scroll the native Garmin way: smoother with touch, buttons and swipes, in the same look.",
+  "changed": 1797965056000,
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Instinct 2, vívoactive 3…) has not changed.",
   "devices": 205,
-  "updates": 22
+  "updates": 23
  },
  {
   "id": "ba8e2555-cf31-45fe-8876-68a4f3b2cbb6",
