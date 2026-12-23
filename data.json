@@ -4968,7 +4968,7 @@
   "rating": 3.2,
   "reviews": 6,
   "downloads": 100,
-  "version": "2.3.0",
+  "version": "2.3.1",
   "category": "219",
   "icon": "assets/icons/oneira.png",
   "shots": [
@@ -4976,10 +4976,10 @@
    "assets/shots/oneira-2.jpg",
    "assets/shots/oneira-3.jpg"
   ],
-  "changed": 1797947556000,
-  "whatsnew": "Oneira now also runs on Instinct 3 Solar and Instinct E, with a black-and-white layout made for their round window and five buttons. Night, cues, Breathe, test cue and dream journal all work there; battery use per night and the coach chart are left out. Nothing changes on other watches.",
+  "changed": 1798036852000,
+  "whatsnew": "On the fenix 6 the app could stop when you opened a page from the menu with a full dream journal (60 nights); that no longer happens. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 189,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "2a619a51-4b35-4758-ad6a-1ed2bfa3a518",
@@ -7409,7 +7409,7 @@
    "assets/shots/isobar-4.jpg"
   ],
   "changed": 1796646556000,
-  "whatsnew": "Migraine risk alerts now show the warning and the numbers behind it, instead of an empty screen with only the app name on Venu 4, fenix 8 and other recent watches.",
+  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 645, Forerunner 935, vívoactive 3) has not changed.",
   "devices": 178,
   "updates": 17
  },
@@ -7423,7 +7423,7 @@
   "rating": 4.5,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "category": "213",
   "icon": "assets/icons/remindersplus.png",
   "shots": [
@@ -7432,10 +7432,10 @@
    "assets/shots/remindersplus-3.jpg",
    "assets/shots/remindersplus-4.jpg"
   ],
-  "changed": 1796679218000,
+  "changed": 1798034972000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 63,
-  "updates": 16
+  "updates": 17
  },
  {
   "id": "9f23b16c-4816-43e4-b467-8aac293d0d31",
