@@ -5115,7 +5115,7 @@
    "assets/shots/levain-3.jpg"
   ],
   "changed": 1796721847000,
-  "whatsnew": "Baking step alerts now show the step with the time of the next one on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. New app icon that is easier to recognise in the glance list and the app list.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5X.",
   "devices": 189,
   "updates": 5
  },
@@ -5428,7 +5428,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "222",
   "icon": "assets/icons/aruki.png",
   "shots": [
@@ -5436,10 +5436,10 @@
    "assets/shots/aruki-2.jpg",
    "assets/shots/aruki-3.jpg"
   ],
-  "changed": 1796605582000,
+  "changed": 1798106709000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "c0f75d95-4a66-42b5-80a9-7a82589dd044",
