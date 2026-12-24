@@ -5083,7 +5083,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "category": "205",
   "icon": "assets/icons/barkline.png",
   "shots": [
@@ -5091,10 +5091,10 @@
    "assets/shots/barkline-2.jpg",
    "assets/shots/barkline-3.jpg"
   ],
-  "changed": 1796731243000,
-  "whatsnew": "Cook reminders now show the task with the cut and the cook time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "changed": 1798088898000,
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3; a quick double press no longer ends the cook by accident.",
   "devices": 189,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "f5f61163-c766-43a5-89e8-410d71cf4aab",
