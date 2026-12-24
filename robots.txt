@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /thanks.html
 Disallow: /pair.html
+Disallow: /race.html
 Disallow: /dist/
 
 User-agent: GPTBot
