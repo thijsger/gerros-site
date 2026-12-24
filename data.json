@@ -6242,7 +6242,7 @@
    "assets/shots/baseline-3.jpg"
   ],
   "changed": 1796676795000,
-  "whatsnew": "Morning alerts now show how many signals are off and which one differs most on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "whatsnew": "On the Forerunner 255 the app could stop when you opened the history while it was still reading your nights; that is fixed. On the fenix 6 it could stop at the first start, after some days without opening it or after changing your bedtime; it now reads back as many days of stress and Body Battery as fit in memory.",
   "devices": 185,
   "updates": 11
  },
