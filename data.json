@@ -734,7 +734,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "218",
   "icon": "assets/icons/cloudsea.png",
   "shots": [
@@ -744,10 +744,10 @@
    "assets/shots/cloudsea-4.jpg",
    "assets/shots/cloudsea-5.jpg"
   ],
-  "changed": 1797568776000,
+  "changed": 1798111114000,
   "whatsnew": "On watches with less memory such as fēnix 5X and fēnix 6 Pro, cloud sea alerts now also arrive while the app is closed; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "486bfb99-8c3a-4fe4-8764-0e15c6776323",
