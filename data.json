@@ -6095,7 +6095,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.1.6",
+  "version": "1.1.7",
   "category": "208",
   "icon": "assets/icons/stand.png",
   "shots": [
@@ -6103,10 +6103,10 @@
    "assets/shots/stand-2.jpg",
    "assets/shots/stand-3.jpg"
   ],
-  "changed": 1796725842000,
+  "changed": 1798117848000,
   "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5X; a quick double press no longer deletes your data by accident.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "9a0b092a-a668-4d54-8535-10f9693d6d43",
