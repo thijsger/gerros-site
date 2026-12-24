@@ -7250,7 +7250,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "category": "212",
   "icon": "assets/icons/strike.png",
   "shots": [
@@ -7260,10 +7260,10 @@
    "assets/shots/strike-4.jpg",
    "assets/shots/strike-5.jpg"
   ],
-  "changed": 1797522951000,
+  "changed": 1798106556000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 167,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "7b530ce0-2510-4669-b06e-abc0b2448567",
