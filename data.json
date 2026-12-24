@@ -1082,7 +1082,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/dirtcast.png",
   "shots": [
@@ -1092,10 +1092,10 @@
    "assets/shots/dirtcast-4.jpg",
    "assets/shots/dirtcast-5.jpg"
   ],
-  "changed": 1797865797000,
-  "whatsnew": "Place names in the phone settings now work reliably (also Town, County and forests or bike parks), coordinates with ° or N/E/S/W letters are accepted, the watch shows the place it found, and it reminds you to set soil and cover.",
+  "changed": 1798102920000,
+  "whatsnew": "On fēnix 5X, Descent Mk1 and Forerunner 255 the app could close by itself when you opened the list with four or more trails, and that is fixed; a quick double press no longer opens the next screen by accident, and older watches such as fēnix 5X no longer fetch weather in the background that they could not keep, which saves battery.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "2c2488ba-4600-4c74-ae8c-36bca0d5a110",
