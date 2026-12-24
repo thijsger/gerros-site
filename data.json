@@ -3483,7 +3483,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/thresh.png",
   "shots": [
@@ -3491,10 +3491,10 @@
    "assets/shots/thresh-2.jpg",
    "assets/shots/thresh-3.jpg"
   ],
-  "changed": 1794177754000,
+  "changed": 1798110251000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "d56ac55e-7c97-4c34-9553-580e9b41c820",
@@ -6541,7 +6541,7 @@
    "assets/shots/altura-3.jpg"
   ],
   "changed": 1796605203000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 158,
   "updates": 8
  },
