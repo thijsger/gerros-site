@@ -3253,7 +3253,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "256",
   "icon": "assets/icons/umbra.png",
   "shots": [
@@ -3261,10 +3261,10 @@
    "assets/shots/umbra-2.jpg",
    "assets/shots/umbra-3.jpg"
   ],
-  "changed": 1796725564000,
+  "changed": 1798100087000,
   "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3.",
   "devices": 186,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "af7bf1d5-610d-489c-a296-de08cafcf409",
