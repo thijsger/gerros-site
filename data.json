@@ -4599,7 +4599,7 @@
    "assets/shots/sightline-5.jpg"
   ],
   "changed": 1797597426000,
-  "whatsnew": "Hold the screen during a swim to open the swim menu with lap, pause and save, even with wet touch switched off, so touch watches such as vívoactive and Venu no longer need the START button for that.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 4
  },
@@ -5437,7 +5437,7 @@
    "assets/shots/aruki-3.jpg"
   ],
   "changed": 1796605582000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 5
  },
@@ -6348,7 +6348,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "category": "212",
   "icon": "assets/icons/lineup.png",
   "shots": [
@@ -6356,10 +6356,10 @@
    "assets/shots/lineup-2.jpg",
    "assets/shots/lineup-3.jpg"
   ],
-  "changed": 1793959825000,
+  "changed": 1798106399000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "b23b1ead-1709-468b-9f17-4d43d0a30174",
@@ -7261,7 +7261,7 @@
    "assets/shots/strike-5.jpg"
   ],
   "changed": 1797522951000,
-  "whatsnew": "Easier to read: the History scoresheet, totals and notes are bigger and white instead of grey, the game screen text is brighter, roll details are now kept for all 200 games in History, and games saved before version 1.0.8 clearly say that only their score was stored.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 167,
   "updates": 10
  },
