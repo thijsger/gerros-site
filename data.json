@@ -2440,7 +2440,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "206",
   "icon": "assets/icons/synapse.png",
   "shots": [
@@ -2448,10 +2448,10 @@
    "assets/shots/synapse-2.jpg",
    "assets/shots/synapse-3.jpg"
   ],
-  "changed": 1797599460000,
-  "whatsnew": "Swipe right during a test or the 24 game to stop or step back, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
+  "changed": 1798070783000,
+  "whatsnew": "After about two months of tests the app could stop as soon as you opened it; that is fixed and all your results are still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "1bfc459c-123f-4ce0-8c95-ce01a67556f7",
