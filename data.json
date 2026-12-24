@@ -7136,7 +7136,7 @@
    "assets/shots/recover-5.jpg"
   ],
   "changed": 1797978368000,
-  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
   "updates": 11
  },
@@ -7399,7 +7399,7 @@
   "rating": 5.0,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.7.3",
+  "version": "1.7.4",
   "category": "254",
   "icon": "assets/icons/isobar.png",
   "shots": [
@@ -7408,10 +7408,10 @@
    "assets/shots/isobar-3.jpg",
    "assets/shots/isobar-4.jpg"
   ],
-  "changed": 1798037520000,
-  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 645, Forerunner 935, vívoactive 3) has not changed.",
+  "changed": 1798128713000,
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to a question right away, so nothing is erased by accident and a warning is no longer confirmed before you can read it.",
   "devices": 178,
-  "updates": 18
+  "updates": 19
  },
  {
   "id": "c9641632-bf62-4fdb-8e28-e3a4c1c24bc5",
