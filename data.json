@@ -2417,7 +2417,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/hallload.png",
   "shots": [
@@ -2425,10 +2425,10 @@
    "assets/shots/hallload-2.jpg",
    "assets/shots/hallload-3.jpg"
   ],
-  "changed": 1796125783000,
+  "changed": 1798094489000,
   "whatsnew": "After about a year of training days the app could stop on the trend page on some watches; that is fixed and all your sessions are still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "5b9609c3-3b79-4b2e-a714-236ddaf1352c",
