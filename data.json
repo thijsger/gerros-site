@@ -7522,7 +7522,7 @@
   "rating": 5.0,
   "reviews": 3,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "206",
   "icon": "assets/icons/reactr.png",
   "shots": [
@@ -7532,10 +7532,10 @@
    "assets/shots/reactr-4.jpg",
    "assets/shots/reactr-5.jpg"
   ],
-  "changed": 1796585873000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list.",
+  "changed": 1798049547000,
+  "whatsnew": "Pressing a button or tapping twice in quick succession no longer ends a new round with \"Too soon!\", skips your result, clears all your records or closes the app, and your reaction time is measured exactly as before. On watches without UP and DOWN buttons the Modes button stays visible when touch is switched off, and in Japanese, Korean and Chinese a dot or ± sign missing from the watch's own font no longer appears as an empty box.",
   "devices": 104,
-  "updates": 15
+  "updates": 16
  },
  {
   "id": "4709a2ba-d48e-48b9-8cc0-ff741a5a85e2",
