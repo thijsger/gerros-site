@@ -2992,7 +2992,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "category": "220",
   "icon": "assets/icons/treadset.png",
   "shots": [
@@ -3000,10 +3000,10 @@
    "assets/shots/treadset-2.jpg",
    "assets/shots/treadset-3.jpg"
   ],
-  "changed": 1797220756000,
+  "changed": 1798116419000,
   "whatsnew": "Opening the settings could stop the app if you had never changed \"Touch while running\"; the settings now open normally.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "694cfa85-0920-4cc0-9c91-3552e63ec8f2",
