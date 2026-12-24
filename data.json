@@ -9,7 +9,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "256",
   "icon": "assets/icons/eyepiece.png",
   "shots": [
@@ -19,10 +19,10 @@
    "assets/shots/eyepiece-4.jpg",
    "assets/shots/eyepiece-5.jpg"
   ],
-  "changed": 1797955424000,
+  "changed": 1798084436000,
   "whatsnew": "On some older watches, dates and times could be wrong in American time zones on the evening of the first day of a month; that is fixed.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8595c7c7-6294-493d-9767-2b9c12204eb9",
