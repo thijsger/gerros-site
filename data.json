@@ -1157,7 +1157,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "208",
   "icon": "assets/icons/bugcast.png",
   "shots": [
@@ -1167,10 +1167,10 @@
    "assets/shots/bugcast-4.jpg",
    "assets/shots/bugcast-5.jpg"
   ],
-  "changed": 1797341933000,
-  "whatsnew": "Bugcast now works in the tropics: near the equator midges include sand flies (no-see-ums), mosquitoes also bite by day and stay active in the heat, and ticks tolerate warmer weather, while forecasts outside the tropics stay exactly the same.",
+  "changed": 1798096651000,
+  "whatsnew": "On fēnix 5X, Descent Mk1 and Forerunner 255 the app could close by itself when it opened or when new weather came in, and that is fixed; a quick double press no longer opens the next screen by accident, and older watches that cannot read your recent activities no longer show the tick reminder setting.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "8a3fb211-8262-4709-921d-df5a606919bf",
@@ -5874,7 +5874,7 @@
    "assets/shots/purlwise-3.jpg"
   ],
   "changed": 1794172447000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "The app opens again when a project is very full, and a quick double press no longer answers yes to the delete question.",
   "devices": 178,
   "updates": 6
  },
