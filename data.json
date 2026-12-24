@@ -4449,7 +4449,7 @@
    "assets/shots/lastpage-5.jpg"
   ],
   "changed": 1797881693000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "whatsnew": "Reminders now keep coming when the app stays closed for longer than a week, and they now also arrive on older watches such as fēnix 5X.",
   "devices": 185,
   "updates": 9
  },
@@ -7300,7 +7300,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "3.0.4",
+  "version": "3.0.5",
   "category": "213",
   "icon": "assets/icons/listo.png",
   "shots": [
@@ -7310,10 +7310,10 @@
    "assets/shots/listo-4.jpg",
    "assets/shots/listo-5.jpg"
   ],
-  "changed": 1797973545000,
+  "changed": 1798113869000,
   "whatsnew": "The reminder on the evening before your shopping day now keeps coming every week, even when you do not open the app; before, it stopped after a few weeks.",
   "devices": 54,
-  "updates": 21
+  "updates": 22
  },
  {
   "id": "409882ba-56a0-4730-b224-9ebb55e5a9f2",
