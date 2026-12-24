@@ -609,7 +609,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/mainline.png",
   "shots": [
@@ -619,10 +619,10 @@
    "assets/shots/mainline-4.jpg",
    "assets/shots/mainline-5.jpg"
   ],
-  "changed": 1797977855000,
+  "changed": 1798111295000,
   "whatsnew": "Once you had learned many moves, opening a repertoire could stop the app on some watches; that is fixed and your progress is still there. Opening a session with many long lines of your own could do the same; that works now too.",
   "devices": 152,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "d677a458-837d-477b-9b7d-28ecfc51d0a8",
@@ -6679,7 +6679,7 @@
    "assets/shots/platewise-3.jpg"
   ],
   "changed": 1796730427000,
-  "whatsnew": "Cooking step reminders now show the step itself and the serving time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5X.",
   "devices": 167,
   "updates": 10
  },
