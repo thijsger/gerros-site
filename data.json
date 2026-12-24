@@ -2923,7 +2923,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "206",
   "icon": "assets/icons/stepcrop.png",
   "shots": [
@@ -2931,10 +2931,10 @@
    "assets/shots/stepcrop-2.jpg",
    "assets/shots/stepcrop-3.jpg"
   ],
-  "changed": 1798094273000,
+  "changed": 1798105863000,
   "whatsnew": "Choosing “Follow advice” a few times in quick succession while going back in between could stop the app; that is fixed.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "2d849dac-5ab4-44e9-a4ab-8ce0ae4ec98b",
