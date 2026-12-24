@@ -3184,7 +3184,7 @@
   "rating": 3.5,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "category": "222",
   "icon": "assets/icons/graded.png",
   "shots": [
@@ -3192,10 +3192,10 @@
    "assets/shots/graded-2.jpg",
    "assets/shots/graded-3.jpg"
   ],
-  "changed": 1797949240000,
-  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…) has not changed.",
+  "changed": 1798126591000,
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "f8f78c95-5682-4594-a6f9-248b4e551ff0",
