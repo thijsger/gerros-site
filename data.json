@@ -620,7 +620,7 @@
    "assets/shots/mainline-5.jpg"
   ],
   "changed": 1797977855000,
-  "whatsnew": "On some watches the app could stop when you opened the Info page or a long line of your own; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "whatsnew": "Once you had learned many moves, opening a repertoire could stop the app on some watches; that is fixed and your progress is still there. Opening a session with many long lines of your own could do the same; that works now too.",
   "devices": 152,
   "updates": 2
  },
