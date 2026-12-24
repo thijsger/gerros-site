@@ -4876,7 +4876,7 @@
   "rating": 3.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "277",
   "icon": "assets/icons/laddr.png",
   "shots": [
@@ -4884,10 +4884,10 @@
    "assets/shots/laddr-2.jpg",
    "assets/shots/laddr-3.jpg"
   ],
-  "changed": 1796681530000,
-  "whatsnew": "Grease the Groove reminders now show the reps, the exercise and the set number on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1798060997000,
+  "whatsnew": "Set reminders now keep coming when you do not open the app for more than a week, also in the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 245, Forerunner 645, Forerunner 935, Venu Sq, vívoactive 3), which is otherwise unchanged. In the full version, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the Start button now stays visible when touch is switched off.",
   "devices": 189,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "887525cf-b0c0-42ea-85f9-1acb25b29120",
