@@ -83,7 +83,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/meterwise.png",
@@ -1457,7 +1457,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "205",
   "icon": "assets/icons/gaiwan.png",
   "shots": [
@@ -1467,10 +1467,10 @@
    "assets/shots/gaiwan-4.jpg",
    "assets/shots/gaiwan-5.jpg"
   ],
-  "changed": 1798014821000,
-  "whatsnew": "Your own teas now have a separate field for each value in the phone settings (temperature, leaf, seconds, infusions), and a tea with only a name now also appears on the watch, under My teas. Long tea names and status texts now fit on the screen. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, on watches without UP and DOWN buttons the on-screen button stays visible when touch is switched off, and on square watches the last button of a page no longer goes missing.",
+  "changed": 1798074741000,
+  "whatsnew": "Fixed the alarm while Gaiwan is closed. On watches with Connect IQ 3.1, such as the fēnix 5X, no message came when a timer ended; now it does. With several pots the message names the pot that has just finished, instead of the first pot every time, and adds (+1) or (+2) when others finished along with it. On the Instinct 3 Solar 45 mm and the Instinct E, Japanese and Chinese texts no longer show empty boxes.",
   "devices": 173,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "a8d5479e-72f7-4371-99a8-504403b3813e",
@@ -6380,7 +6380,7 @@
    "assets/shots/strain-3.jpg"
   ],
   "changed": 1798002183000,
-  "whatsnew": "On most watches: a new look with your form as one big number and your ratio on a ring, dates in the session list and a page that explains the numbers, and a quick double press no longer counts twice; on all watches, saving a session now also works when your log holds hundreds of them; the simpler version for some older watches (Enduro, fenix 5, 6 and 6S, Forerunner 245, 645 and 935, Venu Sq, vívoactive 3) looks the same as before.",
+  "whatsnew": "Haven't opened Strain for more than a day? The morning reminder now asks you to open the app, because it only sees new training after that. After a week it asks once a week instead of going silent.",
   "devices": 178,
   "updates": 10
  },
