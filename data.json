@@ -5888,7 +5888,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "219",
   "icon": "assets/icons/stillpoint.png",
   "shots": [
@@ -5896,10 +5896,10 @@
    "assets/shots/stillpoint-2.jpg",
    "assets/shots/stillpoint-3.jpg"
   ],
-  "changed": 1796680585000,
-  "whatsnew": "Measurement reminders now show the morning or evening check and the protocol day on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1798055592000,
+  "whatsnew": "Fixes a crash on Forerunner 255 and fenix 6 when the 7-day protocol was running with reminders on and many sessions were saved. Your saved readings are kept.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "c2e849fc-b763-4f82-a5f6-6d4b47e204bf",
@@ -6739,7 +6739,7 @@
   "rating": 3.7,
   "reviews": 3,
   "downloads": 100,
-  "version": "2.3.0",
+  "version": "2.3.1",
   "category": "219",
   "icon": "assets/icons/cyra.png",
   "shots": [
@@ -6749,10 +6749,10 @@
    "assets/shots/cyra-4.jpg",
    "assets/shots/cyra-5.jpg"
   ],
-  "changed": 1797321747000,
-  "whatsnew": "New: use two products at once, for example a tampon with a pad as backup, each with its own timer and reminder, plus more sizes: tampons from Light to Super Plus and Ultra, and pads from Light to Overnight and Extra heavy overnight.",
+  "changed": 1798057545000,
+  "whatsnew": "With a lot of saved data, the app could no longer start on some older watches; that is fixed, also in the simpler version for fenix 6. In the full version, text on the product pages no longer runs off the screen, and pressing a button twice in quick succession no longer carries out an action twice.",
   "devices": 174,
-  "updates": 16
+  "updates": 17
  },
  {
   "id": "814a3e75-b2a4-4b8a-9519-4ee1b7bf8d69",
