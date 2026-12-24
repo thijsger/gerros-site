@@ -3038,7 +3038,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "215",
   "icon": "assets/icons/powcast.png",
   "shots": [
@@ -3046,10 +3046,10 @@
    "assets/shots/powcast-2.jpg",
    "assets/shots/powcast-3.jpg"
   ],
-  "changed": 1797482524000,
-  "whatsnew": "Resort names with more than one word are easier to read on smaller screens.",
+  "changed": 1798109062000,
+  "whatsnew": "On older watches such as fēnix 5X, snow alerts now also arrive while the app is closed, and the watch no longer fetches weather in the background that it could not keep, which saves battery; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "cf6073c6-3ebc-4a26-ba8a-93e2811fb3cb",
@@ -5106,7 +5106,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "208",
   "icon": "assets/icons/levain.png",
   "shots": [
@@ -5114,10 +5114,10 @@
    "assets/shots/levain-2.jpg",
    "assets/shots/levain-3.jpg"
   ],
-  "changed": 1796721847000,
+  "changed": 1798108103000,
   "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5X.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "e7c692f7-286b-4bfe-87a7-0fad4600b857",
