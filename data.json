@@ -968,7 +968,7 @@
    "assets/shots/agepace-5.jpg"
   ],
   "changed": 1797881326000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
   "updates": 2
  },
@@ -4713,7 +4713,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.1.1",
+  "version": "1.1.2",
   "category": "208",
   "icon": "assets/icons/liftoff.png",
   "shots": [
@@ -4723,10 +4723,10 @@
    "assets/shots/liftoff-4.jpg",
    "assets/shots/liftoff-5.jpg"
   ],
-  "changed": 1796721726000,
-  "whatsnew": "Start alerts now show the message with your leave time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "changed": 1798130278000,
+  "whatsnew": "Reminders now keep coming when the app stays closed for longer than a week, and they now also arrive on older watches such as fēnix 5X. Open the app once after this update.",
   "devices": 185,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "bd8c9ce5-9444-49f6-babc-c8d3a04f73db",
@@ -6787,7 +6787,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "219",
   "icon": "assets/icons/flexa.png",
   "shots": [
@@ -6795,10 +6795,10 @@
    "assets/shots/flexa-2.jpg",
    "assets/shots/flexa-3.jpg"
   ],
-  "changed": 1798004741000,
-  "whatsnew": "On most watches, Flexa has a new look: your angle as one large number, a ring for left and right next to what is typical for your age, the menu also as the last page of the main screen, and explanations that fit the screen in all 16 languages. The simpler version for some older watches (fēnix 5, fēnix 6, fēnix 6S, Enduro, Forerunner 245, Forerunner 645, Forerunner 935, Venu Sq, vívoactive 3) has not changed.",
+  "changed": 1798130765000,
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "ef6a726e-860f-453d-aa52-0fc1fa4fc9b1",
