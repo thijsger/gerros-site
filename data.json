@@ -6026,7 +6026,7 @@
   "rating": 3.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "212",
   "icon": "assets/icons/schuss.png",
   "shots": [
@@ -6034,10 +6034,10 @@
    "assets/shots/schuss-2.jpg",
    "assets/shots/schuss-3.jpg"
   ],
-  "changed": 1795385128000,
+  "changed": 1798067813000,
   "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the Start button now stays visible when touch is switched off; the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 645, Forerunner 935, vívoactive 3) has not changed.",
   "devices": 159,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "1bebbca2-3389-4b1f-968d-d24553c1dd96",
