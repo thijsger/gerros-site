@@ -6578,7 +6578,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "category": "208",
   "icon": "assets/icons/bitewell.png",
   "shots": [
@@ -6586,10 +6586,10 @@
    "assets/shots/bitewell-2.jpg",
    "assets/shots/bitewell-3.jpg"
   ],
-  "changed": 1796731086000,
-  "whatsnew": "Major window and top day alerts now show the window with its times on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "changed": 1798093190000,
+  "whatsnew": "Reminders now keep coming when the app stays closed for longer than a few days, and they now also arrive on older watches such as fēnix 5, Forerunner 935 and vívoactive 3.",
   "devices": 175,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "b5ba81df-5b6d-4de8-b94f-3c26519b2730",
