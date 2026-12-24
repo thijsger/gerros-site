@@ -6624,7 +6624,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "1.2.3",
+  "version": "1.2.4",
   "category": "202",
   "icon": "assets/icons/studo.png",
   "shots": [
@@ -6632,10 +6632,10 @@
    "assets/shots/studo-2.jpg",
    "assets/shots/studo-3.jpg"
   ],
-  "changed": 1797882945000,
+  "changed": 1798090349000,
   "whatsnew": "The study reminder no longer stops for good when you leave the app closed: it comes on your study days for a week, then once a week. A quick double press no longer opens the next screen by accident.",
   "devices": 178,
-  "updates": 12
+  "updates": 13
  },
  {
   "id": "987e9b3a-8f50-4020-9ec0-2d9c086cbed5",
@@ -6912,7 +6912,7 @@
    "assets/shots/lexil-5.jpg"
   ],
   "changed": 1793957172000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
   "updates": 9
  },
@@ -7086,7 +7086,7 @@
    "assets/shots/radar-5.jpg"
   ],
   "changed": 1794177124000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
   "updates": 9
  },
