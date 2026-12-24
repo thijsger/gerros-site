@@ -3084,7 +3084,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "219",
   "icon": "assets/icons/habitless.png",
   "shots": [
@@ -3094,10 +3094,10 @@
    "assets/shots/habitless-4.jpg",
    "assets/shots/habitless-5.jpg"
   ],
-  "changed": 1797957970000,
+  "changed": 1798114045000,
   "whatsnew": "The daily check-in now also comes when you set it to a time after 11:30 pm; before, it could be skipped.",
   "devices": 164,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "cbe853f7-e460-4480-bc96-fa18a695acc3",
@@ -5690,7 +5690,7 @@
    "assets/shots/meridia-3.jpg"
   ],
   "changed": 1797987566000,
-  "whatsnew": "On some watches the app could stop when you chose your home city from the cities with the same time as your watch; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "whatsnew": "Setting an eighth call reminder no longer removes the earliest one without telling you: there is now room for 30, and the app says so when they are all in use.",
   "devices": 161,
   "updates": 11
  },
