@@ -1157,7 +1157,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "208",
   "icon": "assets/icons/bugcast.png",
   "shots": [
@@ -1167,10 +1167,10 @@
    "assets/shots/bugcast-4.jpg",
    "assets/shots/bugcast-5.jpg"
   ],
-  "changed": 1798096651000,
+  "changed": 1798107243000,
   "whatsnew": "On watches with less memory such as fēnix 6 Pro, the weather fetched in the background is now kept, so the glance shows the latest forecast without opening the app first.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "8a3fb211-8262-4709-921d-df5a606919bf",
