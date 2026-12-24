@@ -1168,7 +1168,7 @@
    "assets/shots/bugcast-5.jpg"
   ],
   "changed": 1798096651000,
-  "whatsnew": "On fēnix 5X, Descent Mk1 and Forerunner 255 the app could close by itself when it opened or when new weather came in, and that is fixed; a quick double press no longer opens the next screen by accident, and older watches that cannot read your recent activities no longer show the tick reminder setting.",
+  "whatsnew": "On watches with less memory such as fēnix 6 Pro, the weather fetched in the background is now kept, so the glance shows the latest forecast without opening the app first.",
   "devices": 164,
   "updates": 3
  },
@@ -4588,7 +4588,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "221",
   "icon": "assets/icons/sightline.png",
   "shots": [
@@ -4598,10 +4598,10 @@
    "assets/shots/sightline-4.jpg",
    "assets/shots/sightline-5.jpg"
   ],
-  "changed": 1797597426000,
+  "changed": 1798106868000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "56fdb2f2-dac3-4a28-a051-58b1f4156191",
