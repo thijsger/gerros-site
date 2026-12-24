@@ -6764,7 +6764,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.10",
+  "version": "1.0.11",
   "category": "254",
   "icon": "assets/icons/circada.png",
   "shots": [
@@ -6772,10 +6772,10 @@
    "assets/shots/circada-2.jpg",
    "assets/shots/circada-3.jpg"
   ],
-  "changed": 1797975251000,
-  "whatsnew": "On some watches the app could stop when you had logged several cups of coffee on one day; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
+  "changed": 1798076246000,
+  "whatsnew": "Reminders now continue for up to 6 days when you do not open the app, instead of stopping after 2. The last one asks you to open the app.",
   "devices": 167,
-  "updates": 13
+  "updates": 14
  },
  {
   "id": "c970f138-0014-4ef2-b479-8a1bfcb9bfbf",
