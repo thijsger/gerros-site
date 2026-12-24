@@ -5129,7 +5129,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "213",
   "icon": "assets/icons/axle.png",
   "shots": [
@@ -5137,10 +5137,10 @@
    "assets/shots/axle-2.jpg",
    "assets/shots/axle-3.jpg"
   ],
-  "changed": 1796731396000,
+  "changed": 1798099765000,
   "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3.",
   "devices": 189,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "3108f7d9-8050-4719-bdfa-1dcd5e6166fe",
