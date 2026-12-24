@@ -484,7 +484,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "256",
   "icon": "assets/icons/moonperch.png",
   "shots": [
@@ -494,10 +494,10 @@
    "assets/shots/moonperch-4.jpg",
    "assets/shots/moonperch-5.jpg"
   ],
-  "changed": 1797980566000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
+  "changed": 1798078667000,
+  "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed. On some older watches, dates and times could be wrong in American time zones on the evening of the first day of a month; that is fixed.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "496b7966-fca0-4e32-b0cf-14adc3328d19",
@@ -2886,7 +2886,7 @@
    "assets/shots/reload-3.jpg"
   ],
   "changed": 1797599327000,
-  "whatsnew": "Hold the screen during a session to pause it and open the session menu with skip, finish and discard, so touch watches such as vívoactive and Venu no longer need the BACK button for that.",
+  "whatsnew": "Session reminders now also arrive with the app closed on older watches such as fēnix 5X, D2 Delta and Descent Mk1, and on every watch they keep coming when the app stays closed for longer than a week; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
   "updates": 3
  },
