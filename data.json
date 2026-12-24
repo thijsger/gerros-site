@@ -3001,7 +3001,7 @@
    "assets/shots/treadset-3.jpg"
   ],
   "changed": 1797220756000,
-  "whatsnew": "Treadset can now connect to treadmills with Bluetooth FTMS (Settings, Treadmill): speed, incline and distance then come from the treadmill itself. Without a treadmill connection, manual mode works as before.",
+  "whatsnew": "Opening the settings could stop the app if you had never changed \"Touch while running\"; the settings now open normally.",
   "devices": 164,
   "updates": 3
  },
@@ -5681,7 +5681,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "category": "213",
   "icon": "assets/icons/meridia.png",
   "shots": [
@@ -5689,10 +5689,10 @@
    "assets/shots/meridia-2.jpg",
    "assets/shots/meridia-3.jpg"
   ],
-  "changed": 1797987566000,
+  "changed": 1798115502000,
   "whatsnew": "Setting an eighth call reminder no longer removes the earliest one without telling you: there is now room for 30, and the app says so when they are all in use.",
   "devices": 161,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "f4c1c1f5-dc19-4546-9b17-726765b5367f",
