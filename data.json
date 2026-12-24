@@ -2831,7 +2831,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/afterglow.png",
   "shots": [
@@ -2839,10 +2839,10 @@
    "assets/shots/afterglow-2.jpg",
    "assets/shots/afterglow-3.jpg"
   ],
-  "changed": 1795640315000,
-  "whatsnew": "",
+  "changed": 1798094096000,
+  "whatsnew": "On older watches such as fēnix 5X, Descent Mk1 and D2 Delta, sunrise and sunset alerts now also arrive while the app is closed, and the latest score is there when you open it; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e531ca30-f1af-43dd-af1a-96e22b92bd6c",
@@ -2923,7 +2923,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/stepcrop.png",
   "shots": [
@@ -2931,10 +2931,10 @@
    "assets/shots/stepcrop-2.jpg",
    "assets/shots/stepcrop-3.jpg"
   ],
-  "changed": 1798007203000,
-  "whatsnew": "The app could stop when you followed all advice at once; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "changed": 1798094273000,
+  "whatsnew": "If you had not opened the app for about ten days, it could stop at every start on some watches; that is fixed and your farm is still there.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "2d849dac-5ab4-44e9-a4ab-8ce0ae4ec98b",
