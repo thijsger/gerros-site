@@ -3239,7 +3239,7 @@
    "assets/shots/pupcast-3.jpg"
   ],
   "changed": 1796726533000,
-  "whatsnew": "Pee break and night break reminders now show the break with the time of the last pee on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3; a quick double press no longer deletes your data by accident.",
   "devices": 185,
   "updates": 3
  },
@@ -3262,7 +3262,7 @@
    "assets/shots/umbra-3.jpg"
   ],
   "changed": 1796725564000,
-  "whatsnew": "Eclipse reminders now show what is coming and how much of the Sun is covered where you are on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. New app icon that is easier to recognise in the glance list and the app list.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3.",
   "devices": 186,
   "updates": 3
  },
@@ -4991,7 +4991,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "219",
   "icon": "assets/icons/agewise.png",
   "shots": [
@@ -4999,10 +4999,10 @@
    "assets/shots/agewise-2.jpg",
    "assets/shots/agewise-3.jpg"
   ],
-  "changed": 1796604952000,
+  "changed": 1798099113000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 189,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "1362d0ac-78fb-4192-a1d4-e6f48a85b4cf",
@@ -5138,7 +5138,7 @@
    "assets/shots/axle-3.jpg"
   ],
   "changed": 1796731396000,
-  "whatsnew": "Drive limit alerts now show the alert with your driven time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3.",
   "devices": 189,
   "updates": 6
  },
@@ -5244,7 +5244,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "222",
   "icon": "assets/icons/pilgrim.png",
   "shots": [
@@ -5252,10 +5252,10 @@
    "assets/shots/pilgrim-2.jpg",
    "assets/shots/pilgrim-3.jpg"
   ],
-  "changed": 1793963474000,
+  "changed": 1798098770000,
   "whatsnew": "With a long history of activities and steps, choosing a journey could stop the app on some watches; that is fixed and all your distance is still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "ea4f394d-a16c-4eb5-89b8-22e459fffc02",
@@ -5828,7 +5828,7 @@
    "assets/shots/driftline-3.jpg"
   ],
   "changed": 1796621726000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 9
  },
@@ -6173,7 +6173,7 @@
    "assets/shots/coil-3.jpg"
   ],
   "changed": 1796586514000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 9
  },
@@ -7225,7 +7225,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.9",
+  "version": "1.0.10",
   "category": "200",
   "icon": "assets/icons/podium.png",
   "shots": [
@@ -7235,10 +7235,10 @@
    "assets/shots/podium-4.jpg",
    "assets/shots/podium-5.jpg"
   ],
-  "changed": 1794171820000,
+  "changed": 1798098944000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "8a3e833b-11ae-42de-9221-f397907e33a6",
