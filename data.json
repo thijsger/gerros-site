@@ -4793,7 +4793,7 @@
    "assets/shots/nappr-3.jpg"
   ],
   "changed": 1797245120000,
-  "whatsnew": "Smarter sleep detection: Nappr now uses the resting heart rate your watch measures, so lying still and relaxed no longer counts as sleep too early; the nap screen shows it next to your current one, and settings are one swipe down or UP press from the start screen.",
+  "whatsnew": "The daily nap window message now keeps coming when you leave the app closed for more than a week; before, it stopped after about seven days. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 189,
   "updates": 15
  },
@@ -4807,7 +4807,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "219",
   "icon": "assets/icons/vilpa.png",
   "shots": [
@@ -4815,10 +4815,10 @@
    "assets/shots/vilpa-2.jpg",
    "assets/shots/vilpa-3.jpg"
   ],
-  "changed": 1796725367000,
+  "changed": 1798087081000,
   "whatsnew": "Reminders now keep coming when the app stays closed for longer than a week, and they now also arrive on older watches such as fēnix 5, Forerunner 935 and vívoactive 3; a quick double press no longer deletes your data by accident.",
   "devices": 189,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "f16961e7-1c1b-46ff-be0c-c8d9bfc0c9ec",
