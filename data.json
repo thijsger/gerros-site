@@ -5865,7 +5865,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "category": "208",
   "icon": "assets/icons/purlwise.png",
   "shots": [
@@ -5873,10 +5873,10 @@
    "assets/shots/purlwise-2.jpg",
    "assets/shots/purlwise-3.jpg"
   ],
-  "changed": 1794172447000,
+  "changed": 1798096829000,
   "whatsnew": "The app opens again when a project is very full, and a quick double press no longer answers yes to the delete question.",
   "devices": 178,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "22bbc797-23db-483e-86f7-696f58a25839",
@@ -6750,7 +6750,7 @@
    "assets/shots/cyra-5.jpg"
   ],
   "changed": 1798057545000,
-  "whatsnew": "With a lot of saved data, the app could no longer start on some older watches; that is fixed, also in the simpler version for fenix 6. In the full version, text on the product pages no longer runs off the screen, and pressing a button twice in quick succession no longer carries out an action twice.",
+  "whatsnew": "Your daily messages now keep coming when you leave the app closed for more than a week; before, they stopped after about seven days. If Cyra needs new dates from you, one last message asks you to open the app; on the fenix 6 that message comes after seven days.",
   "devices": 174,
   "updates": 17
  },
