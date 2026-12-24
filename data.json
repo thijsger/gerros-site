@@ -4413,7 +4413,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "category": "257",
   "icon": "assets/icons/recite.png",
   "shots": [
@@ -4423,10 +4423,10 @@
    "assets/shots/recite-4.jpg",
    "assets/shots/recite-5.jpg"
   ],
-  "changed": 1796726373000,
+  "changed": 1798086479000,
   "whatsnew": "The daily review reminder now keeps coming when you leave the app closed; open the app once after this update. A quick double press no longer rates a verse, and changing the reminder no longer closes the app when you have learned many verses.",
   "devices": 185,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "5130c288-b013-451b-bc83-dd37f1641ae2",
