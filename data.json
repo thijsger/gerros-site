@@ -3754,7 +3754,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "222",
   "icon": "assets/icons/stepwise.png",
   "shots": [
@@ -3763,10 +3763,10 @@
    "assets/shots/stepwise-3.jpg",
    "assets/shots/stepwise-4.jpg"
   ],
-  "changed": 1795241046000,
+  "changed": 1798110002000,
   "whatsnew": "If your watch had not counted for about three months, the app could stop at every start on some watches, such as the Forerunner 255; that is fixed, and the app opens and counts again.",
   "devices": 185,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "229de2c4-c1d4-406d-8689-3e605a9e298c",
@@ -5529,7 +5529,7 @@
    "assets/shots/muhurta-3.jpg"
   ],
   "changed": 1796729511000,
-  "whatsnew": "Ekadashi and parana alerts now show the message with the Ekadashi name or the sunrise time on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches.",
+  "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5X.",
   "devices": 186,
   "updates": 8
  },
@@ -5598,7 +5598,7 @@
    "assets/shots/leapload-3.jpg"
   ],
   "changed": 1793957853000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 8
  },
@@ -7036,7 +7036,7 @@
    "assets/shots/hounded-5.jpg"
   ],
   "changed": 1793956599000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "New app icon, the glance title is no longer cut off on round watches, and a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
   "updates": 10
  },
