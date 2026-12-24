@@ -7547,7 +7547,7 @@
   "rating": 5.0,
   "reviews": 4,
   "downloads": 100,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "category": "214",
   "icon": "assets/icons/jetshift.png",
   "shots": [
@@ -7556,10 +7556,10 @@
    "assets/shots/jetshift-3.jpg",
    "assets/shots/jetshift-4.jpg"
   ],
-  "changed": 1798021323000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
+  "changed": 1798066253000,
+  "whatsnew": "You now get one reminder for each moment in your travel plan. The Sleep reminder no longer repeats during the night. On fenix 6, Venu 2 and Venu Sq 2 the watch may now ask to open JetShift at these moments; you can turn this off with Reminders in the JetShift menu.",
   "devices": 64,
-  "updates": 14
+  "updates": 15
  },
  {
   "id": "ea0410c6-e80e-49a2-b567-7da49fde3814",
