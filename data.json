@@ -3230,7 +3230,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "208",
   "icon": "assets/icons/pupcast.png",
   "shots": [
@@ -3238,10 +3238,10 @@
    "assets/shots/pupcast-2.jpg",
    "assets/shots/pupcast-3.jpg"
   ],
-  "changed": 1796726533000,
+  "changed": 1798099917000,
   "whatsnew": "Reminders now also arrive with the app closed on older watches such as fēnix 5, Forerunner 935 and vívoactive 3; a quick double press no longer deletes your data by accident.",
   "devices": 185,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "aa5929dd-d869-4262-ad94-b5b9526ffa77",
@@ -5819,7 +5819,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "220",
   "icon": "assets/icons/driftline.png",
   "shots": [
@@ -5827,10 +5827,10 @@
    "assets/shots/driftline-2.jpg",
    "assets/shots/driftline-3.jpg"
   ],
-  "changed": 1796621726000,
+  "changed": 1798099438000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "46983d57-7a1d-4fdc-8d63-4252165b3769",
