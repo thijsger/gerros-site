@@ -4438,7 +4438,7 @@
   "rating": 5.0,
   "reviews": 3,
   "downloads": 10,
-  "version": "2.2.2",
+  "version": "2.2.3",
   "category": "202",
   "icon": "assets/icons/lastpage.png",
   "shots": [
@@ -4448,10 +4448,10 @@
    "assets/shots/lastpage-4.jpg",
    "assets/shots/lastpage-5.jpg"
   ],
-  "changed": 1797881693000,
+  "changed": 1798114467000,
   "whatsnew": "Reminders now keep coming when the app stays closed for longer than a week, and they now also arrive on older watches such as fēnix 5X.",
   "devices": 185,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "5ae53323-9c5b-48d6-8474-c04dc1492845",
