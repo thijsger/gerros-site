@@ -3095,7 +3095,7 @@
    "assets/shots/habitless-5.jpg"
   ],
   "changed": 1797957970000,
-  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "whatsnew": "The daily check-in now also comes when you set it to a time after 11:30 pm; before, it could be skipped.",
   "devices": 164,
   "updates": 4
  },
@@ -5267,7 +5267,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "213",
   "icon": "assets/icons/gunter.png",
   "shots": [
@@ -5275,10 +5275,10 @@
    "assets/shots/gunter-2.jpg",
    "assets/shots/gunter-3.jpg"
   ],
-  "changed": 1793953310000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1798113481000,
+  "whatsnew": "New app icon, the glance title is no longer cut off on round watches, a field with very many corners no longer stops the app, and a quick double press no longer answers yes to the delete question.",
   "devices": 189,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "e9c55f30-2b87-4b36-91c9-683436315e43",
@@ -5796,7 +5796,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "206",
   "icon": "assets/icons/labyrinx.png",
   "shots": [
@@ -5804,10 +5804,10 @@
    "assets/shots/labyrinx-2.jpg",
    "assets/shots/labyrinx-3.jpg"
   ],
-  "changed": 1793959290000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1798113635000,
+  "whatsnew": "New app icon, the glance title is no longer cut off on round watches, and a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "e7a08ac1-e5e5-4cdd-a0fa-f0bf526321bc",
@@ -7311,7 +7311,7 @@
    "assets/shots/listo-5.jpg"
   ],
   "changed": 1797973545000,
-  "whatsnew": "With a long list (about 50 products or more) the app could stop when you added another product or brought in products from your phone; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "whatsnew": "The reminder on the evening before your shopping day now keeps coming every week, even when you do not open the app; before, it stopped after a few weeks.",
   "devices": 54,
   "updates": 21
  },
