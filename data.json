@@ -1857,7 +1857,7 @@
   "rating": 5.0,
   "reviews": 2,
   "downloads": 10,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "212",
   "icon": "assets/icons/refhockey.png",
   "shots": [
@@ -1867,10 +1867,10 @@
    "assets/shots/refhockey-4.jpg",
    "assets/shots/refhockey-5.jpg"
   ],
-  "changed": 1797589608000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "changed": 1798059222000,
+  "whatsnew": "Larger letters: the clock, score, cards and penalty corner countdown are easier to read at a glance, and so are the menus and reports. Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident.",
   "devices": 160,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "29ad69a9-ad7e-4401-8e1d-15e5f8087e51",
