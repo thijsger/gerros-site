@@ -2114,7 +2114,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "202",
   "icon": "assets/icons/elmer.png",
   "shots": [
@@ -2122,10 +2122,10 @@
    "assets/shots/elmer-2.jpg",
    "assets/shots/elmer-3.jpg"
   ],
-  "changed": 1796735907000,
-  "whatsnew": "Practice reminders now show exam practice with your streak or pass chance on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. New app icon that is easier to recognise in the glance list and the app list. The glance title is no longer cut off on round watches.",
+  "changed": 1798081613000,
+  "whatsnew": "The daily reminder now also arrives with the app closed on older watches such as fēnix 5X, D2 Delta and Descent Mk1, which no longer wake up every hour for nothing; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "e4d23157-aad0-4457-a24c-a9938584a1a4",
