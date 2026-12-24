@@ -6233,7 +6233,7 @@
   "rating": 3.5,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "category": "219",
   "icon": "assets/icons/baseline.png",
   "shots": [
@@ -6241,10 +6241,10 @@
    "assets/shots/baseline-2.jpg",
    "assets/shots/baseline-3.jpg"
   ],
-  "changed": 1796676795000,
+  "changed": 1798111484000,
   "whatsnew": "On the Forerunner 255 the app could stop when you opened the history while it was still reading your nights; that is fixed. On the fenix 6 it could stop at the first start, after some days without opening it or after changing your bedtime; it now reads back as many days of stress and Body Battery as fit in memory.",
   "devices": 185,
-  "updates": 11
+  "updates": 12
  },
  {
   "id": "0c2e5921-af6d-47e7-bf91-3a4899a2a752",
