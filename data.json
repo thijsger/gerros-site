@@ -6003,7 +6003,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "219",
   "icon": "assets/icons/swelt.png",
   "shots": [
@@ -6011,10 +6011,10 @@
    "assets/shots/swelt-2.jpg",
    "assets/shots/swelt-3.jpg"
   ],
-  "changed": 1794175065000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1798090115000,
+  "whatsnew": "If you had not opened the app for about a month, it could stop at every start on some watches; that is fixed and your sessions are still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
-  "updates": 8
+  "updates": 9
  },
  {
   "id": "542eec60-a9f7-47d8-9037-49a0c1221959",
@@ -6219,7 +6219,7 @@
    "assets/shots/gravid-3.jpg"
   ],
   "changed": 1796676307000,
-  "whatsnew": "Kick count reminders now show the reminder with your usual counting time or pregnancy week on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name. The glance title is no longer cut off on round watches. New app icon that is easier to recognise in the glance list and the app list.",
+  "whatsnew": "Kick count reminders now keep coming until week 42 and pause if you don't open the app for two weeks; open the app once after this update. A quick double press no longer erases or changes anything by accident.",
   "devices": 185,
   "updates": 10
  },
