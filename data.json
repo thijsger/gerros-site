@@ -2877,7 +2877,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "219",
   "icon": "assets/icons/reload.png",
   "shots": [
@@ -2885,10 +2885,10 @@
    "assets/shots/reload-2.jpg",
    "assets/shots/reload-3.jpg"
   ],
-  "changed": 1797599327000,
+  "changed": 1798078854000,
   "whatsnew": "Session reminders now also arrive with the app closed on older watches such as fēnix 5X, D2 Delta and Descent Mk1, and on every watch they keep coming when the app stays closed for longer than a week; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "235ff735-ad5e-44df-ad52-86f01afbd7fe",
