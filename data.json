@@ -1999,7 +1999,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "278",
   "icon": "assets/icons/windage.png",
   "shots": [
@@ -2007,10 +2007,10 @@
    "assets/shots/windage-2.jpg",
    "assets/shots/windage-3.jpg"
   ],
-  "changed": 1796584403000,
-  "whatsnew": "",
+  "changed": 1798085394000,
+  "whatsnew": "With more than about 85 saved shots the app could stop as soon as you opened it on some watches; that is fixed and all your shots are still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 153,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "3c9502bb-ff31-417c-ab0b-08b157d34ca7",
