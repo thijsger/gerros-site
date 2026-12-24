@@ -2091,7 +2091,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/kroonveld.png",
   "shots": [
@@ -2099,10 +2099,10 @@
    "assets/shots/kroonveld-2.jpg",
    "assets/shots/kroonveld-3.jpg"
   ],
-  "changed": 1796736031000,
+  "changed": 1798086672000,
   "whatsnew": "The daily reminder now also arrives with the app closed on older watches such as fēnix 5X, D2 Delta and Descent Mk1, which no longer wake up every hour for nothing; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "ac1def9e-4aa2-4b4d-aa3e-0342b7afb55d",
@@ -6380,7 +6380,7 @@
    "assets/shots/strain-3.jpg"
   ],
   "changed": 1798075833000,
-  "whatsnew": "Haven't opened Strain for more than a day? The morning reminder now asks you to open the app, because it only sees new training after that. After a week it asks once a week instead of going silent.",
+  "whatsnew": "Fixed on fenix 6: with close to 300 saved sessions, deleting one could close the app. No sessions were lost.",
   "devices": 178,
   "updates": 11
  },
