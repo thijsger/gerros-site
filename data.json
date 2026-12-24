@@ -5175,7 +5175,7 @@
   "rating": 3.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "category": "219",
   "icon": "assets/icons/vagal.png",
   "shots": [
@@ -5183,10 +5183,10 @@
    "assets/shots/vagal-2.jpg",
    "assets/shots/vagal-3.jpg"
   ],
-  "changed": 1797995781000,
-  "whatsnew": "Fixes the “No heart rate” message on Venu 4 and other watches that pass on beat-to-beat data only briefly: Vagal now switches to your wrist heart rate (pulse mode) and only warns when no heart rate comes in at all, while RMSSD is still measured from real beat-to-beat data only. On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off; this button fix is not in the simpler version for some older watches (fenix 5, fenix 6, Forerunner 245, Venu Sq, vívoactive 3…).",
+  "changed": 1798131673000,
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 186,
-  "updates": 13
+  "updates": 14
  },
  {
   "id": "703a9bcc-7034-4447-9105-8ed408166a64",
