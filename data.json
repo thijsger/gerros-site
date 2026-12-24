@@ -6210,7 +6210,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.6",
+  "version": "1.1.7",
   "category": "219",
   "icon": "assets/icons/gravid.png",
   "shots": [
@@ -6218,10 +6218,10 @@
    "assets/shots/gravid-2.jpg",
    "assets/shots/gravid-3.jpg"
   ],
-  "changed": 1796676307000,
+  "changed": 1798089375000,
   "whatsnew": "Kick count reminders now keep coming until week 42 and pause if you don't open the app for two weeks; open the app once after this update. A quick double press no longer erases or changes anything by accident.",
   "devices": 185,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "0e80d313-7f2b-4c2b-ad2b-c4fee937fc40",
@@ -6633,7 +6633,7 @@
    "assets/shots/studo-3.jpg"
   ],
   "changed": 1797882945000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "whatsnew": "The study reminder no longer stops for good when you leave the app closed: it comes on your study days for a week, then once a week. A quick double press no longer opens the next screen by accident.",
   "devices": 178,
   "updates": 12
  },
