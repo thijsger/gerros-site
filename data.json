@@ -3492,7 +3492,7 @@
    "assets/shots/thresh-3.jpg"
   ],
   "changed": 1794177754000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
   "updates": 3
  },
@@ -3764,7 +3764,7 @@
    "assets/shots/stepwise-4.jpg"
   ],
   "changed": 1795241046000,
-  "whatsnew": "Page dots now follow the screen edge and no longer overlap the ring or other content.",
+  "whatsnew": "If your watch had not counted for about three months, the app could stop at every start on some watches, such as the Forerunner 255; that is fixed, and the app opens and counts again.",
   "devices": 185,
   "updates": 5
  },
@@ -4488,7 +4488,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 100,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "216",
   "icon": "assets/icons/spinroom.png",
   "shots": [
@@ -4498,10 +4498,10 @@
    "assets/shots/spinroom-4.jpg",
    "assets/shots/spinroom-5.jpg"
   ],
-  "changed": 1794177656000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "changed": 1798109819000,
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 185,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "907a1718-bebc-42f4-abbc-5312c6c7a0b5",
