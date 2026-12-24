@@ -3994,7 +3994,7 @@
    "assets/shots/reelix-3.jpg"
   ],
   "changed": 1794918860000,
-  "whatsnew": "Fixes a crash on start when the watch language is Japanese, Korean, Chinese, Polish, Italian, Portuguese, Czech, Swedish, Danish, Norwegian or Finnish.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 153,
   "updates": 8
  },
@@ -6564,7 +6564,7 @@
    "assets/shots/toca-3.jpg"
   ],
   "changed": 1796679345000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, notifications now show their message on every watch instead of only the app name, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 175,
   "updates": 8
  },
@@ -6901,7 +6901,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "206",
   "icon": "assets/icons/lexil.png",
   "shots": [
@@ -6911,10 +6911,10 @@
    "assets/shots/lexil-4.jpg",
    "assets/shots/lexil-5.jpg"
   ],
-  "changed": 1793957172000,
+  "changed": 1798091114000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "98727840-961a-4649-83ed-7b31520f9525",
@@ -7075,7 +7075,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.7",
+  "version": "1.0.8",
   "category": "217",
   "icon": "assets/icons/radar.png",
   "shots": [
@@ -7085,10 +7085,10 @@
    "assets/shots/radar-4.jpg",
    "assets/shots/radar-5.jpg"
   ],
-  "changed": 1794177124000,
+  "changed": 1798091323000,
   "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "8576f079-6cbc-4fe3-9351-63fcd34f22f8",
