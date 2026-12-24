@@ -5000,7 +5000,7 @@
    "assets/shots/agewise-3.jpg"
   ],
   "changed": 1796604952000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 189,
   "updates": 6
  },
@@ -5253,7 +5253,7 @@
    "assets/shots/pilgrim-3.jpg"
   ],
   "changed": 1793963474000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "With a long history of activities and steps, choosing a journey could stop the app on some watches; that is fixed and all your distance is still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 189,
   "updates": 5
  },
@@ -5888,7 +5888,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "category": "219",
   "icon": "assets/icons/stillpoint.png",
   "shots": [
@@ -5896,10 +5896,10 @@
    "assets/shots/stillpoint-2.jpg",
    "assets/shots/stillpoint-3.jpg"
   ],
-  "changed": 1798055592000,
+  "changed": 1798097744000,
   "whatsnew": "The weekly reminder now comes every week, also when you leave the app closed after the 7-day protocol. A quick double press no longer opens the next screen by accident.",
   "devices": 178,
-  "updates": 9
+  "updates": 10
  },
  {
   "id": "c2e849fc-b763-4f82-a5f6-6d4b47e204bf",
@@ -7236,7 +7236,7 @@
    "assets/shots/podium-5.jpg"
   ],
   "changed": 1794171820000,
-  "whatsnew": "Now available in 16 languages, including Italian, Polish, Portuguese, Czech, Swedish, Danish, Norwegian, Finnish, Japanese, Korean and Chinese.",
+  "whatsnew": "A quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
   "updates": 11
  },
