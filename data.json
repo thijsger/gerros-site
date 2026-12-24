@@ -957,7 +957,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/agepace.png",
   "shots": [
@@ -967,10 +967,10 @@
    "assets/shots/agepace-4.jpg",
    "assets/shots/agepace-5.jpg"
   ],
-  "changed": 1797881326000,
+  "changed": 1798130428000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "592fda36-d8e8-45a8-b48a-88c625fdc8af",
