@@ -759,7 +759,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "218",
   "icon": "assets/icons/canteen.png",
   "shots": [
@@ -769,10 +769,10 @@
    "assets/shots/canteen-4.jpg",
    "assets/shots/canteen-5.jpg"
   ],
-  "changed": 1797565256000,
-  "whatsnew": "First version.",
+  "changed": 1798153079000,
+  "whatsnew": "When you set a number, such as the distance to the next water or the water you carry, the OK button can now always be reached, so your change is saved. Long texts no longer go missing on small screens: they scroll. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ebbc1c38-47c6-452b-8a83-eefa9ca87fa2",
@@ -2254,7 +2254,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "219",
   "icon": "assets/icons/cragday.png",
   "shots": [
@@ -2262,10 +2262,10 @@
    "assets/shots/cragday-2.jpg",
    "assets/shots/cragday-3.jpg"
   ],
-  "changed": 1797597598000,
-  "whatsnew": "Hold the screen during a session to pause it, mark a route, finish and save, even with taps switched off, so touch watches such as vívoactive and Venu no longer need a button for that.",
+  "changed": 1798152792000,
+  "whatsnew": "The grade pyramid no longer makes the app stop after a busy month with hundreds of routes. A quick double press of a button no longer carries over to the next screen. When the storage of the watch is full, the oldest days make room for the new one and the app keeps running. The explanation under Grade system and Route start can now be read.",
   "devices": 152,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "8e49255e-ec7e-444b-a23f-3d6a3f58aa6f",
