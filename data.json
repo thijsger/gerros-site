@@ -820,7 +820,7 @@
    "assets/shots/fairday-5.jpg"
   ],
   "changed": 1798105647000,
-  "whatsnew": "On fēnix 5X, Descent Mk1 and Forerunner 255 the app could close by itself with a seven-day forecast and several favourites, and that is fixed; a quick double press no longer opens the next screen by accident, and older watches such as fēnix 5X no longer fetch weather in the background that they could not keep, which saves battery.",
+  "whatsnew": "On watches with less memory such as fēnix 6 Pro, the glance now also refreshes in the background, for the area around your last known place or home; favourites count again once you open the app.",
   "devices": 164,
   "updates": 2
  },
@@ -7269,13 +7269,13 @@
   "id": "7b530ce0-2510-4669-b06e-abc0b2448567",
   "slug": "spent",
   "name": "Spent - Budget Tracker",
-  "desc": "Spent puts your daily budget on your watch. Log an expense in three taps, right at the checkout, and see at a glance what you can still spend today. No phone, no bank login, nothing leaves your watch.\n\nSet a monthly or weekly budget and Spent divides what is left over the days that remain, every single day. Spend less today and tomorrow gets a bit more; overshoot and the number turns red. A thin ring shows how much of today you have used.\n\nWHAT IT DOES\n- Cash-register keypad: type 350 and get 3.50, no decimal key needed\n- 12 categories, sorted by how often you use them, plus your own categories\n- Repeat a recent expense with one tap\n- Monthly budget with your own start day (for example payday) or a weekly budget\n- Safe-to-spend today, recalculated daily from what is left in the period\n- Last 14 days as a bar chart with your daily average line\n- Categories page with the biggest spenders this period\n- Period page: spent, budget, forecast for the end of the period, days under budget\n- Edit or delete any expense, history of closed periods\n- 21 currencies, correct decimals, glance with today's number\n- English, Dutch, German, Spanish and French\n\nWHAT IT NEEDS\nA touchscreen watch. Everything is stored on the watch itself.",
-  "nl": "Spent zet je dagbudget op je horloge. Log een uitgave in drie tikken, gewoon bij de kassa, en zie in één oogopslag wat je vandaag nog kunt uitgeven. Geen telefoon, geen bankkoppeling, niets verlaat je horloge.\n\nStel een maand- of weekbudget in en Spent verdeelt wat er over is elke dag opnieuw over de resterende dagen. Geef je vandaag minder uit, dan krijgt morgen wat meer; ga je eroverheen, dan wordt het getal rood. Een dunne ring laat zien hoeveel van vandaag je al gebruikt hebt.\n\nWAT HET DOET\n- Kassa-toetsenbord: typ 350 en je krijgt 3,50, geen komma-toets nodig\n- 12 categorieën, gesorteerd op hoe vaak je ze gebruikt, plus eigen categorieën\n- Een recente uitgave herhalen met één tik\n- Maandbudget met je eigen startdag (bijvoorbeeld salarisdag) of een weekbudget\n- Wat je vandaag mag uitgeven, elke dag opnieuw berekend uit wat er in de periode over is\n- Laatste 14 dagen als staafgrafiek met je daggemiddelde als lijn\n- Categorieën-pagina met de grootste posten van deze periode\n- Periode-pagina: besteed, budget, prognose voor het einde, dagen onder budget\n- Elke uitgave wijzigen of verwijderen, historie van afgesloten periodes\n- 21 valuta's, juiste decimalen, glance met het getal van vandaag\n- Nederlands, Engels, Duits, Spaans en Frans\n\nWAT HET NODIG HEEFT\nEen horloge met touchscreen. Alles staat op het horloge zelf.",
+  "desc": "Spent puts your daily budget on your watch. Log an expense in three taps, right at the checkout, and see at a glance what you can still spend today. No phone, no bank login, nothing leaves your watch.\n\nSet a monthly or weekly budget and Spent divides what is left over the days that remain, every single day. Spend less today and tomorrow gets a bit more; overshoot and the number turns red. A thin ring shows how much of today you have used.\n\nWHAT IT DOES\n- Cash-register keypad: type 350 and get 3.50, no decimal key needed\n- 12 categories, sorted by how often you use them, plus your own categories\n- Repeat a recent expense with one tap\n- Monthly budget with your own start day (for example payday) or a weekly budget\n- Safe-to-spend today, recalculated daily from what is left in the period\n- Last 14 days as a bar chart with your daily average line\n- Categories page with the biggest spenders this period\n- Period page: spent, budget, forecast for the end of the period, days under budget\n- Edit or delete any expense, history of closed periods\n- 21 currencies, correct decimals, glance with today's number\n- 16 languages\n\nWHAT IT NEEDS\nA touchscreen watch. Everything is stored on the watch itself.",
+  "nl": "Spent zet je dagbudget op je horloge. Log een uitgave in drie tikken, gewoon bij de kassa, en zie in één oogopslag wat je vandaag nog kunt uitgeven. Geen telefoon, geen bankkoppeling, niets verlaat je horloge.\n\nStel een maand- of weekbudget in en Spent verdeelt wat er over is elke dag opnieuw over de resterende dagen. Geef je vandaag minder uit, dan krijgt morgen wat meer; ga je eroverheen, dan wordt het getal rood. Een dunne ring laat zien hoeveel van vandaag je al gebruikt hebt.\n\nWAT HET DOET\n- Kassa-toetsenbord: typ 350 en je krijgt 3,50, geen komma-toets nodig\n- 12 categorieën, gesorteerd op hoe vaak je ze gebruikt, plus eigen categorieën\n- Een recente uitgave herhalen met één tik\n- Maandbudget met je eigen startdag (bijvoorbeeld salarisdag) of een weekbudget\n- Wat je vandaag mag uitgeven, elke dag opnieuw berekend uit wat er in de periode over is\n- Laatste 14 dagen als staafgrafiek met je daggemiddelde als lijn\n- Categorieën-pagina met de grootste posten van deze periode\n- Periode-pagina: besteed, budget, prognose voor het einde, dagen onder budget\n- Elke uitgave wijzigen of verwijderen, historie van afgesloten periodes\n- 21 valuta's, juiste decimalen, glance met het getal van vandaag\n- 16 talen\n\nWAT HET NODIG HEEFT\nEen horloge met touchscreen. Alles staat op het horloge zelf.",
   "type": "2",
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "2.1.0",
+  "version": "2.1.1",
   "category": "204",
   "icon": "assets/icons/spent.png",
   "shots": [
@@ -7285,10 +7285,10 @@
    "assets/shots/spent-4.jpg",
    "assets/shots/spent-5.jpg"
   ],
-  "changed": 1796171314000,
-  "whatsnew": "You can now enter the budget with cents, the same way as an expense: digits fill in from the right, so typing 125075 gives 1,250.75. Existing budgets stay as they are.",
+  "changed": 1798149593000,
+  "whatsnew": "Pressing twice in quick succession on “Repeat” in the menu no longer adds an expense you did not choose: the list now opens and waits for your choice. Pressing once works as before. Also fixed: with a weekly budget and very many saved expenses, the app could close by itself on opening after months without use.",
   "devices": 59,
-  "updates": 15
+  "updates": 16
  },
  {
   "id": "acf0e837-8f06-42c0-a1b7-62275ac792fc",
