@@ -6026,7 +6026,7 @@
   "rating": 3.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "212",
   "icon": "assets/icons/schuss.png",
   "shots": [
@@ -6034,10 +6034,10 @@
    "assets/shots/schuss-2.jpg",
    "assets/shots/schuss-3.jpg"
   ],
-  "changed": 1798067813000,
+  "changed": 1798140797000,
   "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident. On the fenix 6, saving a new run with the list of runs open no longer crashes on a day with 150 runs. The list then shows fewer runs.",
   "devices": 159,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "1bebbca2-3389-4b1f-968d-d24553c1dd96",
