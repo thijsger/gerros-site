@@ -993,7 +993,7 @@
    "assets/shots/gelpoint-5.jpg"
   ],
   "changed": 1797881567000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "whatsnew": "In the language list, Japanese, Korean and Traditional Chinese now have a name instead of an empty button. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
   "updates": 2
  },
@@ -2183,7 +2183,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "213",
   "icon": "assets/icons/takt.png",
   "shots": [
@@ -2192,10 +2192,10 @@
    "assets/shots/takt-3.jpg",
    "assets/shots/takt-4.jpg"
   ],
-  "changed": 1798079883000,
-  "whatsnew": "In a study with several elements and more than about 50 cycles the app could stop after a measurement; that is fixed and all your measurements are still there. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
+  "changed": 1798161203000,
+  "whatsnew": "The demand page now shows the calculated takt time. The pages for elements, allowance and available time now show their explanation: scroll down, below OK. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "187acdcf-1cae-48ac-987a-5c45eb874d68",
