@@ -2160,7 +2160,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "202",
   "icon": "assets/icons/sternlight.png",
   "shots": [
@@ -2168,10 +2168,10 @@
    "assets/shots/sternlight-2.jpg",
    "assets/shots/sternlight-3.jpg"
   ],
-  "changed": 1796635484000,
-  "whatsnew": "Line breaks no longer leave a separator dot at the end of a line, and the stray dashes under the lights are gone.",
+  "changed": 1798166143000,
+  "whatsnew": "The page that decides who gives way now shows its full note: it applies to open water with a risk of collision, and in narrow channels and traffic lanes Rules 9 and 10 also apply. The buttons under the exam result can now always be reached. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "e9d63bcc-db70-4e3e-a532-8ba512594322",
