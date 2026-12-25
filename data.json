@@ -6926,7 +6926,7 @@
   "rating": 4.8,
   "reviews": 4,
   "downloads": 100,
-  "version": "3.0.0",
+  "version": "3.0.1",
   "category": "206",
   "icon": "assets/icons/coglet.png",
   "shots": [
@@ -6935,10 +6935,10 @@
    "assets/shots/coglet-3.jpg",
    "assets/shots/coglet-4.jpg"
   ],
-  "changed": 1798021126000,
+  "changed": 1798135679000,
   "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident.",
   "devices": 178,
-  "updates": 10
+  "updates": 11
  },
  {
   "id": "c867b0b4-932e-427f-9f15-c803d3c61b5e",
