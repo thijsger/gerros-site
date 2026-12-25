@@ -634,7 +634,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/aliquot.png",
   "shots": [
@@ -644,10 +644,10 @@
    "assets/shots/aliquot-4.jpg",
    "assets/shots/aliquot-5.jpg"
   ],
-  "changed": 1797990971000,
-  "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as µ and · no longer show as empty boxes. The Add only button for a new timer is no longer missing. Lines of text in Info no longer overlap.",
+  "changed": 1798163095000,
+  "whatsnew": "The +1 min button is now also there on the alarm page when a protocol has a next step. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "1cb37ed0-f73d-4b8f-8d64-e64c2b8bdc2d",
