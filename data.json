@@ -6035,7 +6035,7 @@
    "assets/shots/schuss-3.jpg"
   ],
   "changed": 1798067813000,
-  "whatsnew": "On most watches, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on models without UP and DOWN buttons the Start button now stays visible when touch is switched off; the simpler version for some older watches (Enduro, fenix 5, fenix 6, fenix 6S, Forerunner 645, Forerunner 935, vívoactive 3) has not changed.",
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident. On the fenix 6, saving a new run with the list of runs open no longer crashes on a day with 150 runs. The list then shows fewer runs.",
   "devices": 159,
   "updates": 7
  },
@@ -7175,7 +7175,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.1.2",
+  "version": "1.1.3",
   "category": "220",
   "icon": "assets/icons/racecast.png",
   "shots": [
@@ -7185,10 +7185,10 @@
    "assets/shots/racecast-4.jpg",
    "assets/shots/racecast-5.jpg"
   ],
-  "changed": 1797882398000,
+  "changed": 1798139900000,
   "whatsnew": "On the fenix 6, pressing twice quickly when clearing could delete all your saved results without a chance to confirm; the second press no longer counts.",
   "devices": 178,
-  "updates": 13
+  "updates": 14
  },
  {
   "id": "6c1b3cc5-4cb8-4a3c-8bfa-ec1e72112d0c",
