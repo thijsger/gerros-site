@@ -1907,7 +1907,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/blokwerk.png",
   "shots": [
@@ -1915,10 +1915,10 @@
    "assets/shots/blokwerk-2.jpg",
    "assets/shots/blokwerk-3.jpg"
   ],
-  "changed": 1796593529000,
-  "whatsnew": "",
+  "changed": 1798142443000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "2c9c5294-7c43-4145-98e3-a6f4741e8d86",
