@@ -1057,7 +1057,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/archipel.png",
   "shots": [
@@ -1067,10 +1067,10 @@
    "assets/shots/archipel-4.jpg",
    "assets/shots/archipel-5.jpg"
   ],
-  "changed": 1797219630000,
+  "changed": 1798135858000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "aba2a185-4c92-48a1-8f38-273fa4b0ce1e",
