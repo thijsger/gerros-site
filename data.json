@@ -709,7 +709,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/dueday.png",
   "shots": [
@@ -719,10 +719,10 @@
    "assets/shots/dueday-4.jpg",
    "assets/shots/dueday-5.jpg"
   ],
-  "changed": 1798007122000,
-  "whatsnew": "On some watches the app could stop when you had about 12 or more subscriptions; that is fixed. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
+  "changed": 1798159995000,
+  "whatsnew": "The next payment date and its amount are now shown on Venu Sq 2 in Japanese, Korean and Chinese too. Two reminders on the same day no longer replace each other, and reminders are planned up to about two years ahead instead of two months. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "0797cc2a-1df5-472d-a513-2fe0425d74ee",
