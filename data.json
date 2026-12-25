@@ -2854,7 +2854,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/rollset.png",
   "shots": [
@@ -2862,10 +2862,10 @@
    "assets/shots/rollset-2.jpg",
    "assets/shots/rollset-3.jpg"
   ],
-  "changed": 1795638789000,
-  "whatsnew": "",
+  "changed": 1798180030000,
+  "whatsnew": "Some pages did not fit on the screen and could not be scrolled, so the buttons at the bottom were out of sight, for example OK on the length and slope pages. These pages now scroll. Pressing a button twice by accident now counts once. In Japanese, the wall thickness, inside diameter and weight in the pipe table are visible again. With a full list of recent jobs, the app could stop on some older watches when you started a new job. That is fixed.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "9c8d2ec3-744a-4134-8d29-55dd09de5ac0",
