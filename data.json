@@ -1232,7 +1232,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/carbload.png",
   "shots": [
@@ -1242,10 +1242,10 @@
    "assets/shots/carbload-4.jpg",
    "assets/shots/carbload-5.jpg"
   ],
-  "changed": 1797203919000,
+  "changed": 1798159098000,
   "whatsnew": "The pages Daily target and Race breakfast now show their guideline values. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d7f25ff6-b1ee-4afd-98e0-3d84547ae627",
