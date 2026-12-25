@@ -1207,7 +1207,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/lyewise.png",
   "shots": [
@@ -1217,10 +1217,10 @@
    "assets/shots/lyewise-4.jpg",
    "assets/shots/lyewise-5.jpg"
   ],
-  "changed": 1797205197000,
+  "changed": 1798158350000,
   "whatsnew": "The page that works out your oils from the size of the mold now shows all measurements, the amount of oils and the Use button. Long texts, such as the safety steps, no longer lose lines on small screens: they scroll. The recipe list no longer closes the app when you have entered several recipes in Garmin Connect. Stopping a batch while you are making it no longer closes the app. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "6e82099e-7b16-40e0-a1f7-7c06733ade2f",
@@ -2969,7 +2969,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "2.0.0",
   "category": "219",
   "icon": "assets/icons/sledline.png",
   "shots": [
@@ -2977,10 +2977,10 @@
    "assets/shots/sledline-2.jpg",
    "assets/shots/sledline-3.jpg"
   ],
-  "changed": 1797598975000,
+  "changed": 1798158071000,
   "whatsnew": "Sledline is new from top to bottom. The race screen shows one huge number with your target and finish time, runs now have pace and distance, and you choose which two numbers stand below. New: a lap counter for 1 to 6 laps per kilometre, free training without a plan, up to ten own workouts (also typed in Garmin Connect), a suggestion for today, a goal from your 5 km time, and a QR code with all your times. The rules and weights are those of season 2026/27. Your history, settings and profile stay.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "e2e72d9c-12a7-4053-bd79-5fa0fa6ea30c",
