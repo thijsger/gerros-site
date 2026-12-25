@@ -6141,7 +6141,7 @@
   "rating": 4.8,
   "reviews": 5,
   "downloads": 100,
-  "version": "2.2.9",
+  "version": "2.2.10",
   "category": "221",
   "icon": "assets/icons/flume.png",
   "shots": [
@@ -6149,10 +6149,10 @@
    "assets/shots/flume-2.jpg",
    "assets/shots/flume-3.jpg"
   ],
-  "changed": 1797969856000,
-  "whatsnew": "The first strokes of a session are now counted correctly: a second, weaker arm movement is no longer added as an extra stroke. With \"Speed from: Stroke length\" your distance can be a little shorter; raise your stroke length if needed.",
+  "changed": 1798176239000,
+  "whatsnew": "Two arm movements right after each other no longer count as two strokes.",
   "devices": 185,
-  "updates": 30
+  "updates": 31
  },
  {
   "id": "7a4a7d3f-f01d-4b6d-b994-abee4b7e47e2",
