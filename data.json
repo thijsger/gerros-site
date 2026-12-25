@@ -932,7 +932,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/underline.png",
   "shots": [
@@ -942,10 +942,10 @@
    "assets/shots/underline-4.jpg",
    "assets/shots/underline-5.jpg"
   ],
-  "changed": 1797882809000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "changed": 1798169460000,
+  "whatsnew": "Pressing a button twice by accident now counts once, so a session is not started, paused or ended by a double press. Some explanations did not fit on the screen and were left out. The text on how your heart rate ceiling is worked out (97 % of LT2) is shown again in German, Japanese and Korean, and the medical note in Japanese. Ending several sessions one after another from the session menu could stop the app. That is fixed. In Japanese, the heart rate range showed a wrong digit on some watches. It now reads correctly.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "2717c4c5-be56-4c90-b439-15262c326205",
