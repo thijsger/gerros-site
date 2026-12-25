@@ -3159,7 +3159,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "category": "220",
   "icon": "assets/icons/coolhour.png",
   "shots": [
@@ -3169,10 +3169,10 @@
    "assets/shots/coolhour-4.jpg",
    "assets/shots/coolhour-5.jpg"
   ],
-  "changed": 1796730914000,
-  "whatsnew": "Evening and morning alerts now show the best start time and how much faster you run then on Venu 4, fenix 8 and other recent watches, instead of an empty screen with only the app name.",
+  "changed": 1798143908000,
+  "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 144,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "d5c08143-9a4f-4f72-a678-0adc2d603ed1",
