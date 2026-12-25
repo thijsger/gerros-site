@@ -809,7 +809,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "218",
   "icon": "assets/icons/fairday.png",
   "shots": [
@@ -819,10 +819,10 @@
    "assets/shots/fairday-4.jpg",
    "assets/shots/fairday-5.jpg"
   ],
-  "changed": 1798105647000,
+  "changed": 1798149818000,
   "whatsnew": "On watches with less memory such as fēnix 6 Pro, the glance now also refreshes in the background, for the area around your last known place or home; favourites count again once you open the app.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "2338af4d-bc48-4e78-94d2-0b1ad9f46cab",
