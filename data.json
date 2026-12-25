@@ -845,7 +845,7 @@
    "assets/shots/marchday-5.jpg"
   ],
   "changed": 1797881954000,
-  "whatsnew": "Red buttons are now much easier to read on watches with a MIP (non-AMOLED) display.",
+  "whatsnew": "After you set up your event, the page with the start time, closing time, distance between checkpoints, rest, lunch and the OK button now opens in full and scrolls. Long texts no longer lose lines on small screens. The app no longer closes when your event is almost two years away, or when you have many checkpoints and the temperature for your event is known. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
   "updates": 2
  },
@@ -1257,7 +1257,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/swishline.png",
   "shots": [
@@ -1267,10 +1267,10 @@
    "assets/shots/swishline-4.jpg",
    "assets/shots/swishline-5.jpg"
   ],
-  "changed": 1797200447000,
-  "whatsnew": "",
+  "changed": 1798163259000,
+  "whatsnew": "Pressing a button twice by accident now counts once, for example when you start or end a session. Every make and miss still counts. A session with around a thousand shots or more could stop the app at the end on some watches, and the session was lost. That is fixed. Japanese, Korean and Traditional Chinese are no longer empty buttons in the language list. A few texts that were missing in Japanese, Chinese and German are back. In Japanese, a range such as 64-71% was shown as 64471% on some watches. It now reads correctly.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "a6073afc-4df5-4d2a-944c-2bcbebd7ee20",
