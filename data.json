@@ -1243,7 +1243,7 @@
    "assets/shots/carbload-5.jpg"
   ],
   "changed": 1797203919000,
-  "whatsnew": "",
+  "whatsnew": "The pages Daily target and Race breakfast now show their guideline values. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
   "updates": 1
  },
