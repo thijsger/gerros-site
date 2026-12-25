@@ -684,7 +684,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/reefwise.png",
   "shots": [
@@ -694,10 +694,10 @@
    "assets/shots/reefwise-4.jpg",
    "assets/shots/reefwise-5.jpg"
   ],
-  "changed": 1797780866000,
-  "whatsnew": "First version.",
+  "changed": 1798159289000,
+  "whatsnew": "The app no longer stops when the logs are full, the dosing reminder keeps coming when you have not opened the app for a week, and reminders at the same time now arrive together in one message. The note to check every dose against the label of your product is now shown in full, and the product list no longer ends in an empty screen. A quick double press no longer carries over to the next page. In Japanese, dose lines that did not fit on a small screen no longer disappear.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "676f83bb-ef37-4465-9f31-7663a3541b14",
