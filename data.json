@@ -834,7 +834,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "222",
   "icon": "assets/icons/marchday.png",
   "shots": [
@@ -844,10 +844,10 @@
    "assets/shots/marchday-4.jpg",
    "assets/shots/marchday-5.jpg"
   ],
-  "changed": 1797881954000,
+  "changed": 1798163543000,
   "whatsnew": "After you set up your event, the page with the start time, closing time, distance between checkpoints, rest, lunch and the OK button now opens in full and scrolls. Long texts no longer lose lines on small screens. The app no longer closes when your event is almost two years away, or when you have many checkpoints and the temperature for your event is known. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
