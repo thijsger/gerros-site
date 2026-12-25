@@ -3708,7 +3708,7 @@
   "rating": 2.0,
   "reviews": 2,
   "downloads": 100,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "category": "219",
   "icon": "assets/icons/ebbcast.png",
   "shots": [
@@ -3716,10 +3716,10 @@
    "assets/shots/ebbcast-2.jpg",
    "assets/shots/ebbcast-3.jpg"
   ],
-  "changed": 1797958039000,
-  "whatsnew": "Fixed: the app could stop when you opened the Info page, and on square watches the last button on a page could be missing.",
+  "changed": 1798146005000,
+  "whatsnew": "On older watches such as the fenix 6, a quick double press no longer answers yes to the delete question, so nothing is erased by accident. On the fenix 6, the app no longer crashes when you open it in the first minutes after the hour. On the Venu 3, the info page no longer goes blank while you scroll.",
   "devices": 156,
-  "updates": 6
+  "updates": 7
  },
  {
   "id": "aa5df0a1-aa50-4117-b810-db6c08670588",

@@ -185,7 +185,7 @@ Contact: thijsjwger@gmail.com · Custom app requests: https://gerros.app/custom.
 - [Nightsplit](https://gerros.app/apps/nightsplit.html): Night shift planner for baby care. Health & habits, version 1.0.1, store: https://apps.garmin.com/apps/3512e253-231f-4069-8f9e-7ecccf1bc6d2. Rating in the Connect IQ Store.
 - [Coopwise](https://gerros.app/apps/coopwise.html): Chicken coop planner. Everyday tools, version 1.0.1, store: https://apps.garmin.com/apps/8595c7c7-6294-493d-9767-2b9c12204eb9. Rating in the Connect IQ Store.
 - [Eyepiece](https://gerros.app/apps/eyepiece.html): Telescope observing planner. Everyday tools, version 1.0.1, store: https://apps.garmin.com/apps/448ecea8-f340-4776-917e-b53b7e1b3859. Rating in the Connect IQ Store.
-- [Ebbcast](https://gerros.app/apps/ebbcast.html): Body Battery forecast and alerts. Health & habits, version 2.0.1, store: https://apps.garmin.com/apps/b3a0b5d5-b0b0-448e-923d-c419a5ca263d. Rating 2.0/5 from 2 reviews.
+- [Ebbcast](https://gerros.app/apps/ebbcast.html): Body Battery forecast and alerts. Health & habits, version 2.0.2, store: https://apps.garmin.com/apps/b3a0b5d5-b0b0-448e-923d-c419a5ca263d. Rating 2.0/5 from 2 reviews.
 - [Recover](https://gerros.app/apps/recover.html): Heart rate rest timer. Health & habits, version 2.0.2, store: https://apps.garmin.com/apps/cbbd7d39-09f9-4172-94c6-a981894fe065. Rating 4.0/5 from 2 reviews.
 
 ## Pages
