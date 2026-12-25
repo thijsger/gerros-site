@@ -982,7 +982,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/gelpoint.png",
   "shots": [
@@ -992,10 +992,10 @@
    "assets/shots/gelpoint-4.jpg",
    "assets/shots/gelpoint-5.jpg"
   ],
-  "changed": 1797881567000,
+  "changed": 1798161336000,
   "whatsnew": "In the language list, Japanese, Korean and Traditional Chinese now have a name instead of an empty button. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "715c7a8d-3467-4c16-a097-b6f94166a559",
