@@ -2509,7 +2509,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "222",
   "icon": "assets/icons/kith.png",
   "shots": [
@@ -2517,10 +2517,10 @@
    "assets/shots/kith-2.jpg",
    "assets/shots/kith-3.jpg"
   ],
-  "changed": 1796123023000,
-  "whatsnew": "",
+  "changed": 1798393852000,
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When you start over, a yes in the first moment after the question appears no longer counts. The explanation under the wake and bed times, and the one on the quest page in some languages, could fall off the screen; you can now scroll to all of it. In Japanese, Korean and Chinese, some signs did not show on some watches, and text could lie over a button; both are fixed.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "a5fb1b4d-9547-487b-8b15-f7aea507e47a",
