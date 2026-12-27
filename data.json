@@ -2346,7 +2346,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "category": "210",
   "icon": "assets/icons/fixpoint-handheld.png",
   "shots": [
@@ -2356,10 +2356,10 @@
    "assets/shots/fixpoint-handheld-4.jpg",
    "assets/shots/fixpoint-handheld-5.jpg"
   ],
-  "changed": 1796643809000,
+  "changed": 1798388683000,
   "whatsnew": "Pressing a button twice quickly, for example with gloves on, could also press something on the next screen. Each screen now waits a moment before it takes a press. When you delete points, a yes in the first moment after the question appears no longer counts.",
   "devices": 18,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "0cd36f02-3f63-4aed-8ed4-aa3dbb5ded38",
