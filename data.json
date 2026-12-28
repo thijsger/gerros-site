@@ -2463,7 +2463,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "206",
   "icon": "assets/icons/delve.png",
   "shots": [
@@ -2471,10 +2471,10 @@
    "assets/shots/delve-2.jpg",
    "assets/shots/delve-3.jpg"
   ],
-  "changed": 1796607952000,
-  "whatsnew": "New app icon that is easier to recognise in the glance list and the app list, and the glance title is no longer cut off on round watches.",
+  "changed": 1798398446000,
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. In a fight, a double press no longer spends a second move. When you start over or go back to the waystone, a yes in the first moment after the question appears no longer counts. In Japanese, Korean and Chinese, some signs did not show on some watches, and text could lie over a button; both are fixed.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "935fb30b-2ef8-4316-92b4-f1d34de58438",
