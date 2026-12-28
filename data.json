@@ -2371,7 +2371,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/loopwise.png",
   "shots": [
@@ -2379,10 +2379,10 @@
    "assets/shots/loopwise-2.jpg",
    "assets/shots/loopwise-3.jpg"
   ],
-  "changed": 1797596172000,
+  "changed": 1798396445000,
   "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When you delete a run or erase everything, a yes in the first moment after the question appears no longer counts. The explanation on the lane width page did not fit on the screen; the page now scrolls. In Japanese, Korean and Chinese, some signs did not show on some watches; they do now.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "843b45e2-9b2a-4ad6-8992-95602c1fb2b4",
