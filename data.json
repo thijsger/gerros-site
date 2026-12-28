@@ -1682,7 +1682,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/refbasket.png",
   "shots": [
@@ -1692,10 +1692,10 @@
    "assets/shots/refbasket-4.jpg",
    "assets/shots/refbasket-5.jpg"
   ],
-  "changed": 1797593833000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "changed": 1798409198000,
+  "whatsnew": "The page with personal fouls could stop the app when many fouls had been noted (seen on fenix 5X and Forerunner 255). It now opens normally. Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
   "devices": 160,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "0ec575b4-f2dc-43de-bb74-509748100daa",
