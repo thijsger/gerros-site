@@ -859,7 +859,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "category": "219",
   "icon": "assets/icons/leeway.png",
   "shots": [
@@ -867,10 +867,10 @@
    "assets/shots/leeway-2.jpg",
    "assets/shots/leeway-3.jpg"
   ],
-  "changed": 1797926055000,
-  "whatsnew": "New: First meal, a sixth sync point that you log with one tap and that learns your usual time. Prefer five? Turn First meal off in the menu. All your check-ins are kept. The rhythm map is also easier to read on rectangular watches.",
+  "changed": 1798403111000,
+  "whatsnew": "In the menu and on the check-in pages, long names now fit on their button. When the app asks whether to delete something, a second press right after it no longer counts as yes. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "f6d7371d-d34c-4b8c-8975-8a9efecf8365",
