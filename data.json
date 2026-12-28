@@ -1882,7 +1882,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "category": "219",
   "icon": "assets/icons/mooring.png",
   "shots": [
@@ -1892,10 +1892,10 @@
    "assets/shots/mooring-4.jpg",
    "assets/shots/mooring-5.jpg"
   ],
-  "changed": 1797523166000,
-  "whatsnew": "With Danielle Campbell again: a recap of today, 7 days and 30 days (most felt feelings, body words, needs, resets and time of day), every entry day by day, your aspiration always on the home screen above the anchor, and a shorter check-in menu with history, vibration, reset tips and About under More (or hold UP); your existing log stays as it is.",
+  "changed": 1798395950000,
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When you delete an entry, a yes in the first moment after the question appears no longer counts. On the fēnix 6, opening some entries in the list of today closed the app; that is fixed. In Japanese, Korean and Chinese, some signs did not show on some watches; they do now.",
   "devices": 115,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "31ad2dc5-83ea-4c32-8310-9c6b30970e7a",
@@ -2380,7 +2380,7 @@
    "assets/shots/loopwise-3.jpg"
   ],
   "changed": 1797596172000,
-  "whatsnew": "Hold the screen during a run to pause it, add a lap, finish and save, so touch watches such as vívoactive and Venu no longer need the START button for that.",
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When you delete a run or erase everything, a yes in the first moment after the question appears no longer counts. The explanation on the lane width page did not fit on the screen; the page now scrolls. In Japanese, Korean and Chinese, some signs did not show on some watches; they do now.",
   "devices": 164,
   "updates": 2
  },
