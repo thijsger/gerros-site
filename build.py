@@ -594,6 +594,7 @@ Allow: /
 Disallow: /thanks.html
 Disallow: /pair.html
 Disallow: /race.html
+Disallow: /adapt.html
 Disallow: /dist/
 
 User-agent: GPTBot
