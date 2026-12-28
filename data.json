@@ -7764,7 +7764,7 @@
   "rating": 5.0,
   "reviews": 11,
   "downloads": 100,
-  "version": "3.8.1",
+  "version": "3.8.2",
   "category": "205",
   "icon": "assets/icons/sobr.png",
   "shots": [
@@ -7774,10 +7774,10 @@
    "assets/shots/sobr-4.jpg",
    "assets/shots/sobr-5.jpg"
   ],
-  "changed": 1797882246000,
+  "changed": 1798406644000,
   "whatsnew": "On the fēnix 6, the list for adding a drink opens again when your log is very full; before, the app closed. Opening Sobr with a very full drink log, and opening one of the previous days, now takes far less work for the watch. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 178,
-  "updates": 37
+  "updates": 38
  },
  {
   "id": "67e8316b-2d74-46fe-abda-86ba4e7a4188",
