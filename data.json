@@ -6101,7 +6101,9 @@
   "shots": [
    "assets/shots/stand-1.jpg",
    "assets/shots/stand-2.jpg",
-   "assets/shots/stand-3.jpg"
+   "assets/shots/stand-3.jpg",
+   "assets/shots/stand-4.jpg",
+   "assets/shots/stand-5.jpg"
   ],
   "changed": 1798436234000,
   "whatsnew": "Fixed: the wind page named the wrong side to walk in from. It now gives the downwind side, so you walk into the wind and your scent blows away from the game. Also new: larger, clearer letters on every page.",
