@@ -1507,7 +1507,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 100,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "category": "219",
   "icon": "assets/icons/plateful.png",
   "shots": [
@@ -1517,10 +1517,10 @@
    "assets/shots/plateful-4.jpg",
    "assets/shots/plateful-5.jpg"
   ],
-  "changed": 1797246613000,
-  "whatsnew": "Tapping Today now gives Quick Add, Recents (your last 10 foods) and Food Library; the macro percentages show how far you are towards each goal; History moved to the trend page (tap it) and any day can be deleted; the trend says what it compares, such as vs yesterday by 14:05; and Active calories can now be set on the watch under Settings and Goals.",
+  "changed": 1798397867000,
+  "whatsnew": "The portion page, and the questions before you delete a day or clear today, now show all of their text. Where it does not fit on one screen, scroll down. When the app asks whether to delete something, a second press right after it no longer counts as yes. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 164,
-  "updates": 5
+  "updates": 6
  },
  {
   "id": "00fc1197-cd2d-4b35-895e-31e72f33c50f",
@@ -2045,7 +2045,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "210",
   "icon": "assets/icons/holdfix.png",
   "shots": [
@@ -2053,10 +2053,10 @@
    "assets/shots/holdfix-2.jpg",
    "assets/shots/holdfix-3.jpg"
   ],
-  "changed": 1796580005000,
-  "whatsnew": "",
+  "changed": 1798397456000,
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. A double START no longer skips a leg. When you stop the hold, delete a lap or leave the app, a yes in the first moment after the question appears no longer counts. In Japanese, Korean and Chinese, some signs did not show on some watches; they do now.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8185f92c-b808-4758-954c-7edb2579df40",
