@@ -2578,7 +2578,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/grazier.png",
   "shots": [
@@ -2586,10 +2586,10 @@
    "assets/shots/grazier-2.jpg",
    "assets/shots/grazier-3.jpg"
   ],
-  "changed": 1796586798000,
-  "whatsnew": "",
+  "changed": 1798519173000,
+  "whatsnew": "Removing the last paddock in the list could stop the app. That is fixed, and your other paddocks, the herd and the history stay as they were. The explanations for grass growth and strip grazing are now shown in full: scroll down to read them and to reach OK. An accidental double press of a button now counts once, for example when you save a walked paddock or measure cover. A question such as erase everything only accepts yes after it has been on screen for about a second. Cancel works at once.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "2ef733f1-39bd-4d85-bcde-9684c1119ee3",
