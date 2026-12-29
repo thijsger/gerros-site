@@ -1284,7 +1284,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/sowday.png",
   "shots": [
@@ -1294,10 +1294,10 @@
    "assets/shots/sowday-4.jpg",
    "assets/shots/sowday-5.jpg"
   ],
-  "changed": 1797782597000,
+  "changed": 1798523972000,
   "whatsnew": "With a full garden, the app could stop on some watches when it opened. It now spreads that work out. Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. Some pages had text that did not fit on the screen in some languages. You can now scroll to all of it. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. A frost warning and a warm-soil message at the same moment now arrive together; before, one replaced the other.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e060da8e-0484-4eb4-b7c5-7838dc880383",
