@@ -2382,7 +2382,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 10,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/reffutsal.png",
   "shots": [
@@ -2392,10 +2392,10 @@
    "assets/shots/reffutsal-4.jpg",
    "assets/shots/reffutsal-5.jpg"
   ],
-  "changed": 1797592609000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "changed": 1798528737000,
+  "whatsnew": "Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Many lines that were too wide for the screen and were left out, mostly in Japanese, now show.",
   "devices": 160,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "c69710e1-6cbf-4a7e-801d-c9024bd8dc9e",
