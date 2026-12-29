@@ -2925,7 +2925,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "220",
   "icon": "assets/icons/pramline.png",
   "shots": [
@@ -2933,10 +2933,10 @@
    "assets/shots/pramline-2.jpg",
    "assets/shots/pramline-3.jpg"
   ],
-  "changed": 1797598865000,
-  "whatsnew": "Hold the screen during a run to pause it, add a lap, finish and save, even with taps switched off, so touch watches such as vívoactive and Venu no longer need the START button for that.",
+  "changed": 1798534277000,
+  "whatsnew": "An accidental double press of a button now counts once. During a run a double press no longer adds a lap of zero seconds, and a double press of back no longer closes the app by accident. A question such as delete this run only accepts yes after it has been on screen for about a second. Cancel works at once. The steps page now needs much less work from the watch when you have many laps in a week. Your runs, laps and calibration stay as they were. In Japanese, Korean and Chinese, the names next to the figures during a run were missing on fenix 5X, and in Chinese the heart rate row fell below the screen on Venu Sq 2. Both now show.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "99243a72-5dbf-45fd-89d3-81a3e809ff22",
