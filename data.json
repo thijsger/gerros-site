@@ -1932,7 +1932,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/paddlecast.png",
   "shots": [
@@ -1942,10 +1942,10 @@
    "assets/shots/paddlecast-4.jpg",
    "assets/shots/paddlecast-5.jpg"
   ],
-  "changed": 1797197542000,
-  "whatsnew": "",
+  "changed": 1798539742000,
+  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. In Dutch, Polish and Japanese, the note that the app gives an estimate and no safety guarantee was cut off on some watches. It now fits.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "5780ae2e-7bbf-4ca2-b9bb-63c6b4126987",
