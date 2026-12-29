@@ -1957,7 +1957,7 @@
   "rating": 5.0,
   "reviews": 1,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/spellwise.png",
   "shots": [
@@ -1967,10 +1967,10 @@
    "assets/shots/spellwise-4.jpg",
    "assets/shots/spellwise-5.jpg"
   ],
-  "changed": 1797196392000,
+  "changed": 1798523506000,
   "whatsnew": "An accidental double press now counts once, so it no longer adds an extra ball to your count or opens a second page. On some watches part of the text was missing on the rules page, the auto-count page and the question before clearing today, mostly in Japanese, Korean and Chinese. That text is now shown in full: scroll down when it is long. Clearing today only accepts yes after the question has been on screen for about a second. The label for the balls you have left now reads Left today. Your balls, spells, players and limits stay as they were.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "a79c32b5-108c-40a8-b24c-c98690b8c672",
