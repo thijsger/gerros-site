@@ -509,7 +509,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "220",
   "icon": "assets/icons/startgun.png",
   "shots": [
@@ -519,10 +519,10 @@
    "assets/shots/startgun-4.jpg",
    "assets/shots/startgun-5.jpg"
   ],
-  "changed": 1798047773000,
+  "changed": 1798516198000,
   "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed. In American time zones, messages on the evening of the first day of a month could stay away; that is fixed. If you travel to another time zone after planning, messages now follow the local time without opening the app, as long as you arrive at least 5 hours before the first one.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "9ce24ba4-7c30-4e98-9cf0-74046318dbf7",
@@ -1818,7 +1818,7 @@
    "assets/shots/threadle-5.jpg"
   ],
   "changed": 1797206990000,
-  "whatsnew": "",
+  "whatsnew": "On fenix 5X and Forerunner 255 the app could stop while it was making a puzzle. The work is now done in smaller steps, so making a large puzzle can take up to about half a minute there. The puzzles themselves are the same, and a puzzle you had started, your streak and your times are kept. In Japanese, Korean and Chinese the line with size, level and time is back on the pause screen. An accidental double press now counts once, for example when you open or leave a page. Clearing your results only accepts yes after the question has been on screen for about a second. Cancel works at once.",
   "devices": 164,
   "updates": 1
  },
