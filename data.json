@@ -1632,7 +1632,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "214",
   "icon": "assets/icons/roadrest.png",
   "shots": [
@@ -1642,10 +1642,10 @@
    "assets/shots/roadrest-4.jpg",
    "assets/shots/roadrest-5.jpg"
   ],
-  "changed": 1797222068000,
-  "whatsnew": "",
+  "changed": 1798553674000,
+  "whatsnew": "With a very long trip, the search for the best departure time could stop the app on some watches. It now takes smaller steps. Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. In some languages, the tip about coffee and a nap was cut off while driving. It now fits.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "a12aa806-a7cd-49c7-84ef-58385cffb1d5",
@@ -2218,7 +2218,7 @@
    "assets/shots/refwaterpolo-5.jpg"
   ],
   "changed": 1798521425000,
-  "whatsnew": "The page with personal fouls could stop the app when many fouls had been noted (seen on fenix 5X and Venu 3). It now opens normally. Starting the penalty shoot-out in a competition without one also stopped the app; the button now only shows when shots are set. Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
+  "whatsnew": "On round watches, the shirt number next to a running penalty could be missing since the previous version. It now shows again. After the match, the scores of all periods now fit on the screen in Japanese, Korean and Chinese.",
   "devices": 160,
   "updates": 3
  },
