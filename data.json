@@ -1295,7 +1295,7 @@
    "assets/shots/sowday-5.jpg"
   ],
   "changed": 1797782597000,
-  "whatsnew": "First version.",
+  "whatsnew": "With a full garden, the app could stop on some watches when it opened. It now spreads that work out. Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. Some pages had text that did not fit on the screen in some languages. You can now scroll to all of it. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. A frost warning and a warm-soil message at the same moment now arrive together; before, one replaced the other.",
   "devices": 164,
   "updates": 1
  },
@@ -1968,7 +1968,7 @@
    "assets/shots/spellwise-5.jpg"
   ],
   "changed": 1797196392000,
-  "whatsnew": "",
+  "whatsnew": "An accidental double press now counts once, so it no longer adds an extra ball to your count or opens a second page. On some watches part of the text was missing on the rules page, the auto-count page and the question before clearing today, mostly in Japanese, Korean and Chinese. That text is now shown in full: scroll down when it is long. Clearing today only accepts yes after the question has been on screen for about a second. The label for the balls you have left now reads Left today. Your balls, spells, players and limits stay as they were.",
   "devices": 164,
   "updates": 1
  },
@@ -2257,7 +2257,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/refgaelic.png",
   "shots": [
@@ -2267,10 +2267,10 @@
    "assets/shots/refgaelic-4.jpg",
    "assets/shots/refgaelic-5.jpg"
   ],
-  "changed": 1796837023000,
-  "whatsnew": "",
+  "changed": 1798522691000,
+  "whatsnew": "Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
@@ -2555,7 +2555,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "213",
   "icon": "assets/icons/jetline.png",
   "shots": [
@@ -2563,10 +2563,10 @@
    "assets/shots/jetline-2.jpg",
    "assets/shots/jetline-3.jpg"
   ],
-  "changed": 1796587816000,
-  "whatsnew": "",
+  "changed": 1798522901000,
+  "whatsnew": "Removing the last engine in the list could stop the app, if the engine that stayed had a reference. That is fixed, and your engines, references and best days stay as they were. In Japanese, Korean and Chinese the explanation on the reference page was missing on some watches. You can now scroll down to read it. On Venu Sq 2, two lines on that page were printed over each other the first time you opened it. They are now below each other. An accidental double press of a button now counts once, for example when you open a page or save a reference. A question such as erase everything only accepts yes after it has been on screen for about a second. Cancel works at once.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "bdaf3929-13f6-4377-96f2-66dfa9458258",
