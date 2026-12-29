@@ -1982,7 +1982,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "212",
   "icon": "assets/icons/sendcast.png",
   "shots": [
@@ -1992,10 +1992,10 @@
    "assets/shots/sendcast-4.jpg",
    "assets/shots/sendcast-5.jpg"
   ],
-  "changed": 1797193094000,
-  "whatsnew": "",
+  "changed": 1798551287000,
+  "whatsnew": "With several sectors saved, the app could stop on some watches while it worked out the scores. That work now takes far fewer steps. Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. Some pages had text that did not fit on the screen in some languages. You can now scroll to all of it. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. In those languages, some texts were cut off on some watches. They now fit.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "806637f3-b6ed-4fdd-ae3b-6b13a51c6ccd",
@@ -2418,7 +2418,7 @@
    "assets/shots/refkorfball-5.jpg"
   ],
   "changed": 1797593181000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away.",
   "devices": 160,
   "updates": 3
  },
