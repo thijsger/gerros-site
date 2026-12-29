@@ -2407,7 +2407,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/refkorfball.png",
   "shots": [
@@ -2417,10 +2417,10 @@
    "assets/shots/refkorfball-4.jpg",
    "assets/shots/refkorfball-5.jpg"
   ],
-  "changed": 1797593181000,
+  "changed": 1798552477000,
   "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away.",
   "devices": 160,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "6fede85a-97f7-46af-a142-1c24562bdacb",
