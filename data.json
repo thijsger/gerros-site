@@ -1657,7 +1657,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "213",
   "icon": "assets/icons/perkilo.png",
   "shots": [
@@ -1667,10 +1667,10 @@
    "assets/shots/perkilo-4.jpg",
    "assets/shots/perkilo-5.jpg"
   ],
-  "changed": 1797882085000,
+  "changed": 1798525512000,
   "whatsnew": "An accidental double press of a button now counts once, for example when you open or leave a page. The number keys still take quick presses, so you can type the same digit twice in a row. Deleting a product or clearing the recent comparisons only accepts yes after the question has been on screen for about a second. On some watches the question about clearing the recent comparisons was missing in Japanese. It is now shown. The yen sign appeared as a dot in Japanese on some watches. It is now a proper sign. Your products and recent comparisons stay as they were.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "cc8ed783-7ffc-421e-9903-ffec595f6712",
