@@ -520,7 +520,7 @@
    "assets/shots/startgun-5.jpg"
   ],
   "changed": 1798047773000,
-  "whatsnew": "",
+  "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed. In American time zones, messages on the evening of the first day of a month could stay away; that is fixed. If you travel to another time zone after planning, messages now follow the local time without opening the app, as long as you arrive at least 5 hours before the first one.",
   "devices": 164,
   "updates": 1
  },
@@ -609,7 +609,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 0,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "219",
   "icon": "assets/icons/gutwise.png",
   "shots": [
@@ -619,10 +619,10 @@
    "assets/shots/gutwise-4.jpg",
    "assets/shots/gutwise-5.jpg"
   ],
-  "changed": 1797979551000,
-  "whatsnew": "",
+  "changed": 1798516319000,
+  "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "448ecea8-f340-4776-917e-b53b7e1b3859",
