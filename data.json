@@ -2832,7 +2832,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "256",
   "icon": "assets/icons/polestar.png",
   "shots": [
@@ -2841,10 +2841,10 @@
    "assets/shots/polestar-3.jpg",
    "assets/shots/polestar-4.jpg"
   ],
-  "changed": 1798525074000,
-  "whatsnew": "The explanation on the pages for level calibration, coordinates by hand and the scope view was cut off on many watches. You can now scroll down to read all of it. Pressing a button twice by accident now counts once, so a double press no longer skips a step, and a saved place is only deleted when you answer the question a moment after it appears. In Japanese, signs such as the degree sign were missing on some watches. They now show correctly.",
+  "changed": 1798527855000,
+  "whatsnew": "Version 1.0.1 could stop with an error on Venu Sq 2 and Venu Sq 2 Music when the watch was set to Korean or Chinese and you opened the page with the height of the pole. That mistake came in with 1.0.1 and is now fixed. Nothing else has changed.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "79ccc267-9ba9-4a55-be79-e7f9fdbda38c",
