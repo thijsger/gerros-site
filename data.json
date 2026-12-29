@@ -1807,7 +1807,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "206",
   "icon": "assets/icons/threadle.png",
   "shots": [
@@ -1817,10 +1817,10 @@
    "assets/shots/threadle-4.jpg",
    "assets/shots/threadle-5.jpg"
   ],
-  "changed": 1797206990000,
+  "changed": 1798516811000,
   "whatsnew": "On fenix 5X and Forerunner 255 the app could stop while it was making a puzzle. The work is now done in smaller steps, so making a large puzzle can take up to about half a minute there. The puzzles themselves are the same, and a puzzle you had started, your streak and your times are kept. In Japanese, Korean and Chinese the line with size, level and time is back on the pause screen. An accidental double press now counts once, for example when you open or leave a page. Clearing your results only accepts yes after the question has been on screen for about a second. Cancel works at once.",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "64957059-1718-4fd1-af9b-a71b487d1121",
