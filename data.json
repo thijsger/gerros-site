@@ -2257,7 +2257,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refgaelic.png",
   "shots": [
@@ -2267,10 +2267,10 @@
    "assets/shots/refgaelic-4.jpg",
    "assets/shots/refgaelic-5.jpg"
   ],
-  "changed": 1798522691000,
+  "changed": 1798554423000,
   "whatsnew": "On round watches, the shirt number next to a running penalty could be missing since the previous version. It now shows again. Added time and played time are no longer cut off on small screens in Japanese, Korean, Chinese and Polish.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "65740798-d143-4060-a6f3-ee0d76109cf7",
