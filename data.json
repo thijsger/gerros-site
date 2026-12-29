@@ -2207,7 +2207,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refwaterpolo.png",
   "shots": [
@@ -2217,10 +2217,10 @@
    "assets/shots/refwaterpolo-4.jpg",
    "assets/shots/refwaterpolo-5.jpg"
   ],
-  "changed": 1797595573000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "changed": 1798521425000,
+  "whatsnew": "The page with personal fouls could stop the app when many fouls had been noted (seen on fenix 5X and Venu 3). It now opens normally. Starting the penalty shoot-out in a competition without one also stopped the app; the button now only shows when shots are set. Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "25da9963-ba4e-49ad-8254-9f2ed4cd2368",
