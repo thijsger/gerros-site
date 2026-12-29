@@ -2207,7 +2207,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "212",
   "icon": "assets/icons/refwaterpolo.png",
   "shots": [
@@ -2217,10 +2217,10 @@
    "assets/shots/refwaterpolo-4.jpg",
    "assets/shots/refwaterpolo-5.jpg"
   ],
-  "changed": 1798521425000,
+  "changed": 1798553559000,
   "whatsnew": "On round watches, the shirt number next to a running penalty could be missing since the previous version. It now shows again. After the match, the scores of all periods now fit on the screen in Japanese, Korean and Chinese.",
   "devices": 160,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "25da9963-ba4e-49ad-8254-9f2ed4cd2368",
@@ -2268,7 +2268,7 @@
    "assets/shots/refgaelic-5.jpg"
   ],
   "changed": 1798522691000,
-  "whatsnew": "Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
+  "whatsnew": "On round watches, the shirt number next to a running penalty could be missing since the previous version. It now shows again. Added time and played time are no longer cut off on small screens in Japanese, Korean, Chinese and Polish.",
   "devices": 160,
   "updates": 2
  },
