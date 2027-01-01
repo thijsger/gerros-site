@@ -2457,7 +2457,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "212",
   "icon": "assets/icons/refrugby.png",
   "shots": [
@@ -2467,10 +2467,10 @@
    "assets/shots/refrugby-4.jpg",
    "assets/shots/refrugby-5.jpg"
   ],
-  "changed": 1796832060000,
+  "changed": 1798785012000,
   "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away.",
   "devices": 160,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "765241c5-abf4-4a9f-b6e2-ee4645c3292f",
