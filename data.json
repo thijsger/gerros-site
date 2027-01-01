@@ -1932,7 +1932,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/paddlecast.png",
   "shots": [
@@ -1942,10 +1942,10 @@
    "assets/shots/paddlecast-4.jpg",
    "assets/shots/paddlecast-5.jpg"
   ],
-  "changed": 1798539742000,
-  "whatsnew": "Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. In Dutch, Polish and Japanese, the note that the app gives an estimate and no safety guarantee was cut off on some watches. It now fits.",
+  "changed": 1798789084000,
+  "whatsnew": "With a 12-hour clock, the hours under the dots on the Today page were mixed up: two sets of hours ran through each other, such as 9a and 10a. Now there is one clear set: every three hours.\n\nIn Japanese on Venu Sq 2 and fenix 5X, the safety note on the start screen without a spot ran into the text above it. Both texts are now clear of each other.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "5780ae2e-7bbf-4ca2-b9bb-63c6b4126987",
