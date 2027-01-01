@@ -2293,7 +2293,7 @@
    "assets/shots/reficehockey-5.jpg"
   ],
   "changed": 1797594789000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "whatsnew": "Two quick presses in a row now count as one, so the clock no longer stops and starts again by accident. When the app asks you to confirm, an accidental second press no longer counts as yes. If there is no room to save a finished match, the match now stays open instead of disappearing. In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. Lines that were too wide for the screen, mostly in Japanese, are no longer left out.",
   "devices": 160,
   "updates": 3
  },
@@ -2357,7 +2357,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/refleague.png",
   "shots": [
@@ -2367,10 +2367,10 @@
    "assets/shots/refleague-4.jpg",
    "assets/shots/refleague-5.jpg"
   ],
-  "changed": 1796832559000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "changed": 1798784579000,
+  "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away. A match started with the START button now begins with an empty tackle count.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "7e3b1568-653b-45b8-a988-d6278f5963a4",
@@ -2468,7 +2468,7 @@
    "assets/shots/refrugby-5.jpg"
   ],
   "changed": 1796832060000,
-  "whatsnew": "Clearer match log and shorter labels that always fit the screen.",
+  "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away.",
   "devices": 160,
   "updates": 4
  },
