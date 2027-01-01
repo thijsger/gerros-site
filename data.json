@@ -19,10 +19,10 @@
    "assets/shots/jobmath-4.jpg",
    "assets/shots/jobmath-5.jpg"
   ],
-  "changed": 1798178175000,
+  "changed": 1798734606000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "5dc17487-2f72-456e-aa88-611d53c7624a",
@@ -44,10 +44,10 @@
    "assets/shots/gigaday-4.jpg",
    "assets/shots/gigaday-5.jpg"
   ],
-  "changed": 1798153854000,
+  "changed": 1798735308000,
   "whatsnew": "",
   "devices": 208,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "f53b8096-1be5-4001-837f-6f27804b7bd4",
@@ -69,10 +69,10 @@
    "assets/shots/littlelegs-4.jpg",
    "assets/shots/littlelegs-5.jpg"
   ],
-  "changed": 1798150654000,
+  "changed": 1798735425000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "2469bcf8-8c65-4727-9d30-3c1ef00a11f0",
@@ -94,10 +94,10 @@
    "assets/shots/howsure-4.jpg",
    "assets/shots/howsure-5.jpg"
   ],
-  "changed": 1798137209000,
+  "changed": 1798736477000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "78d4f147-05bb-4973-898a-450bad25dec3",
@@ -119,10 +119,10 @@
    "assets/shots/pullwise-4.jpg",
    "assets/shots/pullwise-5.jpg"
   ],
-  "changed": 1798132075000,
+  "changed": 1798736733000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "cc002773-8e67-419a-abab-1c8b01cf812b",
@@ -144,10 +144,10 @@
    "assets/shots/upshaft-4.jpg",
    "assets/shots/upshaft-5.jpg"
   ],
-  "changed": 1798122790000,
+  "changed": 1798737367000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d6bc1e2c-b350-4edd-bbbf-11dbc16fab35",
@@ -169,10 +169,10 @@
    "assets/shots/homereps-4.jpg",
    "assets/shots/homereps-5.jpg"
   ],
-  "changed": 1798115375000,
+  "changed": 1798738103000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "d188e799-360f-4c5b-8127-d1dcc2042b9e",
@@ -194,10 +194,10 @@
    "assets/shots/onramp-4.jpg",
    "assets/shots/onramp-5.jpg"
   ],
-  "changed": 1798111894000,
+  "changed": 1798738479000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "5795e342-670e-48c2-b907-0330b2f9febb",
@@ -208,7 +208,7 @@
   "type": "2",
   "rating": 0,
   "reviews": 0,
-  "downloads": 0,
+  "downloads": 1,
   "version": "1.0.0",
   "category": "212",
   "icon": "assets/icons/samalog.png",
@@ -219,10 +219,10 @@
    "assets/shots/samalog-4.jpg",
    "assets/shots/samalog-5.jpg"
   ],
-  "changed": 1798109379000,
+  "changed": 1798738756000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ab4f39a2-3b0c-42a9-b01f-718651397552",
@@ -244,10 +244,10 @@
    "assets/shots/hangline-4.jpg",
    "assets/shots/hangline-5.jpg"
   ],
-  "changed": 1798105503000,
+  "changed": 1798738904000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ce842d8a-742b-408e-aa26-0fc3ae6dbacb",
@@ -269,10 +269,10 @@
    "assets/shots/halfpast-4.jpg",
    "assets/shots/halfpast-5.jpg"
   ],
-  "changed": 1798090780000,
+  "changed": 1798739385000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "0416221a-8cad-45cb-89a7-165af6e7ee6d",
@@ -294,10 +294,10 @@
    "assets/shots/swingby-4.jpg",
    "assets/shots/swingby-5.jpg"
   ],
-  "changed": 1798090002000,
+  "changed": 1798739424000,
   "whatsnew": "",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "e50d74b2-052e-44ee-a268-e103c2cf60fb",
@@ -319,10 +319,10 @@
    "assets/shots/icekeep-4.jpg",
    "assets/shots/icekeep-5.jpg"
   ],
-  "changed": 1798089674000,
+  "changed": 1798739434000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "8bb6dd37-1584-405a-a6d4-419f273bf776",
@@ -344,10 +344,10 @@
    "assets/shots/outweigh-4.jpg",
    "assets/shots/outweigh-5.jpg"
   ],
-  "changed": 1798088592000,
+  "changed": 1798739471000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "37c2bf4d-9865-4b41-8aec-8b4b3dae700b",
@@ -369,10 +369,10 @@
    "assets/shots/bakewise-4.jpg",
    "assets/shots/bakewise-5.jpg"
   ],
-  "changed": 1798083625000,
+  "changed": 1798739684000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "1bb9247d-a632-4d85-babd-9cd638024165",
@@ -394,10 +394,10 @@
    "assets/shots/repsplit-4.jpg",
    "assets/shots/repsplit-5.jpg"
   ],
-  "changed": 1798075070000,
+  "changed": 1798739990000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "14a014a4-b843-4085-95d1-279cee0ca11e",
@@ -419,10 +419,10 @@
    "assets/shots/rugwise-4.jpg",
    "assets/shots/rugwise-5.jpg"
   ],
-  "changed": 1798072029000,
+  "changed": 1798740132000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ab51e01f-948b-40b3-b49b-882b77b001a7",
@@ -444,10 +444,10 @@
    "assets/shots/florafull-4.jpg",
    "assets/shots/florafull-5.jpg"
   ],
-  "changed": 1798063110000,
+  "changed": 1798740255000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "42a5520a-8cb7-49e8-9d8b-8c3ab4b98f9d",
@@ -469,10 +469,10 @@
    "assets/shots/flexday-4.jpg",
    "assets/shots/flexday-5.jpg"
   ],
-  "changed": 1798062885000,
+  "changed": 1798740260000,
   "whatsnew": "",
   "devices": 181,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "ebedd249-892c-47d1-a874-a0f2abbafd99",
@@ -494,10 +494,10 @@
    "assets/shots/goldrate-4.jpg",
    "assets/shots/goldrate-5.jpg"
   ],
-  "changed": 1798048655000,
+  "changed": 1798740904000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "c3a5dccf-b1e4-4f5f-a5f5-814a45409fd5",
@@ -519,10 +519,10 @@
    "assets/shots/startgun-4.jpg",
    "assets/shots/startgun-5.jpg"
   ],
-  "changed": 1798516198000,
+  "changed": 1798740917000,
   "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed. In American time zones, messages on the evening of the first day of a month could stay away; that is fixed. If you travel to another time zone after planning, messages now follow the local time without opening the app, as long as you arrive at least 5 hours before the first one.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "9ce24ba4-7c30-4e98-9cf0-74046318dbf7",
@@ -544,10 +544,10 @@
    "assets/shots/chronowatt-4.jpg",
    "assets/shots/chronowatt-5.jpg"
   ],
-  "changed": 1798040542000,
+  "changed": 1798741129000,
   "whatsnew": "",
   "devices": 164,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "83e28f0a-62e3-44b4-b5e9-23c0c9004a65",
@@ -569,10 +569,10 @@
    "assets/shots/sunside-4.jpg",
    "assets/shots/sunside-5.jpg"
   ],
-  "changed": 1798037398000,
+  "changed": 1798741350000,
   "whatsnew": "",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "11ebc124-c450-431b-bf89-4693072f77f5",
@@ -594,10 +594,10 @@
    "assets/shots/sweepr-4.jpg",
    "assets/shots/sweepr-5.jpg"
   ],
-  "changed": 1798003032000,
+  "changed": 1798744100000,
   "whatsnew": "",
   "devices": 160,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "2303bc04-3ac6-4f7e-b6df-d69f774b92db",
@@ -619,10 +619,10 @@
    "assets/shots/gutwise-4.jpg",
    "assets/shots/gutwise-5.jpg"
   ],
-  "changed": 1798516319000,
+  "changed": 1798745150000,
   "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "448ecea8-f340-4776-917e-b53b7e1b3859",
@@ -644,10 +644,10 @@
    "assets/shots/eyepiece-4.jpg",
    "assets/shots/eyepiece-5.jpg"
   ],
-  "changed": 1798084436000,
+  "changed": 1798745941000,
   "whatsnew": "On some older watches, dates and times could be wrong in American time zones on the evening of the first day of a month; that is fixed.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "8595c7c7-6294-493d-9767-2b9c12204eb9",
@@ -669,10 +669,10 @@
    "assets/shots/coopwise-4.jpg",
    "assets/shots/coopwise-5.jpg"
   ],
-  "changed": 1797985234000,
+  "changed": 1798746784000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "3512e253-231f-4069-8f9e-7ecccf1bc6d2",
@@ -694,10 +694,10 @@
    "assets/shots/nightsplit-4.jpg",
    "assets/shots/nightsplit-5.jpg"
   ],
-  "changed": 1797985344000,
+  "changed": 1798746863000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. On the Venu Sq 2, lines of Chinese text no longer overlap in Turns tonight, Other splits and Settings.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "7899d7df-fc26-4e9d-afa3-139093822108",
@@ -719,10 +719,10 @@
    "assets/shots/meterwise-4.jpg",
    "assets/shots/meterwise-5.jpg"
   ],
-  "changed": 1797986524000,
+  "changed": 1798746879000,
   "whatsnew": "Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "ddb8b9aa-b8f7-4dad-95f1-612930f6eb9a",
@@ -744,10 +744,10 @@
    "assets/shots/tensile-4.jpg",
    "assets/shots/tensile-5.jpg"
   ],
-  "changed": 1797985442000,
+  "changed": 1798747207000,
   "whatsnew": "A mistake in the German translation has been corrected. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "5974ce31-d36c-433b-89db-2e88e3912c13",
@@ -769,10 +769,10 @@
    "assets/shots/sturdy-4.jpg",
    "assets/shots/sturdy-5.jpg"
   ],
-  "changed": 1797967277000,
+  "changed": 1798747406000,
   "whatsnew": "Fixed: on some watches the app could stop when you opened the safety page or the Info page in Japanese, Korean or Chinese. On square watches the last button on a page could be missing. Tapping − or + to set the number of repetitions could also stop the app. When you scrolled through a page, parts of the text could be skipped, including the warning about balance. They now always come on screen.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "63337e6b-53fa-4b62-9cca-442bb29b6710",
@@ -794,10 +794,10 @@
    "assets/shots/shovelcast-4.jpg",
    "assets/shots/shovelcast-5.jpg"
   ],
-  "changed": 1797957222000,
+  "changed": 1798747607000,
   "whatsnew": "Mistakes in the Japanese and Finnish translations have been corrected.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "14825dfe-0006-4dd0-8efd-0b85ae1fabcb",
@@ -819,10 +819,10 @@
    "assets/shots/stallwise-4.jpg",
    "assets/shots/stallwise-5.jpg"
   ],
-  "changed": 1797971386000,
+  "changed": 1798747632000,
   "whatsnew": "A mistake in the Portuguese translation has been corrected. Fixed: on square watches the last button on a page could be missing. When you scrolled, a part of the text on the Info page could be skipped.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "955ac13d-cc4d-446f-9cce-cd6b6f966e49",
@@ -844,10 +844,10 @@
    "assets/shots/vertbank-4.jpg",
    "assets/shots/vertbank-5.jpg"
   ],
-  "changed": 1797981555000,
+  "changed": 1798747641000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes. Page titles that were missing on some watches are back.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "504b47d6-ac2f-4b37-b87e-6c31dd1705db",
@@ -869,10 +869,10 @@
    "assets/shots/coalring-4.jpg",
    "assets/shots/coalring-5.jpg"
   ],
-  "changed": 1797983960000,
+  "changed": 1798747795000,
   "whatsnew": "A mistake in the Spanish translation has been corrected. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "da734df5-bfa3-43e6-bce5-7c028188bdb5",
@@ -894,10 +894,10 @@
    "assets/shots/prepday-4.jpg",
    "assets/shots/prepday-5.jpg"
   ],
-  "changed": 1797978501000,
+  "changed": 1798747806000,
   "whatsnew": "A mistake in the Chinese translation has been corrected. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "c63a04d3-a9a9-476c-a9d0-8ba398a92a53",
@@ -919,10 +919,10 @@
    "assets/shots/showrun-4.jpg",
    "assets/shots/showrun-5.jpg"
   ],
-  "changed": 1797961703000,
+  "changed": 1798748104000,
   "whatsnew": "The app no longer closes when you skip every block of a show before it has started, and a show saved that way opens again. On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "3533949f-49a0-45c1-95cb-aa097950a7f3",
@@ -944,10 +944,10 @@
    "assets/shots/woodshed-4.jpg",
    "assets/shots/woodshed-5.jpg"
   ],
-  "changed": 1797982015000,
+  "changed": 1798748243000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "b9cdc817-93d8-4b97-bdb4-50b858211356",
@@ -969,10 +969,10 @@
    "assets/shots/fairsides-4.jpg",
    "assets/shots/fairsides-5.jpg"
   ],
-  "changed": 1797963845000,
+  "changed": 1798748264000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "177687b8-5c3d-455c-bfb5-a473346dda6f",
@@ -994,10 +994,10 @@
    "assets/shots/rollerwatt-4.jpg",
    "assets/shots/rollerwatt-5.jpg"
   ],
-  "changed": 1797959555000,
+  "changed": 1798748776000,
   "whatsnew": "The summary now always appears after you end a ride, pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. Starting a ride right after opening it no longer closes the app.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "7283f9ff-0cd9-4db8-b426-bd5cda9b13fd",
@@ -1019,10 +1019,10 @@
    "assets/shots/deskwalk-4.jpg",
    "assets/shots/deskwalk-5.jpg"
   ],
-  "changed": 1797982486000,
+  "changed": 1798748787000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "cc564f34-3ae0-4a07-83a9-4541ee2f9274",
@@ -1044,10 +1044,10 @@
    "assets/shots/slipwise-4.jpg",
    "assets/shots/slipwise-5.jpg"
   ],
-  "changed": 1798723819000,
+  "changed": 1798748799000,
   "whatsnew": "New: tasks that come back. Choose Repeat in a new or existing task: Every day, Weekdays, Weekend, or tick your own days, for example Monday, Wednesday and Friday. The name, estimate, importance and fixed start come along, and with a fixed start you get the notification on those days even if you have not opened the app. All of them are in the menu under Repeating tasks. With Day you can put a task on any day up to a week ahead. Deleting asks: only this time or all repeats. Also fixed: with a long list, several fixed starts and a full history the app could close when you opened it.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "987aa5ef-30c5-43a4-8723-71b772cbd3eb",
@@ -1069,10 +1069,10 @@
    "assets/shots/clockshift-4.jpg",
    "assets/shots/clockshift-5.jpg"
   ],
-  "changed": 1797957171000,
+  "changed": 1798748809000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "c4ad4f39-f74b-404b-89ff-b92377c67bec",
@@ -1094,10 +1094,10 @@
    "assets/shots/trisplit-4.jpg",
    "assets/shots/trisplit-5.jpg"
   ],
-  "changed": 1797980058000,
+  "changed": 1798748817000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "294d53cc-ea17-45ed-bd4d-d6e19d3e3760",
@@ -1119,10 +1119,10 @@
    "assets/shots/moonperch-4.jpg",
    "assets/shots/moonperch-5.jpg"
   ],
-  "changed": 1798078667000,
+  "changed": 1798748842000,
   "whatsnew": "On the fenix 5X, D2 Delta, Descent Mk1 and vívoactive 3 Music LTE, messages now also come when the app is closed. On some older watches, dates and times could be wrong in American time zones on the evening of the first day of a month; that is fixed.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "496b7966-fca0-4e32-b0cf-14adc3328d19",
@@ -1144,10 +1144,10 @@
    "assets/shots/backsoon-4.jpg",
    "assets/shots/backsoon-5.jpg"
   ],
-  "changed": 1797957196000,
+  "changed": 1798749003000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "8f67e71c-7e8f-4d9b-8f31-c99aee25d110",
@@ -1169,10 +1169,10 @@
    "assets/shots/cashtrip-4.jpg",
    "assets/shots/cashtrip-5.jpg"
   ],
-  "changed": 1797979826000,
+  "changed": 1798749014000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "78e045df-972a-430b-a2b3-2715acdc0c8b",
@@ -1194,10 +1194,10 @@
    "assets/shots/sunpatch-4.jpg",
    "assets/shots/sunpatch-5.jpg"
   ],
-  "changed": 1797980920000,
+  "changed": 1798749023000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "59f48338-1e87-41c2-aec1-7fbadbef6dc4",
@@ -1219,10 +1219,10 @@
    "assets/shots/heatsheet-4.jpg",
    "assets/shots/heatsheet-5.jpg"
   ],
-  "changed": 1797965270000,
+  "changed": 1798749032000,
   "whatsnew": "Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off. On square watches the last button on a page could be missing; it now always appears.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "d370c022-5b0b-44e3-9eb5-f5787b4d5000",
@@ -1244,10 +1244,10 @@
    "assets/shots/mainline-4.jpg",
    "assets/shots/mainline-5.jpg"
   ],
-  "changed": 1798111295000,
+  "changed": 1798751402000,
   "whatsnew": "Once you had learned many moves, opening a repertoire could stop the app on some watches; that is fixed and your progress is still there. Opening a session with many long lines of your own could do the same; that works now too.",
   "devices": 152,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "d677a458-837d-477b-9b7d-28ecfc51d0a8",
@@ -1269,10 +1269,10 @@
    "assets/shots/aliquot-4.jpg",
    "assets/shots/aliquot-5.jpg"
   ],
-  "changed": 1798163095000,
+  "changed": 1798751420000,
   "whatsnew": "The +1 min button is now also there on the alarm page when a protocol has a next step. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "1cb37ed0-f73d-4b8f-8d64-e64c2b8bdc2d",
@@ -1294,10 +1294,10 @@
    "assets/shots/sowday-4.jpg",
    "assets/shots/sowday-5.jpg"
   ],
-  "changed": 1798523972000,
+  "changed": 1798751476000,
   "whatsnew": "With a full garden, the app could stop on some watches when it opened. It now spreads that work out. Pressing a button twice quickly could also press something on the next screen. Each screen now waits a moment before it takes a press. When the app asks whether to delete something, a yes in the first moment after the question appears no longer counts. Some pages had text that did not fit on the screen in some languages. You can now scroll to all of it. In Japanese, Korean and Traditional Chinese, a few signs did not show on some watches. They do now. A frost warning and a warm-soil message at the same moment now arrive together; before, one replaced the other.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "e060da8e-0484-4eb4-b7c5-7838dc880383",
@@ -1319,10 +1319,10 @@
    "assets/shots/reefwise-4.jpg",
    "assets/shots/reefwise-5.jpg"
   ],
-  "changed": 1798159289000,
+  "changed": 1798751664000,
   "whatsnew": "The app no longer stops when the logs are full, the dosing reminder keeps coming when you have not opened the app for a week, and reminders at the same time now arrive together in one message. The note to check every dose against the label of your product is now shown in full, and the product list no longer ends in an empty screen. A quick double press no longer carries over to the next page. In Japanese, dose lines that did not fit on a small screen no longer disappear.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "676f83bb-ef37-4465-9f31-7663a3541b14",
@@ -1344,10 +1344,10 @@
    "assets/shots/dueday-4.jpg",
    "assets/shots/dueday-5.jpg"
   ],
-  "changed": 1798159995000,
+  "changed": 1798751678000,
   "whatsnew": "The next payment date and its amount are now shown on Venu Sq 2 in Japanese, Korean and Chinese too. Two reminders on the same day no longer replace each other, and reminders are planned up to about two years ahead instead of two months. When the app asks whether to delete or stop something, a second press right after it no longer counts as yes.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "0797cc2a-1df5-472d-a513-2fe0425d74ee",
@@ -1369,10 +1369,10 @@
    "assets/shots/cloudsea-4.jpg",
    "assets/shots/cloudsea-5.jpg"
   ],
-  "changed": 1798111114000,
+  "changed": 1798757548000,
   "whatsnew": "On watches with less memory such as fēnix 5X and fēnix 6 Pro, cloud sea alerts now also arrive while the app is closed; a quick double press no longer opens the next screen by accident.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "486bfb99-8c3a-4fe4-8764-0e15c6776323",
@@ -1394,10 +1394,10 @@
    "assets/shots/canteen-4.jpg",
    "assets/shots/canteen-5.jpg"
   ],
-  "changed": 1798153079000,
+  "changed": 1798757672000,
   "whatsnew": "When you set a number, such as the distance to the next water or the water you carry, the OK button can now always be reached, so your change is saved. Long texts no longer go missing on small screens: they scroll. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "ebbc1c38-47c6-452b-8a83-eefa9ca87fa2",
@@ -1419,10 +1419,10 @@
    "assets/shots/lapsheet-4.jpg",
    "assets/shots/lapsheet-5.jpg"
   ],
-  "changed": 1797993822000,
+  "changed": 1798757700000,
   "whatsnew": "On square watches the last button on a page could be missing; it now always appears. Scrolling no longer jumps over a piece of text or a button. Japanese, Korean and Chinese texts no longer overlap or disappear on watches with large system letters, such as the Venu Sq 2, and signs such as · and … no longer show as empty boxes. In Polish and Czech, the first explanation under Info is no longer missing on round watches with buttons. Lines of text in Info no longer overlap.",
   "devices": 109,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "b41a5109-aaeb-40f9-932b-72db83d3d592",
@@ -1444,10 +1444,10 @@
    "assets/shots/fairday-4.jpg",
    "assets/shots/fairday-5.jpg"
   ],
-  "changed": 1798149818000,
+  "changed": 1798757730000,
   "whatsnew": "On watches with less memory such as fēnix 6 Pro, the glance now also refreshes in the background, for the area around your last known place or home; favourites count again once you open the app.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "2338af4d-bc48-4e78-94d2-0b1ad9f46cab",
@@ -1469,10 +1469,10 @@
    "assets/shots/marchday-4.jpg",
    "assets/shots/marchday-5.jpg"
   ],
-  "changed": 1798163543000,
+  "changed": 1798757789000,
   "whatsnew": "After you set up your event, the page with the start time, closing time, distance between checkpoints, rest, lunch and the OK button now opens in full and scrolls. Long texts no longer lose lines on small screens. The app no longer closes when your event is almost two years away, or when you have many checkpoints and the temperature for your event is known. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident, and on watches without UP and DOWN buttons the on-screen buttons now stay visible when touch is switched off.",
   "devices": 164,
-  "updates": 3
+  "updates": 4
  },
  {
   "id": "8eb6a0c1-ff19-490c-aa91-f56545b3f88f",
@@ -1492,10 +1492,10 @@
    "assets/shots/leeway-2.jpg",
    "assets/shots/leeway-3.jpg"
   ],
-  "changed": 1798403111000,
+  "changed": 1798758361000,
   "whatsnew": "In the menu and on the check-in pages, long names now fit on their button. When the app asks whether to delete something, a second press right after it no longer counts as yes. Pressing a button twice in quick succession no longer carries out an action twice or closes the app by accident.",
   "devices": 164,
-  "updates": 4
+  "updates": 5
  },
  {
   "id": "f6d7371d-d34c-4b8c-8975-8a9efecf8365",
@@ -1517,10 +1517,10 @@
    "assets/shots/quota-4.jpg",
    "assets/shots/quota-5.jpg"
   ],
-  "changed": 1797524400000,
+  "changed": 1798758369000,
   "whatsnew": "First version.",
   "devices": 65,
-  "updates": 1
+  "updates": 2
  },
  {
   "id": "7fb79400-d645-4210-affa-1bac531d1a82",
@@ -2182,7 +2182,7 @@
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "212",
   "icon": "assets/icons/reflacrosse.png",
   "shots": [
@@ -2192,10 +2192,10 @@
    "assets/shots/reflacrosse-4.jpg",
    "assets/shots/reflacrosse-5.jpg"
   ],
-  "changed": 1797594636000,
-  "whatsnew": "New Stop clock button at the top of the match menu (tap the screen), so touch watches like the vivoactive can stop the clock without the START button.",
+  "changed": 1798782088000,
+  "whatsnew": "Two quick presses in a row now count as one: the clock no longer stops and starts again by accident, and a double press on Discard no longer throws the match away.",
   "devices": 160,
-  "updates": 2
+  "updates": 3
  },
  {
   "id": "e1dc23d2-16e8-4755-b0fc-89769b6b3b85",
@@ -2493,7 +2493,7 @@
    "assets/shots/refhockey-5.jpg"
   ],
   "changed": 1798411750000,
-  "whatsnew": "In Japanese, Korean and Chinese, dashes, dots and times signs now show correctly, also in scores. In Japanese, the time left on a card is no longer cut off next to a long name.",
+  "whatsnew": "If the number of shoot-out attempts was 0, starting the shoot-out could stop the app. The app now keeps the number that was set before.",
   "devices": 160,
   "updates": 7
  },
@@ -5426,13 +5426,13 @@
   "id": "2d0cc53e-6856-4a02-819b-399f9ac29fb5",
   "slug": "vilpa",
   "name": "Vilpa - Exercise snacks",
-  "desc": "Vilpa helps you fit short bursts of vigorous movement into your day: a minute up the stairs, a brisk walk uphill, a quick set of squats. Research on vigorous intermittent lifestyle activity (VILPA) links three to four of these one-minute moments a day with better health in people who never go to the gym. Vilpa checks whether your heart rate really reached the vigorous zone, so every snack counts for what it was.\n\nStart a snack and the watch counts down the minute, buzzes when you cross your threshold and keeps measuring through the 30 seconds after, because heart rate lags behind effort. Moments you did not start yourself are picked up from today's heart rate history. The home screen shows today's snacks against your goal and suggests when the next one fits; swipe for the week, your streak, and insights such as how fast you reach the zone and how quickly your heart rate drops afterwards.\n\nWHAT IT DOES\n- Five snack types with a one-minute timer, halfway buzz and a buzz when you reach the vigorous zone\n- Checks each snack: seconds above threshold, peak heart rate, time to the zone and one-minute recovery\n- Threshold from heart rate reserve (60 %) or 77 % of max, using your Garmin zones, profile or own values\n- Detects vigorous moments while the app is open and from today's heart rate history\n- Daily goal of 3 to 6 snacks, suggested next moment within your active hours\n- Seven-day view, streak and trends that show your fitness improving\n- Five languages and a glance with today's count and a nudge\n\nWHAT IT NEEDS\n- A watch with wrist heart rate\n- No phone, no account, no internet — everything is worked out on the watch",
-  "nl": "Vilpa helpt je korte krachtige beweegmomenten in je dag te passen: een minuut de trap op, stevig een heuvel op, snel een setje squats. Onderzoek naar krachtige korte dagelijkse activiteit (VILPA) koppelt drie à vier van zulke minuten per dag aan een betere gezondheid bij mensen die nooit sporten. Vilpa controleert of je hartslag echt in het krachtige gebied kwam, zodat elke snack telt voor wat hij was.\n\nStart een snack en het horloge telt de minuut af, trilt zodra je over je drempel gaat en meet nog 30 seconden door, omdat hartslag achterloopt op inspanning. Momenten die je niet zelf startte, haalt Vilpa uit de hartslaghistorie van vandaag. Het thuisscherm toont de snacks van vandaag tegen je doel en stelt voor wanneer de volgende past; veeg door voor de week, je reeks en inzichten zoals hoe snel je in de zone komt en hoe snel je hartslag daarna daalt.\n\nWAT HET DOET\n- Vijf soorten snacks met een minuuttimer, tril halverwege en een tril zodra je in de krachtige zone komt\n- Controleert elke snack: seconden boven de drempel, piekhartslag, tijd tot de zone en herstel na een minuut\n- Drempel uit hartslagreserve (60 %) of 77 % van je maximum, uit je Garmin-zones, profiel of eigen waarden\n- Herkent krachtige momenten terwijl de app open is en uit de hartslaghistorie van vandaag\n- Dagdoel van 3 tot 6 snacks, voorgesteld volgend moment binnen je actieve uren\n- Weekoverzicht, reeks en trends die laten zien dat je fitter wordt\n- Vijf talen en een glance met de stand van vandaag en een duwtje\n\nWAT HET NODIG HEEFT\n- Een horloge met hartslagmeting aan de pols\n- Geen telefoon, geen account, geen internet — alles wordt op het horloge berekend",
+  "desc": "Vilpa helps you fit short bursts of vigorous movement into your day: a minute up the stairs, a brisk walk uphill, a quick set of squats. Research on vigorous intermittent lifestyle activity (VILPA) links three to four of these one-minute moments a day with better health in people who never go to the gym. Vilpa checks whether your heart rate really reached the vigorous zone, so every snack counts for what it was.\n\nStart a snack and the watch counts down the minute, buzzes when you cross your threshold and keeps measuring through the 30 seconds after, because heart rate lags behind effort. Moments you did not start yourself are picked up from today's heart rate history. The home screen shows today's snacks against your goal and suggests when the next one fits; swipe for the week, your streak, and insights such as how fast you reach the zone and how quickly your heart rate drops afterwards.\n\nWHAT IT DOES\n- Five snack types with a one-minute timer, halfway buzz and a buzz when you reach the vigorous zone\n- Checks each snack: seconds above threshold, peak heart rate, time to the zone and one-minute recovery\n- Threshold from heart rate reserve (60 %) or 77 % of max, using your Garmin zones, profile or own values\n- Detects vigorous moments while the app is open and from today's heart rate history\n- Daily goal of 3 to 6 snacks, suggested next moment within your active hours\n- Optional reminder: twice a day, or every 45 to 180 minutes within your active hours\n- Seven-day view, streak and trends that show your fitness improving\n- 16 languages and a glance with today's count and a nudge\n\nWHAT IT NEEDS\n- A watch with wrist heart rate\n- No phone, no account, no internet — everything is worked out on the watch",
+  "nl": "Vilpa helpt je korte krachtige beweegmomenten in je dag te passen: een minuut de trap op, stevig een heuvel op, snel een setje squats. Onderzoek naar krachtige korte dagelijkse activiteit (VILPA) koppelt drie à vier van zulke minuten per dag aan een betere gezondheid bij mensen die nooit sporten. Vilpa controleert of je hartslag echt in het krachtige gebied kwam, zodat elke snack telt voor wat hij was.\n\nStart een snack en het horloge telt de minuut af, trilt zodra je over je drempel gaat en meet nog 30 seconden door, omdat hartslag achterloopt op inspanning. Momenten die je niet zelf startte, haalt Vilpa uit de hartslaghistorie van vandaag. Het thuisscherm toont de snacks van vandaag tegen je doel en stelt voor wanneer de volgende past; veeg door voor de week, je reeks en inzichten zoals hoe snel je in de zone komt en hoe snel je hartslag daarna daalt.\n\nWAT HET DOET\n- Vijf soorten snacks met een minuuttimer, tril halverwege en een tril zodra je in de krachtige zone komt\n- Controleert elke snack: seconden boven de drempel, piekhartslag, tijd tot de zone en herstel na een minuut\n- Drempel uit hartslagreserve (60 %) of 77 % van je maximum, uit je Garmin-zones, profiel of eigen waarden\n- Herkent krachtige momenten terwijl de app open is en uit de hartslaghistorie van vandaag\n- Dagdoel van 3 tot 6 snacks, voorgesteld volgend moment binnen je actieve uren\n- Herinnering naar keuze: twee keer per dag, of elke 45 tot 180 minuten binnen je actieve uren\n- Weekoverzicht, reeks en trends die laten zien dat je fitter wordt\n- 16 talen en een glance met de stand van vandaag en een duwtje\n\nWAT HET NODIG HEEFT\n- Een horloge met hartslagmeting aan de pols\n- Geen telefoon, geen account, geen internet — alles wordt op het horloge berekend",
   "type": "2",
   "rating": 0,
   "reviews": 0,
   "downloads": 10,
-  "version": "1.0.6",
+  "version": "1.1.0",
   "category": "219",
   "icon": "assets/icons/vilpa.png",
   "shots": [
@@ -5440,10 +5440,10 @@
    "assets/shots/vilpa-2.jpg",
    "assets/shots/vilpa-3.jpg"
   ],
-  "changed": 1798087081000,
-  "whatsnew": "Reminders now keep coming when the app stays closed for longer than a week, and they now also arrive on older watches such as fēnix 5, Forerunner 935 and vívoactive 3; a quick double press no longer deletes your data by accident.",
+  "changed": 1798724773000,
+  "whatsnew": "The snack reminder can now also come every 45, 60, 90, 120 or 180 minutes within your active hours, and each snack starts the count again; choose it under Settings, Snack reminder.",
   "devices": 189,
-  "updates": 7
+  "updates": 8
  },
  {
   "id": "f16961e7-1c1b-46ff-be0c-c8d9bfc0c9ec",
